@@ -3,9 +3,17 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-11-29T03:44:12.420Z",
+  "generated_at": "2026-11-29T19:15:11.217Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Coinbase",
+      "title": "Senior Product Designer",
+      "location": "Remote",
+      "url": "https://www.coinbase.com/careers/positions/8407169?gh_jid=8407169",
+      "date_posted": 1795909939,
+      "flags": []
+    },
     {
       "company": "Stripe",
       "title": "Software Engineer",
@@ -3204,14 +3212,6 @@
       "location": "Mountain View, CA, USA; San Francisco, CA",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8360841",
       "date_posted": 1794263964,
-      "flags": []
-    },
-    {
-      "company": "Brex",
-      "title": "Senior Product Designer, T&E",
-      "location": "New York, New York",
-      "url": "https://www.brex.com/careers/8935731002?gh_jid=8935731002",
-      "date_posted": 1794263282,
       "flags": []
     }
   ]
