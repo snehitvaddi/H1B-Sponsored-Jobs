@@ -3,9 +3,49 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-01T00:05:21.850Z",
+  "generated_at": "2026-12-01T11:48:02.075Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Dropbox",
+      "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
+      "location": "Remote - US: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8328529?gh_jid=8328529",
+      "date_posted": 1796102111,
+      "flags": []
+    },
+    {
+      "company": "Cloudflare",
+      "title": "Senior Customer Engineer, Japan",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8413050?gh_jid=8413050",
+      "date_posted": 1796099891,
+      "flags": []
+    },
+    {
+      "company": "Databricks",
+      "title": "Sr. Payroll Analyst",
+      "location": "Remote - California; Remote - New York; Remote - Texas; San Francisco, California",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922732002",
+      "date_posted": 1796089742,
+      "flags": []
+    },
+    {
+      "company": "Plaid",
+      "title": "Technical Sourcer - Data Science/Machine Learning",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/plaid/a4957047-cdb0-4cfc-86f4-635c8bfcf764/application",
+      "date_posted": 1796089238,
+      "flags": []
+    },
+    {
+      "company": "Okta",
+      "title": "Senior Software Engineer",
+      "location": "San Francisco, CA",
+      "url": "https://www.okta.com/company/careers/opportunity/8359949?gh_jid=8359949",
+      "date_posted": 1796085823,
+      "flags": []
+    },
     {
       "company": "Stripe",
       "title": "Analytics Engineer",
@@ -3172,46 +3212,6 @@
       "location": "Mountain View, California (HQ)",
       "url": "https://nuro.ai/careersitem?gh_jid=8357721",
       "date_posted": 1794340648,
-      "flags": []
-    },
-    {
-      "company": "Rubrik",
-      "title": "Product Management Intern (RCV), Summer 2027",
-      "location": "Palo Alto, CA",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8350601?gh_jid=8350601",
-      "date_posted": 1794339455,
-      "flags": []
-    },
-    {
-      "company": "ServiceNow",
-      "title": "Staff Machine Learning Engineer",
-      "location": "Santa Clara, CALIFORNIA",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000160949007",
-      "date_posted": 1794336784,
-      "flags": []
-    },
-    {
-      "company": "ServiceNow",
-      "title": "Principal Product Success Manager",
-      "location": "San Diego, California",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000160948209",
-      "date_posted": 1794336556,
-      "flags": []
-    },
-    {
-      "company": "Cerebras Systems",
-      "title": "Lead Technical Program Manager, Critical Facility Operations",
-      "location": "Remote (US)",
-      "url": "https://jobs.ashbyhq.com/cerebras/4661837d-fadd-40a6-8df4-2d78df99e70a",
-      "date_posted": 1794336544,
-      "flags": []
-    },
-    {
-      "company": "ServiceNow",
-      "title": "Staff Software Engineer",
-      "location": "San Diego, CALIFORNIA",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000160946896",
-      "date_posted": 1794336388,
       "flags": []
     }
   ]
