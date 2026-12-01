@@ -3,9 +3,153 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-11-30T04:13:48.302Z",
+  "generated_at": "2026-12-01T00:05:21.850Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Stripe",
+      "title": "Analytics Engineer",
+      "location": "New York or San Francisco",
+      "url": "https://stripe.com/jobs/search?gh_jid=8430938",
+      "date_posted": 1796082166,
+      "flags": []
+    },
+    {
+      "company": "Roblox",
+      "title": "Product Support Manager, Red Team",
+      "location": "San Mateo, CA",
+      "url": "https://careers.roblox.com/jobs/8411929?gh_jid=8411929",
+      "date_posted": 1796080175,
+      "flags": []
+    },
+    {
+      "company": "Coinbase",
+      "title": "Staff Product Manager, Social Support",
+      "location": "Remote",
+      "url": "https://www.coinbase.com/careers/positions/8031207?gh_jid=8031207",
+      "date_posted": 1796078436,
+      "flags": []
+    },
+    {
+      "company": "Cloudflare",
+      "title": "Senior Startups Growth Account Executive (SF)",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8430150?gh_jid=8430150",
+      "date_posted": 1796078397,
+      "flags": []
+    },
+    {
+      "company": "Waymo",
+      "title": "Program Manager, Regulatory Response",
+      "location": "San Francisco, CA, USA; Mountain View, CA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8413073",
+      "date_posted": 1796077193,
+      "flags": []
+    },
+    {
+      "company": "Natera",
+      "title": "Staff Software Engineer in Test",
+      "location": "US Remote",
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6272206004",
+      "date_posted": 1796072526,
+      "flags": []
+    },
+    {
+      "company": "Rubrik",
+      "title": "Sr. Manager, Strategic Marketing",
+      "location": "Palo Alto, CA",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8323495?gh_jid=8323495",
+      "date_posted": 1796072410,
+      "flags": []
+    },
+    {
+      "company": "Toast",
+      "title": "Senior Principal Analyst, Care Analytics",
+      "location": "Boston, MA",
+      "url": "https://careers.toasttab.com/jobs?gh_jid=8381043",
+      "date_posted": 1796072401,
+      "flags": []
+    },
+    {
+      "company": "Pinterest",
+      "title": "Staff Product Manager, Privacy",
+      "location": "San Francisco, CA, US; Seattle, WA, US; Remote",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8357828",
+      "date_posted": 1796072266,
+      "flags": []
+    },
+    {
+      "company": "Reddit",
+      "title": "Engineering Manager, Brand Safety & Verification",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8329520",
+      "date_posted": 1796071403,
+      "flags": []
+    },
+    {
+      "company": "Brex",
+      "title": "Support Specialist",
+      "location": "Salt Lake City, Utah",
+      "url": "https://www.brex.com/careers/8966011002?gh_jid=8966011002",
+      "date_posted": 1796071079,
+      "flags": []
+    },
+    {
+      "company": "Nuro",
+      "title": "Machine Learning Engineer, Sensor Simulation",
+      "location": "Mountain View, California (HQ)",
+      "url": "https://nuro.ai/careersitem?gh_jid=8430558",
+      "date_posted": 1796065955,
+      "flags": []
+    },
+    {
+      "company": "Snowflake",
+      "title": "Software Engineer - Engineering Systems, Continuous Integration",
+      "location": "US-WA-Bellevue",
+      "url": "https://jobs.ashbyhq.com/snowflake/588be0e2-889d-4324-a72a-48fc0b1d9594/application",
+      "date_posted": 1796063589,
+      "flags": []
+    },
+    {
+      "company": "Okta",
+      "title": "Product Marketing Manager, Ecosystem",
+      "location": "San Francisco, CA",
+      "url": "https://www.okta.com/company/careers/opportunity/8407547?gh_jid=8407547",
+      "date_posted": 1796061535,
+      "flags": []
+    },
+    {
+      "company": "Samsara",
+      "title": "Enterprise Sales Engineer - TOLA",
+      "location": "Remote - OK; Remote - TX",
+      "url": "https://www.samsara.com/company/careers/roles/7985041?gh_jid=7985041",
+      "date_posted": 1796060841,
+      "flags": []
+    },
+    {
+      "company": "Mongodb",
+      "title": "Staff Data Product Manager, Finance",
+      "location": "New York City; Palo Alto",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8397111",
+      "date_posted": 1796059644,
+      "flags": []
+    },
+    {
+      "company": "ServiceNow",
+      "title": "Sr. Customer Success Executive",
+      "location": "Addison, Texas",
+      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000164365406",
+      "date_posted": 1796059609,
+      "flags": []
+    },
+    {
+      "company": "Tiger Analytics Inc.",
+      "title": "SAS Data Modeling Expert - AML & Credit Risk",
+      "location": "Columbus, Ohio",
+      "url": "https://apply.workable.com/j/9651C6E905/apply",
+      "date_posted": 1795996800,
+      "flags": []
+    },
     {
       "company": "Coinbase",
       "title": "Senior Product Designer",
@@ -20,6 +164,14 @@
       "location": "South San Francisco, CA",
       "url": "https://stripe.com/jobs/search?gh_jid=8421452",
       "date_posted": 1795812965,
+      "flags": []
+    },
+    {
+      "company": "Klaviyo",
+      "title": "Lead Security Engineer, Cloud Infrastructure",
+      "location": "Boston, MA",
+      "url": "https://www.klaviyo.com/careers/jobs/8210535003?gh_jid=8210535003",
+      "date_posted": 1795802509,
       "flags": []
     },
     {
@@ -3060,158 +3212,6 @@
       "location": "San Diego, CALIFORNIA",
       "url": "https://jobs.smartrecruiters.com/ServiceNow/744000160946896",
       "date_posted": 1794336388,
-      "flags": []
-    },
-    {
-      "company": "Twilio",
-      "title": "Partner Program Manager",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8370335",
-      "date_posted": 1794333844,
-      "flags": []
-    },
-    {
-      "company": "Dropbox",
-      "title": "Senior Security Engineer, AI Security",
-      "location": "Remote - US: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8328546?gh_jid=8328546",
-      "date_posted": 1794333371,
-      "flags": []
-    },
-    {
-      "company": "Reddit",
-      "title": "Client Account Manager, Large Customer Sales (Big Box Retail)",
-      "location": "Chicago, IL",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8337440",
-      "date_posted": 1794332978,
-      "flags": []
-    },
-    {
-      "company": "Waymo",
-      "title": "Senior Product Manager, Fleet Resilience",
-      "location": "Mountain View, CA, US; San Francisco, CA",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8346531",
-      "date_posted": 1794332950,
-      "flags": []
-    },
-    {
-      "company": "Plaid",
-      "title": "Product Manager - Account Verification",
-      "location": "New York City Office",
-      "url": "https://jobs.ashbyhq.com/plaid/bd39ffbf-8722-440f-a4aa-4aefc8049b97/application",
-      "date_posted": 1794328016,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Machine Learning Engineer, Transaction Risk",
-      "location": "Seattle",
-      "url": "https://stripe.com/jobs/search?gh_jid=8187574",
-      "date_posted": 1794325966,
-      "flags": []
-    },
-    {
-      "company": "Toast",
-      "title": "Territory Account Executive, SMB - Westfield, NJ",
-      "location": "Westfield, NJ",
-      "url": "https://careers.toasttab.com/jobs?gh_jid=8371351",
-      "date_posted": 1794325311,
-      "flags": []
-    },
-    {
-      "company": "Zscaler",
-      "title": "Principal Specialist Sales Engineer, Data Security - Public Sector",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279588007",
-      "date_posted": 1794325297,
-      "flags": []
-    },
-    {
-      "company": "Databricks",
-      "title": "Sr. Solutions Engineer",
-      "location": "Chicago, Illinois; Remote - California; Remote - New York;",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8918565002",
-      "date_posted": 1794322643,
-      "flags": []
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Internal Audit Manager",
-      "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8359926?gh_jid=8359926",
-      "date_posted": 1794322055,
-      "flags": []
-    },
-    {
-      "company": "Carvana",
-      "title": "Quality Assurance Coordinator - ADESA Golden Gate",
-      "location": "Tracy, CA",
-      "url": "https://www.carvana.com/careers/apply?gh_jid=8371590",
-      "date_posted": 1794319592,
-      "flags": []
-    },
-    {
-      "company": "Datadog",
-      "title": "Technical Account Manager 2 - New York",
-      "location": "New York, New York",
-      "url": "https://careers.datadoghq.com/detail/8357178/?gh_jid=8357178",
-      "date_posted": 1794303354,
-      "flags": []
-    },
-    {
-      "company": "ServiceNow",
-      "title": "Senior Staff Forward Deployed Engineer - Flow",
-      "location": "San Diego, California",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000160763878",
-      "date_posted": 1794273867,
-      "flags": []
-    },
-    {
-      "company": "Pinterest",
-      "title": "Product Design Intern (USA)",
-      "location": "San Francisco, CA, US; Remote",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8350814",
-      "date_posted": 1794272331,
-      "flags": []
-    },
-    {
-      "company": "Coinbase",
-      "title": "Staff Software Engineer, AI Developer Productivity",
-      "location": "Remote",
-      "url": "https://www.coinbase.com/careers/positions/8366842?gh_jid=8366842",
-      "date_posted": 1794266466,
-      "flags": []
-    },
-    {
-      "company": "Roblox",
-      "title": "Principal Product Manager, Content Platform",
-      "location": "San Mateo, CA",
-      "url": "https://careers.roblox.com/jobs/8364312?gh_jid=8364312",
-      "date_posted": 1794266452,
-      "flags": []
-    },
-    {
-      "company": "Plaid",
-      "title": "Product Communications Manager",
-      "location": "New York City Office",
-      "url": "https://jobs.ashbyhq.com/plaid/7c89a775-c8b0-4a31-9e98-1e856a29ac3e/application",
-      "date_posted": 1794266068,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Solutions Architect, Metronome (AI Native)",
-      "location": "San Francisco, Seattle, US-Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8368260",
-      "date_posted": 1794264804,
-      "flags": []
-    },
-    {
-      "company": "Waymo",
-      "title": "Technical Program Manager, Hardware Modules",
-      "location": "Mountain View, CA, USA; San Francisco, CA",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8360841",
-      "date_posted": 1794263964,
       "flags": []
     }
   ]
