@@ -3,9 +3,73 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-02T09:02:12.172Z",
+  "generated_at": "2026-12-02T18:12:57.569Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Mongodb",
+      "title": "Senior Financial Analyst",
+      "location": "New York City",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8417337",
+      "date_posted": 1796234174,
+      "flags": []
+    },
+    {
+      "company": "Datadog",
+      "title": "Product Manager II, Open Telemetry",
+      "location": "New York, New York",
+      "url": "https://careers.datadoghq.com/detail/8438412/?gh_jid=8438412",
+      "date_posted": 1796233715,
+      "flags": []
+    },
+    {
+      "company": "Stripe",
+      "title": "Specialist Solutions Architect, Tax",
+      "location": "AMER",
+      "url": "https://stripe.com/jobs/search?gh_jid=8331459",
+      "date_posted": 1796232000,
+      "flags": []
+    },
+    {
+      "company": "Netskope",
+      "title": "Sr. Analyst, Corporate Finance",
+      "location": "Santa Clara, California",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8438235",
+      "date_posted": 1796230789,
+      "flags": []
+    },
+    {
+      "company": "Okta",
+      "title": "Staff Technical Program Manager, PSIRT",
+      "location": "San Francisco, CA",
+      "url": "https://www.okta.com/company/careers/opportunity/8431497?gh_jid=8431497",
+      "date_posted": 1796230004,
+      "flags": []
+    },
+    {
+      "company": "Toast",
+      "title": "Software Engineering Manager II, Retail",
+      "location": "Remote",
+      "url": "https://careers.toasttab.com/jobs?gh_jid=8403418",
+      "date_posted": 1796228850,
+      "flags": []
+    },
+    {
+      "company": "Dropbox",
+      "title": "Senior Program Manager, Talent Acquisition Strategy",
+      "location": "Remote - US: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8405839?gh_jid=8405839",
+      "date_posted": 1796227930,
+      "flags": []
+    },
+    {
+      "company": "Brex",
+      "title": "Solutions Consultant, Banking",
+      "location": "Seattle, Washington",
+      "url": "https://www.brex.com/careers/8968805002?gh_jid=8968805002",
+      "date_posted": 1796227853,
+      "flags": []
+    },
     {
       "company": "Mongodb",
       "title": "Product Manager, Tax and Treasury Systems",
@@ -15,11 +79,27 @@
       "flags": []
     },
     {
+      "company": "Verkada",
+      "title": "Staff Frontend Engineer - Mapping & Spatial Platform",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5313911007",
+      "date_posted": 1796181611,
+      "flags": []
+    },
+    {
       "company": "Affirm",
       "title": "Software Engineer I, Fullstack (Disputes Platform)",
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8221921003",
       "date_posted": 1796176413,
+      "flags": []
+    },
+    {
+      "company": "Coinbase",
+      "title": "Sr. Manager, Platform and Detection Engineering",
+      "location": "Remote",
+      "url": "https://www.coinbase.com/careers/positions/8431808?gh_jid=8431808",
+      "date_posted": 1796175217,
       "flags": []
     },
     {
@@ -71,6 +151,14 @@
       "flags": []
     },
     {
+      "company": "Twilio",
+      "title": "Software Development Engineer 3",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8405803",
+      "date_posted": 1796158949,
+      "flags": []
+    },
+    {
       "company": "Samsara",
       "title": "Sr. Sales Operations Analyst",
       "location": "Remote - AZ; Remote - FL; Remote - GA; Remote - NC; Remote - NV; Remote - PA; Remote - TX",
@@ -103,6 +191,14 @@
       "flags": []
     },
     {
+      "company": "Appfolio",
+      "title": "Sr. Software Engineer - Investor/Owner",
+      "location": "Office Hub - Santa Barbara",
+      "url": "https://jobs.ashbyhq.com/appfolio/3d24c44b-3ba6-400b-8499-a784eadab6ae/application",
+      "date_posted": 1796154813,
+      "flags": []
+    },
+    {
       "company": "Smartsheet",
       "title": "Sr. Software Engineer II, AI Experience (Remote Eligible)",
       "location": "-REMOTE, USA",
@@ -116,6 +212,14 @@
       "location": "Remote - Alabama, USA; Remote - Florida, USA; Remote - Georgia, USA; Remote - North Carolina, USA; Remote - South Carolina",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5308657007",
       "date_posted": 1796150734,
+      "flags": []
+    },
+    {
+      "company": "Affirm",
+      "title": "Software Engineer II, Fullstack (Zero to One Labs)",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003",
+      "date_posted": 1796149695,
       "flags": []
     },
     {
@@ -3106,110 +3210,6 @@
       "location": "Hybrid",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8344893?gh_jid=8344893",
       "date_posted": 1794415321,
-      "flags": []
-    },
-    {
-      "company": "Brex",
-      "title": "Software Engineer, Intern (Summer 2027)",
-      "location": "San Francisco, California",
-      "url": "https://www.brex.com/careers/8936403002?gh_jid=8936403002",
-      "date_posted": 1794414205,
-      "flags": []
-    },
-    {
-      "company": "Waymo",
-      "title": "Badging Program Manager",
-      "location": "Tempe, AZ",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8347977",
-      "date_posted": 1794413930,
-      "flags": []
-    },
-    {
-      "company": "Reddit",
-      "title": "Principal Software Engineer, Infrastructure",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8350761",
-      "date_posted": 1794413240,
-      "flags": []
-    },
-    {
-      "company": "ServiceNow",
-      "title": "Sr Mgr, Sales (Cyber Security & Risk)",
-      "location": "New York, NEW YORK",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161111381",
-      "date_posted": 1794411585,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Product Designer, Treasury",
-      "location": "US / Canada",
-      "url": "https://stripe.com/jobs/search?gh_jid=8205126",
-      "date_posted": 1794406844,
-      "flags": []
-    },
-    {
-      "company": "Datadog",
-      "title": "Manager I, Engineering - Observability Pipelines",
-      "location": "New York, New York",
-      "url": "https://careers.datadoghq.com/detail/8378768/?gh_jid=8378768",
-      "date_posted": 1794406717,
-      "flags": []
-    },
-    {
-      "company": "Point72",
-      "title": "Endpoint Security Engineer, Technology",
-      "location": "New York, NY",
-      "url": "https://boards.greenhouse.io/point72/jobs/8932968002?gh_jid=8932968002",
-      "date_posted": 1794401130,
-      "flags": []
-    },
-    {
-      "company": "Nuro",
-      "title": "Technical Lead Software Engineer, Routing",
-      "location": "Mountain View, California (HQ)",
-      "url": "https://nuro.ai/careersitem?gh_jid=8376286",
-      "date_posted": 1794367709,
-      "flags": []
-    },
-    {
-      "company": "Coinbase",
-      "title": "Strategic Sourcing Intern",
-      "location": "Hybrid - New York, NY",
-      "url": "https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084",
-      "date_posted": 1794363949,
-      "flags": []
-    },
-    {
-      "company": "Netskope",
-      "title": "Vice President, Platform Operations",
-      "location": "United States",
-      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8375879",
-      "date_posted": 1794358128,
-      "flags": []
-    },
-    {
-      "company": "Flexport",
-      "title": "Staff Security Engineer, Product Security",
-      "location": "San Francisco, California",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8374701",
-      "date_posted": 1794356187,
-      "flags": []
-    },
-    {
-      "company": "Roblox",
-      "title": "Software Engineer, ROS Open Platform & AI Enablement",
-      "location": "San Mateo, CA",
-      "url": "https://careers.roblox.com/jobs/8356764?gh_jid=8356764",
-      "date_posted": 1794355917,
-      "flags": []
-    },
-    {
-      "company": "Databricks",
-      "title": "Sr. Technology Partner Director, Security & Observability ISV Partnerships",
-      "location": "United States",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8936511002",
-      "date_posted": 1794354383,
       "flags": []
     }
   ]
