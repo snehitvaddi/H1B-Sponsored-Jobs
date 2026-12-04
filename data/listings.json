@@ -3,9 +3,65 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-03T22:06:17.461Z",
+  "generated_at": "2026-12-04T11:31:57.278Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Cloudflare",
+      "title": "Senior Customer Engineer (Pre-sales), South China",
+      "location": "Distributed",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8413992?gh_jid=8413992",
+      "date_posted": 1796367011,
+      "flags": []
+    },
+    {
+      "company": "Rsa-security",
+      "title": "Software Sr Engineer",
+      "location": "Burlington, MA",
+      "url": "https://ats.rippling.com/rsa-security/jobs/41b15d1b-c763-4c98-a1ee-4552fa12978b",
+      "date_posted": 1796356915,
+      "flags": []
+    },
+    {
+      "company": "Lyft",
+      "title": "Program Manager, AV Operations Launch",
+      "location": "Nashville, TN",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8971629002?gh_jid=8971629002",
+      "date_posted": 1796348176,
+      "flags": []
+    },
+    {
+      "company": "Dropbox",
+      "title": "Technical Account Manager",
+      "location": "Remote - US: All locations",
+      "url": "https://jobs.dropbox.com/listing/8411607?gh_jid=8411607",
+      "date_posted": 1796341575,
+      "flags": []
+    },
+    {
+      "company": "Okta",
+      "title": "Physical Security System Program Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.okta.com/company/careers/opportunity/8439442?gh_jid=8439442",
+      "date_posted": 1796341018,
+      "flags": []
+    },
+    {
+      "company": "Coinbase",
+      "title": "Senior Software Engineer, Test Infrastructure",
+      "location": "Remote",
+      "url": "https://www.coinbase.com/careers/positions/7964406?gh_jid=7964406",
+      "date_posted": 1796338414,
+      "flags": []
+    },
+    {
+      "company": "Zscaler",
+      "title": "Sr Staff Software Engineer- Go/Java (Service Platform & Orchestration)",
+      "location": "Santa Clara, California",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5113110007",
+      "date_posted": 1796336645,
+      "flags": []
+    },
     {
       "company": "Thumbtack",
       "title": "Data Scientist II, Business Analytics",
@@ -372,6 +428,14 @@
       "location": "Seattle, Washington",
       "url": "https://www.brex.com/careers/8968805002?gh_jid=8968805002",
       "date_posted": 1796227853,
+      "flags": []
+    },
+    {
+      "company": "Intersystems",
+      "title": "Principal Technology Architect",
+      "location": "Boston, MA",
+      "url": "https://job-boards.greenhouse.io/intersystems/jobs/7781519003",
+      "date_posted": 1796227275,
       "flags": []
     },
     {
@@ -3144,72 +3208,6 @@
       "location": "Los Angeles; Phoenix; San Diego; Seattle",
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8384766",
       "date_posted": 1794532490,
-      "flags": []
-    },
-    {
-      "company": "Flexport",
-      "title": "Omnichannel Customer Support Program Manager",
-      "location": "Dallas Warehouse",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8384368",
-      "date_posted": 1794529684,
-      "flags": []
-    },
-    {
-      "company": "Okta",
-      "title": "Director, Product Security, PSIRT",
-      "location": "Bellevue, Washington; San Francisco, California",
-      "url": "https://www.okta.com/company/careers/opportunity/8383373?gh_jid=8383373",
-      "date_posted": 1794528481,
-      "flags": [
-        "clearance"
-      ]
-    },
-    {
-      "company": "Affirm",
-      "title": "Staff Software Engineer, Fullstack (Auth Experiences)",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8196747003",
-      "date_posted": 1794525280,
-      "flags": []
-    },
-    {
-      "company": "Klaviyo",
-      "title": "Software Engineer II - Flows Experience",
-      "location": "Boston, MA",
-      "url": "https://www.klaviyo.com/careers/jobs/8199437003?gh_jid=8199437003",
-      "date_posted": 1794521907,
-      "flags": []
-    },
-    {
-      "company": "Verkada",
-      "title": "Lead Product Manager, Access Management",
-      "location": "San Mateo, CA",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5222017007",
-      "date_posted": 1794521562,
-      "flags": []
-    },
-    {
-      "company": "Nuro",
-      "title": "Principal Software Engineer, Performance",
-      "location": "Mountain View, California (HQ)",
-      "url": "https://nuro.ai/careersitem?gh_jid=8384407",
-      "date_posted": 1794521561,
-      "flags": []
-    },
-    {
-      "company": "Reddit",
-      "title": "Product Manager, Ecosystem Relevance",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8148055",
-      "date_posted": 1794520995,
-      "flags": []
-    },
-    {
-      "company": "Snowflake",
-      "title": "Staff Software Engineer",
-      "location": "US-WA-Bellevue",
-      "url": "https://jobs.ashbyhq.com/snowflake/1c8dbe2c-60b3-4d66-a73f-95dffe416626/application",
-      "date_posted": 1794519875,
       "flags": []
     }
   ]
