@@ -3,9 +3,145 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-04T19:43:35.852Z",
+  "generated_at": "2026-12-05T04:21:10.589Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Okta",
+      "title": "Sr. Director, Product Marketing - Auth0",
+      "location": "Bellevue, WA, United States; New York, New York, United States; San Francisco, CA",
+      "url": "https://www.okta.com/company/careers/opportunity/8430605?gh_jid=8430605",
+      "date_posted": 1796428961,
+      "flags": []
+    },
+    {
+      "company": "Cloudflare",
+      "title": "Senior Growth Marketing Manager",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8384204?gh_jid=8384204",
+      "date_posted": 1796428373,
+      "flags": []
+    },
+    {
+      "company": "Roblox",
+      "title": "Executive Business Partner, Data, Science and Analytics",
+      "location": "San Mateo, CA",
+      "url": "https://careers.roblox.com/jobs/8447875?gh_jid=8447875",
+      "date_posted": 1796428200,
+      "flags": []
+    },
+    {
+      "company": "Flexport",
+      "title": "Software Engineer II, Warehouse Management Systems",
+      "location": "Bellevue, Washington",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8448613",
+      "date_posted": 1796427081,
+      "flags": []
+    },
+    {
+      "company": "Twilio",
+      "title": "Staff Software Engineer, Backend",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8447760",
+      "date_posted": 1796422251,
+      "flags": []
+    },
+    {
+      "company": "Dropbox",
+      "title": "Senior Field Event Marketing Manager",
+      "location": "Remote - US: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8411745?gh_jid=8411745",
+      "date_posted": 1796421832,
+      "flags": []
+    },
+    {
+      "company": "Mongodb",
+      "title": "Senior Financial Analyst",
+      "location": "Austin; New York City; Palo Alto",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8393141",
+      "date_posted": 1796421051,
+      "flags": []
+    },
+    {
+      "company": "Natera",
+      "title": "Sr Product Manager",
+      "location": "US Remote",
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6225774004",
+      "date_posted": 1796420344,
+      "flags": []
+    },
+    {
+      "company": "Samsara",
+      "title": "Director, Finance",
+      "location": "Remote",
+      "url": "https://www.samsara.com/company/careers/roles/8175608?gh_jid=8175608",
+      "date_posted": 1796417879,
+      "flags": []
+    },
+    {
+      "company": "Snowflake",
+      "title": "Staff Technical Program Manager, AI/ML",
+      "location": "US-CA-Menlo Park",
+      "url": "https://jobs.ashbyhq.com/snowflake/820669bf-939c-406a-850b-805825b0b6a5/application",
+      "date_posted": 1796417090,
+      "flags": []
+    },
+    {
+      "company": "Brex",
+      "title": "Finance Manager, Commissions",
+      "location": "San Francisco, California",
+      "url": "https://www.brex.com/careers/8973057002?gh_jid=8973057002",
+      "date_posted": 1796416895,
+      "flags": []
+    },
+    {
+      "company": "Toast",
+      "title": "Software Engineer, Toast Delivery Services",
+      "location": "Remote",
+      "url": "https://careers.toasttab.com/jobs?gh_jid=8167216",
+      "date_posted": 1796415433,
+      "flags": []
+    },
+    {
+      "company": "Zscaler",
+      "title": "Regional Sales Operations Manager",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5316333007",
+      "date_posted": 1796414921,
+      "flags": []
+    },
+    {
+      "company": "Affirm",
+      "title": "Software Engineer I, Backend",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
+      "date_posted": 1796412166,
+      "flags": []
+    },
+    {
+      "company": "Datadog",
+      "title": "Senior Sales Engineer - Key Accounts",
+      "location": "Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote",
+      "url": "https://careers.datadoghq.com/detail/8443242/?gh_jid=8443242",
+      "date_posted": 1796410637,
+      "flags": []
+    },
+    {
+      "company": "Verkada",
+      "title": "Customer Success Manager - Federal Executive Protection and Residential Security",
+      "location": "Washington, D.C.",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5317243007",
+      "date_posted": 1796410371,
+      "flags": []
+    },
+    {
+      "company": "Stripe",
+      "title": "Technical Program Manager, Security",
+      "location": "NYC-Privy",
+      "url": "https://stripe.com/jobs/search?gh_jid=8431441",
+      "date_posted": 1796408001,
+      "flags": []
+    },
     {
       "company": "AbbVie",
       "title": "Maintenance Technician III (Instrumentation Technician)",
@@ -3072,142 +3208,6 @@
       "location": "Remote",
       "url": "https://careers.toasttab.com/jobs?gh_jid=8383535",
       "date_posted": 1794608848,
-      "flags": []
-    },
-    {
-      "company": "Okta",
-      "title": "Staff Software Engineer - Okta Identity Governance",
-      "location": "San Francisco, California",
-      "url": "https://www.okta.com/company/careers/opportunity/8373834?gh_jid=8373834",
-      "date_posted": 1794608229,
-      "flags": []
-    },
-    {
-      "company": "ServiceNow",
-      "title": "Staff Security Engineer (Compliance) - Moveworks",
-      "location": "Mountain View, CALIFORNIA",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161585342",
-      "date_posted": 1794608143,
-      "flags": []
-    },
-    {
-      "company": "ServiceNow",
-      "title": "Senior Staff Security Engineer, AI Safeguards - Moveworks",
-      "location": "Mountain View, CALIFORNIA",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161586589",
-      "date_posted": 1794608001,
-      "flags": []
-    },
-    {
-      "company": "ServiceNow",
-      "title": "Customer Success Executive",
-      "location": "Santa Clara, CALIFORNIA",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161584669",
-      "date_posted": 1794607334,
-      "flags": []
-    },
-    {
-      "company": "Databricks",
-      "title": "Strategy & Execution Manager - Deal Desk Transformation",
-      "location": "Mountain View, California; San Francisco, California",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8762400002",
-      "date_posted": 1794607131,
-      "flags": []
-    },
-    {
-      "company": "Tiger Analytics Inc.",
-      "title": "Forward Deployed Engineer (FDE) - GenAI / Agentic AI",
-      "location": "Remote",
-      "url": "https://jobs.workable.com/view/epNh7DhAkyxDunaq7Xig44/remote-forward-deployed-engineer-(fde)---genai-%2F-agentic-ai-in-united-states-at-tiger-analytics-inc.",
-      "date_posted": 1794606930,
-      "flags": []
-    },
-    {
-      "company": "Dropbox",
-      "title": "Implementation Architect",
-      "location": "Remote - US: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8374438?gh_jid=8374438",
-      "date_posted": 1794606625,
-      "flags": []
-    },
-    {
-      "company": "Natera",
-      "title": "Manager, Software Engineering",
-      "location": "US Remote",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6260848004",
-      "date_posted": 1794606238,
-      "flags": []
-    },
-    {
-      "company": "Roblox",
-      "title": "Principal Software Engineer, Creator Analytics",
-      "location": "San Mateo, CA",
-      "url": "https://careers.roblox.com/jobs/8310779?gh_jid=8310779",
-      "date_posted": 1794602362,
-      "flags": []
-    },
-    {
-      "company": "Twilio",
-      "title": "Principal, Product Manager ( L5)",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8386024",
-      "date_posted": 1794600512,
-      "flags": []
-    },
-    {
-      "company": "Lyft",
-      "title": "SVP, Chief Communications Officer",
-      "location": "San Francisco, CA",
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8927801002?gh_jid=8927801002",
-      "date_posted": 1794599938,
-      "flags": []
-    },
-    {
-      "company": "Carvana",
-      "title": "Customer Service Delivery Advocate",
-      "location": "Knoxville, TN",
-      "url": "https://www.carvana.com/careers/apply?gh_jid=8386286",
-      "date_posted": 1794597827,
-      "flags": []
-    },
-    {
-      "company": "Samsara",
-      "title": "Sr. Hardware Reliability Engineer",
-      "location": "San Francisco - SF9",
-      "url": "https://www.samsara.com/company/careers/roles/8374813?gh_jid=8374813",
-      "date_posted": 1794596076,
-      "flags": []
-    },
-    {
-      "company": "Snowflake",
-      "title": "Senior Product Manager - Openflow",
-      "location": "US-WA-Bellevue",
-      "url": "https://jobs.ashbyhq.com/snowflake/61d48d79-aeb8-45fb-806a-5b6e9f625de7/application",
-      "date_posted": 1794592977,
-      "flags": []
-    },
-    {
-      "company": "Roblox",
-      "title": "Senior Machine Learning Engineer, Behavioral Detection",
-      "location": "San Mateo, CA",
-      "url": "https://careers.roblox.com/jobs/8311549?gh_jid=8311549",
-      "date_posted": 1794592072,
-      "flags": []
-    },
-    {
-      "company": "Airbnb",
-      "title": "Software Engineer, Profile & Community, Web",
-      "location": "Remote",
-      "url": "https://careers.airbnb.com/positions/8386065?gh_jid=8386065",
-      "date_posted": 1794591587,
-      "flags": []
-    },
-    {
-      "company": "Coinbase",
-      "title": "Staff Software Engineer, TRUST Network",
-      "location": "Remote",
-      "url": "https://www.coinbase.com/careers/positions/8368472?gh_jid=8368472",
-      "date_posted": 1794590185,
       "flags": []
     }
   ]
