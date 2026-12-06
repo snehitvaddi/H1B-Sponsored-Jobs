@@ -3,9 +3,17 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-05T19:16:07.415Z",
+  "generated_at": "2026-12-06T03:56:06.485Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Nexus-it",
+      "title": "Security Operations Center (SOC) Analyst",
+      "location": "Salt Lake City, UT",
+      "url": "https://ats.rippling.com/nexus-it/jobs/ee8c64e8-ef99-4a29-8a0c-14eac6286483",
+      "date_posted": 1796522492,
+      "flags": []
+    },
     {
       "company": "Okta",
       "title": "Sr. Director, Product Marketing - Auth0",
@@ -3200,14 +3208,6 @@
       "location": "East Coast",
       "url": "https://www.rubrik.com/company/careers/departments/job.8350545?gh_jid=8350545",
       "date_posted": 1794609314,
-      "flags": []
-    },
-    {
-      "company": "Toast",
-      "title": "Principal Product Manager - Catering & Events",
-      "location": "Remote",
-      "url": "https://careers.toasttab.com/jobs?gh_jid=8383535",
-      "date_posted": 1794608848,
       "flags": []
     }
   ]
