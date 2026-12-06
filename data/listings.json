@@ -3,9 +3,17 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-06T03:56:06.485Z",
+  "generated_at": "2026-12-06T19:17:13.378Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Cloudflare",
+      "title": "Manager, Customer Engineering (China)",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8387744?gh_jid=8387744",
+      "date_posted": 1796566320,
+      "flags": []
+    },
     {
       "company": "Nexus-it",
       "title": "Security Operations Center (SOC) Analyst",
@@ -3200,14 +3208,6 @@
       "location": "San Francisco, California",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8386745",
       "date_posted": 1794609821,
-      "flags": []
-    },
-    {
-      "company": "Rubrik",
-      "title": "Sales Engineer, SaaS Product Specialist",
-      "location": "East Coast",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8350545?gh_jid=8350545",
-      "date_posted": 1794609314,
       "flags": []
     }
   ]
