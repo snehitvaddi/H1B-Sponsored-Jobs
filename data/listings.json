@@ -3,7 +3,7 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-06T19:17:13.378Z",
+  "generated_at": "2026-12-07T04:15:47.223Z",
   "count": 400,
   "jobs": [
     {
@@ -844,6 +844,14 @@
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003",
       "date_posted": 1796149695,
+      "flags": []
+    },
+    {
+      "company": "Databricks",
+      "title": "Sr. Solutions Architect, CustomerLake",
+      "location": "United States",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927839002",
+      "date_posted": 1796148505,
       "flags": []
     },
     {
@@ -3200,14 +3208,6 @@
       "location": "Mountain View, California (HQ)",
       "url": "https://nuro.ai/careersitem?gh_jid=8386877",
       "date_posted": 1794610362,
-      "flags": []
-    },
-    {
-      "company": "Flexport",
-      "title": "Senior Growth Marketing Manager",
-      "location": "San Francisco, California",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8386745",
-      "date_posted": 1794609821,
       "flags": []
     }
   ]
