@@ -3,9 +3,131 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-08T08:11:47.006Z",
+  "generated_at": "2026-12-08T22:25:23.205Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Okta",
+      "title": "Staff Site Reliability Engineer",
+      "location": "Washington D.C.",
+      "url": "https://www.okta.com/company/careers/opportunity/8464418?gh_jid=8464418",
+      "date_posted": 1796765191,
+      "flags": [
+        "clearance"
+      ]
+    },
+    {
+      "company": "Roblox",
+      "title": "Senior Software Engineer - Compute Cells RKS",
+      "location": "San Mateo, CA",
+      "url": "https://careers.roblox.com/jobs/8440682?gh_jid=8440682",
+      "date_posted": 1796764112,
+      "flags": []
+    },
+    {
+      "company": "Anaplan",
+      "title": "Sr. Solution Architect, Professional Services - Retail",
+      "location": "Miami",
+      "url": "https://job-boards.greenhouse.io/anaplan/jobs/8686851002",
+      "date_posted": 1796763035,
+      "flags": []
+    },
+    {
+      "company": "Smartsheet",
+      "title": "Sr. Systems Engineer II (Remote Eligible)",
+      "location": "Bellevue, WA",
+      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8464704",
+      "date_posted": 1796762086,
+      "flags": []
+    },
+    {
+      "company": "Coinbase",
+      "title": "Senior Software Engineer (Institutional, Financing)",
+      "location": "Remote",
+      "url": "https://www.coinbase.com/careers/positions/8414791?gh_jid=8414791",
+      "date_posted": 1796761395,
+      "flags": []
+    },
+    {
+      "company": "Snowflake",
+      "title": "Events Program Manager",
+      "location": "US-CA-Dublin",
+      "url": "https://jobs.ashbyhq.com/snowflake/35320566-ce01-4204-b366-80b1b914c785/application",
+      "date_posted": 1796760734,
+      "flags": []
+    },
+    {
+      "company": "Reddit",
+      "title": "Staff People Analytics Engineer",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8444915",
+      "date_posted": 1796760688,
+      "flags": []
+    },
+    {
+      "company": "Stripe",
+      "title": "Product Designer, Design AI",
+      "location": "US / Canada",
+      "url": "https://stripe.com/jobs/search?gh_jid=8464591",
+      "date_posted": 1796760672,
+      "flags": []
+    },
+    {
+      "company": "Mongodb",
+      "title": "Commercial Account Manager",
+      "location": "Austin; Boston",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8464509",
+      "date_posted": 1796760509,
+      "flags": []
+    },
+    {
+      "company": "Waymo",
+      "title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
+      "location": "Mountain View, California",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8464008",
+      "date_posted": 1796760162,
+      "flags": []
+    },
+    {
+      "company": "Databricks",
+      "title": "Solutions Architect - Public Sector (SLED)",
+      "location": "Austin, Texas; Philadelphia, Pennsylvania",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969148002",
+      "date_posted": 1796759007,
+      "flags": []
+    },
+    {
+      "company": "Pinterest",
+      "title": "Sr. Software Engineer, Big Data, tvScientific",
+      "location": "San Francisco, CA, US; Remote",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8402429",
+      "date_posted": 1796757639,
+      "flags": []
+    },
+    {
+      "company": "Plaid",
+      "title": "Software Engineer",
+      "location": "New York City Office",
+      "url": "https://jobs.ashbyhq.com/plaid/9d0d825c-08be-4460-82f1-ef464029d588/application",
+      "date_posted": 1796740711,
+      "flags": []
+    },
+    {
+      "company": "Avalara",
+      "title": "Partner Success Manager",
+      "location": "Remote",
+      "url": "https://app.careerpuck.com/job-board/avalara/job/2026-18499",
+      "date_posted": 1796731385,
+      "flags": []
+    },
+    {
+      "company": "Cloudflare",
+      "title": "Manager, Customer Engineer, Japan",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8413081?gh_jid=8413081",
+      "date_posted": 1796719616,
+      "flags": []
+    },
     {
       "company": "Snowflake",
       "title": "Senior Forward Deployed Engineer - AI/ML",
@@ -604,6 +726,14 @@
       "location": "San Francisco - SF9",
       "url": "https://www.samsara.com/company/careers/roles/8433297?gh_jid=8433297",
       "date_posted": 1796320524,
+      "flags": []
+    },
+    {
+      "company": "Thumbtack",
+      "title": "Full-Stack Engineer, AI Platform",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/thumbtack/f8e13e37-c559-49e1-9b52-5871ce5cf2ae/application",
+      "date_posted": 1796320395,
       "flags": []
     },
     {
@@ -3080,134 +3210,6 @@
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8395504",
       "date_posted": 1794924924,
-      "flags": []
-    },
-    {
-      "company": "Point72",
-      "title": "Machine Learning Infrastructure Engineer, Technology",
-      "location": "New York, NY",
-      "url": "https://boards.greenhouse.io/point72/jobs/8945315002?gh_jid=8945315002",
-      "date_posted": 1794922528,
-      "flags": []
-    },
-    {
-      "company": "Natera",
-      "title": "Patient Outreach and Support Specialist-Temp",
-      "location": "US Remote",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6263353004",
-      "date_posted": 1794890060,
-      "flags": []
-    },
-    {
-      "company": "Pinterest",
-      "title": "Technical Program Manager II",
-      "location": "San Francisco, CA, US; Remote",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8369211",
-      "date_posted": 1794884167,
-      "flags": []
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Public Relations Associate, APJC",
-      "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8384969?gh_jid=8384969",
-      "date_posted": 1794880520,
-      "flags": []
-    },
-    {
-      "company": "Verkada",
-      "title": "Physical Security Operations, Senior Manager",
-      "location": "San Mateo, CA",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5292895007",
-      "date_posted": 1794874603,
-      "flags": []
-    },
-    {
-      "company": "Tiger Analytics Inc.",
-      "title": "Forward Deployed Solutions Architect, Agentic Commerce Trust",
-      "location": "United States",
-      "url": "https://apply.workable.com/j/822FEE64C1/apply",
-      "date_posted": 1794873600,
-      "flags": []
-    },
-    {
-      "company": "Coinbase",
-      "title": "Senior Analytics Engineer",
-      "location": "Remote",
-      "url": "https://www.coinbase.com/careers/positions/8394402?gh_jid=8394402",
-      "date_posted": 1794871754,
-      "flags": []
-    },
-    {
-      "company": "Nuro",
-      "title": "ML Research Scientist, Active Learning",
-      "location": "Mountain View, California (HQ)",
-      "url": "https://nuro.ai/careersitem?gh_jid=8341046",
-      "date_posted": 1794871746,
-      "flags": []
-    },
-    {
-      "company": "Airbnb",
-      "title": "Senior Data Scientist, Trust (ML/Algo)",
-      "location": "Remote",
-      "url": "https://careers.airbnb.com/positions/8394151?gh_jid=8394151",
-      "date_posted": 1794867018,
-      "flags": []
-    },
-    {
-      "company": "Datadog",
-      "title": "Senior Forward Deployed Engineer",
-      "location": "New York, New York",
-      "url": "https://careers.datadoghq.com/detail/8346224/?gh_jid=8346224",
-      "date_posted": 1794866475,
-      "flags": []
-    },
-    {
-      "company": "Zscaler",
-      "title": "Principal Technical Program Manager",
-      "location": "Santa Clara, California",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5291938007",
-      "date_posted": 1794864812,
-      "flags": []
-    },
-    {
-      "company": "Twilio",
-      "title": "Software Engineer (L2)",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8131089",
-      "date_posted": 1794863441,
-      "flags": []
-    },
-    {
-      "company": "Samsara",
-      "title": "Sr. Growth Marketing Manager - New Products",
-      "location": "Remote",
-      "url": "https://www.samsara.com/company/careers/roles/8386261?gh_jid=8386261",
-      "date_posted": 1794862457,
-      "flags": []
-    },
-    {
-      "company": "Databricks",
-      "title": "Solutions Architect - Agencies",
-      "location": "Northeast",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8909208002",
-      "date_posted": 1794862334,
-      "flags": []
-    },
-    {
-      "company": "Snowflake",
-      "title": "Principal Software Engineer (Outer Loop), Engineering Systems",
-      "location": "US-CA-Menlo Park",
-      "url": "https://jobs.ashbyhq.com/snowflake/850fe52e-5137-4fbb-966a-ef8e89cf6245/application",
-      "date_posted": 1794862181,
-      "flags": []
-    },
-    {
-      "company": "Netskope",
-      "title": "Staff Data SRE",
-      "location": "Santa Clara, California",
-      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8394120",
-      "date_posted": 1794861768,
       "flags": []
     }
   ]
