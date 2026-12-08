@@ -3,9 +3,193 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-07T04:15:47.223Z",
+  "generated_at": "2026-12-08T00:31:59.492Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Cloudflare",
+      "title": "Senior Customer Engineer, Enterprise - North Central",
+      "location": "Distributed",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8439590?gh_jid=8439590",
+      "date_posted": 1796686251,
+      "flags": []
+    },
+    {
+      "company": "Dropbox",
+      "title": "Staff Product Designer",
+      "location": "Remote - US: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8417417?gh_jid=8417417",
+      "date_posted": 1796685522,
+      "flags": []
+    },
+    {
+      "company": "Reddit",
+      "title": "Program Manager, Learning Management Systems (LMS)",
+      "location": "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8411902",
+      "date_posted": 1796683909,
+      "flags": []
+    },
+    {
+      "company": "Mongodb",
+      "title": "Senior Solutions Architect, Public Sector",
+      "location": "Tysons",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8439327",
+      "date_posted": 1796680527,
+      "flags": []
+    },
+    {
+      "company": "Stripe",
+      "title": "Specialist Solutions Architect, Billing",
+      "location": "AMER",
+      "url": "https://stripe.com/jobs/search?gh_jid=8146604",
+      "date_posted": 1796680391,
+      "flags": []
+    },
+    {
+      "company": "Airbnb",
+      "title": "Staff Technical Program Manager, App & Cloud Infrastructure",
+      "location": "United States",
+      "url": "https://careers.airbnb.com/positions/8458256?gh_jid=8458256",
+      "date_posted": 1796679036,
+      "flags": []
+    },
+    {
+      "company": "Waymo",
+      "title": "Systems Engineer, Motion Planning",
+      "location": "Mountain View, CA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8458106",
+      "date_posted": 1796678342,
+      "flags": []
+    },
+    {
+      "company": "Rubrik",
+      "title": "Field Marketing Manager - Great Lakes",
+      "location": "United States",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8417733?gh_jid=8417733",
+      "date_posted": 1796678103,
+      "flags": []
+    },
+    {
+      "company": "Roblox",
+      "title": "Senior/Principal AI Platform Engineer, Foundation AI",
+      "location": "San Mateo, CA",
+      "url": "https://careers.roblox.com/jobs/8407613?gh_jid=8407613",
+      "date_posted": 1796677801,
+      "flags": []
+    },
+    {
+      "company": "Okta",
+      "title": "Workplace Sustainability Project Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.okta.com/company/careers/opportunity/8431725?gh_jid=8431725",
+      "date_posted": 1796677140,
+      "flags": []
+    },
+    {
+      "company": "Brex",
+      "title": "Senior Solutions Consultant",
+      "location": "Seattle, Washington",
+      "url": "https://www.brex.com/careers/8974948002?gh_jid=8974948002",
+      "date_posted": 1796676332,
+      "flags": []
+    },
+    {
+      "company": "Natera",
+      "title": "Director, Data & AI Governance",
+      "location": "US Remote",
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6274165004",
+      "date_posted": 1796676234,
+      "flags": []
+    },
+    {
+      "company": "Pinterest",
+      "title": "Director of Product Management, Safety",
+      "location": "San Francisco, CA, US; Seattle, WA, US; Remote",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430338",
+      "date_posted": 1796676120,
+      "flags": []
+    },
+    {
+      "company": "Lyft",
+      "title": "AV Support Associate, Customer Care Operations",
+      "location": "Nashville, TN",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8971621002?gh_jid=8971621002",
+      "date_posted": 1796675858,
+      "flags": []
+    },
+    {
+      "company": "Datadog",
+      "title": "Program Manager - Technical Solutions Enablement",
+      "location": "New York, New York",
+      "url": "https://careers.datadoghq.com/detail/8448593/?gh_jid=8448593",
+      "date_posted": 1796674911,
+      "flags": []
+    },
+    {
+      "company": "Databricks",
+      "title": "Senior Forward Deployed Engineer (Retail)",
+      "location": "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Connecticut; Dallas, Texas; Denver, Colorado; Detroit, Michigan; Florida, United States; Indiana; Kansas City, Missouri; Los Angeles, California; Minnesota; Nevada; New Jersey; New Mexico; New York City, New York; Ohio; Phoenix, Arizona; San Francisco, California; Wisconsin",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002",
+      "date_posted": 1796672713,
+      "flags": []
+    },
+    {
+      "company": "Snowflake",
+      "title": "Staff Software Engineer, Continuous Integration",
+      "location": "US-WA-Bellevue",
+      "url": "https://jobs.ashbyhq.com/snowflake/9303d19f-cf79-4ec3-a071-23130e0f76d4/application",
+      "date_posted": 1796671803,
+      "flags": []
+    },
+    {
+      "company": "Affirm",
+      "title": "Staff Product Designer, Loyalty Buyer Protection",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8215882003",
+      "date_posted": 1796670620,
+      "flags": []
+    },
+    {
+      "company": "Twilio",
+      "title": "Architect, Software Engineering",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8448058",
+      "date_posted": 1796668547,
+      "flags": []
+    },
+    {
+      "company": "Gusto",
+      "title": "Senior Payroll Specialist",
+      "location": "Denver, CO - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8457594",
+      "date_posted": 1796664773,
+      "flags": []
+    },
+    {
+      "company": "Klaviyo",
+      "title": "Senior Product Marketing Manager, AI - Composer",
+      "location": "Boston, MA",
+      "url": "https://www.klaviyo.com/careers/jobs/8225566003?gh_jid=8225566003",
+      "date_posted": 1796654111,
+      "flags": []
+    },
+    {
+      "company": "Samsara",
+      "title": "Sr. Program Manager, Partner Operations & Experience",
+      "location": "Remote - DC; Remote - NJ; Remote - NYC; Remote - SF Bay Area; Remote - VA",
+      "url": "https://www.samsara.com/company/careers/roles/8412704?gh_jid=8412704",
+      "date_posted": 1796648324,
+      "flags": []
+    },
+    {
+      "company": "Tiger Analytics Inc.",
+      "title": "Senior Data Scientist - Banking or Financial Services",
+      "location": "Atlanta, Georgia",
+      "url": "https://apply.workable.com/j/A6B4613E11/apply",
+      "date_posted": 1796601600,
+      "flags": []
+    },
     {
       "company": "Cloudflare",
       "title": "Manager, Customer Engineering (China)",
@@ -116,6 +300,14 @@
       "location": "Remote",
       "url": "https://careers.toasttab.com/jobs?gh_jid=8167216",
       "date_posted": 1796415433,
+      "flags": []
+    },
+    {
+      "company": "Toast",
+      "title": "Senior Product Manager - Segment Lead",
+      "location": "Remote",
+      "url": "https://careers.toasttab.com/jobs?gh_jid=8442991",
+      "date_posted": 1796415126,
       "flags": []
     },
     {
@@ -3016,198 +3208,6 @@
       "location": "San Francisco HQ",
       "url": "https://jobs.ashbyhq.com/plaid/8315280a-2498-4b41-9b98-621a61c1f4dc/application",
       "date_posted": 1794859215,
-      "flags": []
-    },
-    {
-      "company": "Mongodb",
-      "title": "Principal Engagement Architect",
-      "location": "New York City",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8367498",
-      "date_posted": 1794858502,
-      "flags": []
-    },
-    {
-      "company": "Roblox",
-      "title": "Senior Software Engineer-ML Platform",
-      "location": "San Mateo, CA",
-      "url": "https://careers.roblox.com/jobs/8268776?gh_jid=8268776",
-      "date_posted": 1794856625,
-      "flags": []
-    },
-    {
-      "company": "Okta",
-      "title": "Senior Software Engineer (Frontend) - MFA, Assurance, Policies and Hybrid Access",
-      "location": "San Francisco, California",
-      "url": "https://www.okta.com/company/careers/opportunity/8238010?gh_jid=8238010",
-      "date_posted": 1794855578,
-      "flags": []
-    },
-    {
-      "company": "Dropbox",
-      "title": "Senior Account Executive",
-      "location": "Remote - US: Select locations",
-      "url": "https://job-boards.greenhouse.io/dropbox/jobs/8359398",
-      "date_posted": 1794855400,
-      "flags": []
-    },
-    {
-      "company": "Snowflake",
-      "title": "Senior Software Engineer - Elastic Global Services",
-      "location": "US-CA-Menlo Park",
-      "url": "https://jobs.ashbyhq.com/snowflake/829e9786-6661-4134-b7cd-aef3bed75c1c/application",
-      "date_posted": 1794854945,
-      "flags": []
-    },
-    {
-      "company": "Asana",
-      "title": "SMB Account Executive",
-      "location": "Chicago",
-      "url": "https://www.asana.com/jobs/apply/8357334?gh_jid=8357334",
-      "date_posted": 1794854847,
-      "flags": []
-    },
-    {
-      "company": "Toast",
-      "title": "Senior Revenue Accountant- Platform Revenue",
-      "location": "Remote",
-      "url": "https://careers.toasttab.com/jobs?gh_jid=8359279",
-      "date_posted": 1794854561,
-      "flags": []
-    },
-    {
-      "company": "ServiceNow",
-      "title": "Forward Deployed Solution Engineer - Applied AI FDE",
-      "location": "Kirkland, Washington",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000161881425",
-      "date_posted": 1794851805,
-      "flags": []
-    },
-    {
-      "company": "Carvana",
-      "title": "Customer Service Delivery Advocate- 4 day work week!",
-      "location": "Tolleson, AZ",
-      "url": "https://www.carvana.com/careers/apply?gh_jid=8393542",
-      "date_posted": 1794851275,
-      "flags": []
-    },
-    {
-      "company": "Zscaler",
-      "title": "Staff Security Engineer (Identity & Access Systems)",
-      "location": "Santa Clara, California",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5263590007",
-      "date_posted": 1794850978,
-      "flags": []
-    },
-    {
-      "company": "Liveramp-inc",
-      "title": "Senior Deal Desk Analyst",
-      "location": "San Francisco, CA",
-      "url": "https://jobs.ashbyhq.com/liveramp-inc/a1b1a7e3-f80d-4218-94f6-e58d5227ea79/application",
-      "date_posted": 1794850380,
-      "flags": []
-    },
-    {
-      "company": "Airbnb",
-      "title": "Program Manager, North America Policy",
-      "location": "United States",
-      "url": "https://careers.airbnb.com/positions/8393253?gh_jid=8393253",
-      "date_posted": 1794849696,
-      "flags": []
-    },
-    {
-      "company": "Twilio",
-      "title": "Strategic Account Executive 4",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8356811",
-      "date_posted": 1794847024,
-      "flags": []
-    },
-    {
-      "company": "Mongodb",
-      "title": "Customer Success Manager",
-      "location": "Los Angeles; Salt Lake City; San Diego",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8384442",
-      "date_posted": 1794846345,
-      "flags": []
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Principal Software Engineer, Identity & Access Management",
-      "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8383577?gh_jid=8383577",
-      "date_posted": 1794845690,
-      "flags": []
-    },
-    {
-      "company": "Coinbase",
-      "title": "Senior Software Engineer, TRUST Network",
-      "location": "Remote",
-      "url": "https://www.coinbase.com/careers/positions/8368463?gh_jid=8368463",
-      "date_posted": 1794838951,
-      "flags": []
-    },
-    {
-      "company": "Amazon.com Services LLC",
-      "title": "Data Engineer, SPTC",
-      "location": "Seattle, WA",
-      "url": "https://www.amazon.jobs/en/jobs/10537982/data-engineer-sptc",
-      "date_posted": 1794799866,
-      "flags": []
-    },
-    {
-      "company": "Samsara",
-      "title": "Product Design (Mechanical Engineering) Co-Op",
-      "location": "San Francisco - SF9",
-      "url": "https://www.samsara.com/company/careers/roles/8214590?gh_jid=8214590",
-      "date_posted": 1794768536,
-      "flags": []
-    },
-    {
-      "company": "Zuora",
-      "title": "Customer Solution Engineer, Zuora + Workday Financial Management (FINS)",
-      "location": "Remote",
-      "url": "https://boards.greenhouse.io/zuora/jobs/8387830?gh_jid=8387830",
-      "date_posted": 1794677868,
-      "flags": []
-    },
-    {
-      "company": "Toast",
-      "title": "Staff Machine Learning Engineer - Vision AI",
-      "location": "Remote",
-      "url": "https://careers.toasttab.com/jobs?gh_jid=8368738",
-      "date_posted": 1794623511,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Solutions Architect, Metronome (Startups)",
-      "location": "United States",
-      "url": "https://job-boards.greenhouse.io/embed/job_app?for=stripe&token=8338839",
-      "date_posted": 1794621707,
-      "flags": []
-    },
-    {
-      "company": "Roblox",
-      "title": "Senior Software Engineer, Roblox OS",
-      "location": "San Mateo, CA",
-      "url": "https://careers.roblox.com/jobs/8350723?gh_jid=8350723",
-      "date_posted": 1794621365,
-      "flags": []
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Director, Growth Sales (AI & Digital Natives)",
-      "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8383781?gh_jid=8383781",
-      "date_posted": 1794611311,
-      "flags": []
-    },
-    {
-      "company": "Nuro",
-      "title": "Senior Software Engineer, Performance",
-      "location": "Mountain View, California (HQ)",
-      "url": "https://nuro.ai/careersitem?gh_jid=8386877",
-      "date_posted": 1794610362,
       "flags": []
     }
   ]
