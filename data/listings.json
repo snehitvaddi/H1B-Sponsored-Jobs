@@ -3,9 +3,73 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-08T22:25:23.205Z",
+  "generated_at": "2026-12-09T07:40:38.488Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Snowflake",
+      "title": "Staff Software Engineer",
+      "location": "US-CA-Menlo Park",
+      "url": "https://jobs.ashbyhq.com/snowflake/39edc34d-fe15-47f5-a785-f527074362ba/application",
+      "date_posted": 1796777714,
+      "flags": []
+    },
+    {
+      "company": "Zuora",
+      "title": "Manager, Customer Solutions Engineering",
+      "location": "Remote",
+      "url": "https://boards.greenhouse.io/zuora/jobs/8448636?gh_jid=8448636",
+      "date_posted": 1796774861,
+      "flags": []
+    },
+    {
+      "company": "Coursera",
+      "title": "Principal Customer Success Manager",
+      "location": "United States",
+      "url": "https://job-boards.greenhouse.io/coursera/jobs/6284178004",
+      "date_posted": 1796773156,
+      "flags": []
+    },
+    {
+      "company": "Waymo",
+      "title": "FP&A Manager",
+      "location": "Mountain View, CA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8448681",
+      "date_posted": 1796772471,
+      "flags": []
+    },
+    {
+      "company": "Verkada",
+      "title": "Manager, Finance Operations",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5319191007",
+      "date_posted": 1796769433,
+      "flags": []
+    },
+    {
+      "company": "Databricks",
+      "title": "AVP, Field Engineering",
+      "location": "United States",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927855002",
+      "date_posted": 1796769222,
+      "flags": []
+    },
+    {
+      "company": "Stripe",
+      "title": "Software Engineer, Terminal Developer Productivity",
+      "location": "US - San Francisco, Seattle, New York City",
+      "url": "https://stripe.com/jobs/search?gh_jid=8318506",
+      "date_posted": 1796768984,
+      "flags": []
+    },
+    {
+      "company": "Pinterest",
+      "title": "Sr. Staff Machine Learning Engineer, Growth Science",
+      "location": "San Francisco, CA, US; Remote",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8464429",
+      "date_posted": 1796767980,
+      "flags": []
+    },
     {
       "company": "Okta",
       "title": "Staff Site Reliability Engineer",
@@ -3146,70 +3210,6 @@
       "location": "Remote",
       "url": "https://careers.toasttab.com/jobs?gh_jid=8327428",
       "date_posted": 1794934651,
-      "flags": []
-    },
-    {
-      "company": "Carvana",
-      "title": "ADESA Customer Service Representative / Customer Advocate",
-      "location": "Tempe, Arizona",
-      "url": "https://www.carvana.com/careers/apply?gh_jid=8394409",
-      "date_posted": 1794934573,
-      "flags": []
-    },
-    {
-      "company": "Natera",
-      "title": "Senior Clinical Trials Systems Manager",
-      "location": "US Remote",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6261264004",
-      "date_posted": 1794933970,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Forward Deployed AI Accelerator, Marketing",
-      "location": "Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada",
-      "url": "https://stripe.com/jobs/search?gh_jid=8395851",
-      "date_posted": 1794931534,
-      "flags": []
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Senior Software Engineer",
-      "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8383586?gh_jid=8383586",
-      "date_posted": 1794930354,
-      "flags": []
-    },
-    {
-      "company": "Coursera",
-      "title": "Strategic Account Executive",
-      "location": "United States",
-      "url": "https://job-boards.greenhouse.io/coursera/jobs/6263816004",
-      "date_posted": 1794929620,
-      "flags": []
-    },
-    {
-      "company": "Databricks",
-      "title": "Sr. Solutions Engineer",
-      "location": "United States",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8925851002",
-      "date_posted": 1794928995,
-      "flags": []
-    },
-    {
-      "company": "Coinbase",
-      "title": "Senior Software Engineer, Financial Integrity",
-      "location": "Remote",
-      "url": "https://www.coinbase.com/careers/positions/8395582?gh_jid=8395582",
-      "date_posted": 1794927581,
-      "flags": []
-    },
-    {
-      "company": "Reddit",
-      "title": "Manager, Business Risk and AI Automation",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8395504",
-      "date_posted": 1794924924,
       "flags": []
     }
   ]
