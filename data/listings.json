@@ -3,9 +3,129 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-09T07:40:38.488Z",
+  "generated_at": "2026-12-09T23:20:04.462Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Verkada",
+      "title": "Enterprise Solutions Engineering Manager, US East",
+      "location": "New England",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5213832007",
+      "date_posted": 1796853102,
+      "flags": []
+    },
+    {
+      "company": "Anaplan",
+      "title": "Learning Architect & Designer",
+      "location": "Minneapolis",
+      "url": "https://job-boards.greenhouse.io/anaplan/jobs/8971919002",
+      "date_posted": 1796848573,
+      "flags": []
+    },
+    {
+      "company": "Roblox",
+      "title": "Senior Workday Engineer",
+      "location": "San Mateo, CA",
+      "url": "https://careers.roblox.com/jobs/8286836?gh_jid=8286836",
+      "date_posted": 1796848356,
+      "flags": []
+    },
+    {
+      "company": "Natera",
+      "title": "Associate Customer Success Manager, Oncology (Remote, West Coast)",
+      "location": "US Remote",
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6285121004",
+      "date_posted": 1796846555,
+      "flags": []
+    },
+    {
+      "company": "Mongodb",
+      "title": "Senior Solutions Architect",
+      "location": "New York City",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8413989",
+      "date_posted": 1796846298,
+      "flags": []
+    },
+    {
+      "company": "Dropbox",
+      "title": "Staff Infrastructure Software Engineer, Tigris Agent Cloud",
+      "location": "Remote - US: All locations",
+      "url": "https://jobs.dropbox.com/listing/8469722?gh_jid=8469722",
+      "date_posted": 1796845660,
+      "flags": []
+    },
+    {
+      "company": "Asana",
+      "title": "Content Marketing Lead",
+      "location": "San Francisco",
+      "url": "https://www.asana.com/jobs/apply/8470433?gh_jid=8470433",
+      "date_posted": 1796845372,
+      "flags": []
+    },
+    {
+      "company": "Waymo",
+      "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+      "location": "Mountain View, California",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+      "date_posted": 1796845110,
+      "flags": []
+    },
+    {
+      "company": "Snowflake",
+      "title": "Senior Deal Desk Manager",
+      "location": "US-NY-New York",
+      "url": "https://jobs.ashbyhq.com/snowflake/d67d6ffa-b5e8-48ea-b6b4-bf6e0795a150/application",
+      "date_posted": 1796843206,
+      "flags": []
+    },
+    {
+      "company": "Stripe",
+      "title": "Treasury Specialist, Digital Assets",
+      "location": "NYC",
+      "url": "https://stripe.com/jobs/search?gh_jid=8467481",
+      "date_posted": 1796839250,
+      "flags": []
+    },
+    {
+      "company": "Zscaler",
+      "title": "Senior Sales Operations Manager",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5314633007",
+      "date_posted": 1796835620,
+      "flags": []
+    },
+    {
+      "company": "Lyft",
+      "title": "Senior Manager Corporate Communications",
+      "location": "Nashville, TN",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8977408002?gh_jid=8977408002",
+      "date_posted": 1796833597,
+      "flags": []
+    },
+    {
+      "company": "Cloudflare",
+      "title": "Data Analyst, Data Intelligence & Analytics (DIA)",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8431131?gh_jid=8431131",
+      "date_posted": 1796832895,
+      "flags": []
+    },
+    {
+      "company": "Reddit",
+      "title": "Staff Software Engineer, Ads Privacy",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8460571",
+      "date_posted": 1796828444,
+      "flags": []
+    },
+    {
+      "company": "Twilio",
+      "title": "Staff Content Designer",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8417808",
+      "date_posted": 1796823207,
+      "flags": []
+    },
     {
       "company": "Snowflake",
       "title": "Staff Software Engineer",
@@ -366,6 +486,14 @@
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8215882003",
       "date_posted": 1796670620,
+      "flags": []
+    },
+    {
+      "company": "Pinterest",
+      "title": "Engineering Manager II, Observability",
+      "location": "San Francisco, CA, US; Remote",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8399949",
+      "date_posted": 1796670444,
       "flags": []
     },
     {
@@ -3082,134 +3210,6 @@
       "location": "AMER",
       "url": "https://stripe.com/jobs/search?gh_jid=8190038",
       "date_posted": 1794952181,
-      "flags": []
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Senior Data Engineer, Cloudforce One",
-      "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8395358?gh_jid=8395358",
-      "date_posted": 1794952093,
-      "flags": []
-    },
-    {
-      "company": "Natera",
-      "title": "Principal Software Engineer in Test",
-      "location": "US Remote",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6250652004",
-      "date_posted": 1794951823,
-      "flags": []
-    },
-    {
-      "company": "Zuora",
-      "title": "Director, Partner Marketing",
-      "location": "Foster City, California",
-      "url": "https://boards.greenhouse.io/zuora/jobs/8384232?gh_jid=8384232",
-      "date_posted": 1794951720,
-      "flags": []
-    },
-    {
-      "company": "Toast",
-      "title": "Software Engineer II, Support AI",
-      "location": "Remote",
-      "url": "https://careers.toasttab.com/jobs?gh_jid=8386144",
-      "date_posted": 1794949032,
-      "flags": []
-    },
-    {
-      "company": "Rubrik",
-      "title": "Global Head of GSI Solutions Architecture",
-      "location": "Remote",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8385390?gh_jid=8385390",
-      "date_posted": 1794947277,
-      "flags": []
-    },
-    {
-      "company": "Thumbtack",
-      "title": "Senior Program Manager, Vendor and Scaled Operations",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/thumbtack/b99ba30b-4339-4323-ac3e-9b6b0e21bb83/application",
-      "date_posted": 1794946155,
-      "flags": []
-    },
-    {
-      "company": "Lyft",
-      "title": "Analytics Lead, Growth Strategy & Analytics",
-      "location": "San Francisco, CA",
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8948757002?gh_jid=8948757002",
-      "date_posted": 1794945036,
-      "flags": []
-    },
-    {
-      "company": "Affirm",
-      "title": "Senior Software Engineer, Backend (Continuous Delivery)",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8181191003",
-      "date_posted": 1794941298,
-      "flags": []
-    },
-    {
-      "company": "Plaid",
-      "title": "Staff Software Engineer - Alternative Access",
-      "location": "San Francisco HQ",
-      "url": "https://jobs.ashbyhq.com/plaid/39360c45-ad24-4458-b4fe-def71a41c02d/application",
-      "date_posted": 1794938744,
-      "flags": []
-    },
-    {
-      "company": "Affirm",
-      "title": "Manager, Software Engineering (Code Standards)",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8197742003",
-      "date_posted": 1794937374,
-      "flags": []
-    },
-    {
-      "company": "Roblox",
-      "title": "Software Engineer, Communication Safety",
-      "location": "San Mateo, CA",
-      "url": "https://careers.roblox.com/jobs/8386848?gh_jid=8386848",
-      "date_posted": 1794937176,
-      "flags": []
-    },
-    {
-      "company": "AppFolio Inc",
-      "title": "Staff Software Engineer - Owner / Investor",
-      "location": "Office Hub - Santa Barbara",
-      "url": "https://jobs.ashbyhq.com/appfolio/25fa3475-ae8f-4d0f-8292-84ba8757fe2c",
-      "date_posted": 1794936590,
-      "flags": []
-    },
-    {
-      "company": "Zscaler",
-      "title": "Staff Software Development Engineer- AI Security (Go/Rust/Python)",
-      "location": "Santa Clara, California",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5219189007",
-      "date_posted": 1794935410,
-      "flags": []
-    },
-    {
-      "company": "Nuro",
-      "title": "Staff Program Manager, Strike Team",
-      "location": "Mountain View, California (HQ)",
-      "url": "https://nuro.ai/careersitem?gh_jid=8396167",
-      "date_posted": 1794935320,
-      "flags": []
-    },
-    {
-      "company": "Okta",
-      "title": "Senior Software Engineer, Data Platform",
-      "location": "Bellevue, WA",
-      "url": "https://www.okta.com/company/careers/opportunity/8384001?gh_jid=8384001",
-      "date_posted": 1794935061,
-      "flags": []
-    },
-    {
-      "company": "Toast",
-      "title": "Staff Software Engineer, IQ",
-      "location": "Remote",
-      "url": "https://careers.toasttab.com/jobs?gh_jid=8327428",
-      "date_posted": 1794934651,
       "flags": []
     }
   ]
