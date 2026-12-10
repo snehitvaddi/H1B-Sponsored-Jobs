@@ -3,9 +3,57 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-09T23:20:04.462Z",
+  "generated_at": "2026-12-10T01:30:44.339Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Stripe",
+      "title": "Staff Data Scientist, MaaS Risk",
+      "location": "United States",
+      "url": "https://stripe.com/jobs/search?gh_jid=8443759",
+      "date_posted": 1796860208,
+      "flags": []
+    },
+    {
+      "company": "Dropbox",
+      "title": "Staff Backend Product Software Engineer, Tigris Agent Cloud",
+      "location": "Remote - US: All locations",
+      "url": "https://jobs.dropbox.com/listing/8443107?gh_jid=8443107",
+      "date_posted": 1796858891,
+      "flags": []
+    },
+    {
+      "company": "Snowflake",
+      "title": "Software Engineering Manager - Data Lake",
+      "location": "US-WA-Bellevue",
+      "url": "https://jobs.ashbyhq.com/snowflake/adcfbd9c-cd74-42a8-93ba-f0109d8b08f9/application",
+      "date_posted": 1796858283,
+      "flags": []
+    },
+    {
+      "company": "Zuora",
+      "title": "Solutions Engineer",
+      "location": "Remote",
+      "url": "https://boards.greenhouse.io/zuora/jobs/8457461?gh_jid=8457461",
+      "date_posted": 1796856310,
+      "flags": []
+    },
+    {
+      "company": "Coinbase",
+      "title": "Staff Software Engineer, Data Platform",
+      "location": "Remote",
+      "url": "https://www.coinbase.com/careers/positions/8243697?gh_jid=8243697",
+      "date_posted": 1796854996,
+      "flags": []
+    },
+    {
+      "company": "Roblox",
+      "title": "Senior Software Engineer - Notifications",
+      "location": "San Mateo, CA",
+      "url": "https://careers.roblox.com/jobs/8394812?gh_jid=8394812",
+      "date_posted": 1796854779,
+      "flags": []
+    },
     {
       "company": "Verkada",
       "title": "Enterprise Solutions Engineering Manager, US East",
@@ -350,6 +398,14 @@
       "location": "Remote - US: Select locations",
       "url": "https://jobs.dropbox.com/listing/8417417?gh_jid=8417417",
       "date_posted": 1796685522,
+      "flags": []
+    },
+    {
+      "company": "Okta",
+      "title": "Senior Data Engineering Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.okta.com/company/careers/opportunity/8448771?gh_jid=8448771",
+      "date_posted": 1796685046,
       "flags": []
     },
     {
@@ -3154,62 +3210,6 @@
       "location": "San Francisco HQ",
       "url": "https://jobs.ashbyhq.com/plaid/5ce95dc1-c7a4-47ed-8f33-5b3ad50bbc90/application",
       "date_posted": 1794960971,
-      "flags": []
-    },
-    {
-      "company": "Brex",
-      "title": "Customer Marketing Manager",
-      "location": "New York, New York",
-      "url": "https://www.brex.com/careers/8949362002?gh_jid=8949362002",
-      "date_posted": 1794959191,
-      "flags": []
-    },
-    {
-      "company": "Gusto",
-      "title": "Senior Product Counsel - HR Products",
-      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
-      "url": "https://job-boards.greenhouse.io/gusto/jobs/8260696",
-      "date_posted": 1794959151,
-      "flags": []
-    },
-    {
-      "company": "Databricks",
-      "title": "Senior Manager, Field Engineering Enablement - Scaled Programs and Field Capability",
-      "location": "United States",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8843888002",
-      "date_posted": 1794957951,
-      "flags": []
-    },
-    {
-      "company": "Twilio",
-      "title": "Communications Specialist",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8383479",
-      "date_posted": 1794957637,
-      "flags": []
-    },
-    {
-      "company": "Airbnb",
-      "title": "Software Engineer, DevAI",
-      "location": "United States",
-      "url": "https://careers.airbnb.com/positions/8397762?gh_jid=8397762",
-      "date_posted": 1794956510,
-      "flags": []
-    },
-    {
-      "company": "Waymo",
-      "title": "Senior Machine Learning Engineer, Driver Refinement & Validation",
-      "location": "Mountain View, CA, USA; San Francisco, CA",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8380137",
-      "date_posted": 1794954299,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Product Manager, Business Network",
-      "location": "AMER",
-      "url": "https://stripe.com/jobs/search?gh_jid=8190038",
-      "date_posted": 1794952181,
       "flags": []
     }
   ]
