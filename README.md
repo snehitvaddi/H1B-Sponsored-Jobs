@@ -27,6 +27,8 @@ they ever reach this list.
 
 | Company | Role | Location | | Posted | |
 |---|---|---|---|---|---|
+| **Waymo** | Systems Test Engineer | PERM - N/A | 🇺🇸 | today | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8472088) |
+| **Cloudflare** | Senior Revenue Operations Support Manager (Singapore/Sydney) | Hybrid | 🇺🇸 | today | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8440324?gh_jid=8440324) |
 | **Stripe** | Staff Data Scientist, MaaS Risk | United States | 🇺🇸 | today | [Apply](https://stripe.com/jobs/search?gh_jid=8443759) |
 | **Dropbox** | Staff Backend Product Software Engineer, Tigris Agent Cloud | Remote - US: All locations | 🇺🇸 | today | [Apply](https://jobs.dropbox.com/listing/8443107?gh_jid=8443107) |
 | **Snowflake** | Software Engineering Manager - Data Lake | US-WA-Bellevue | 🇺🇸 | today | [Apply](https://jobs.ashbyhq.com/snowflake/adcfbd9c-cd74-42a8-93ba-f0109d8b08f9/application) |
@@ -68,11 +70,12 @@ they ever reach this list.
 | **Waymo** | 2027 Summer Intern, BS/MS, Machine Learning Engineer | Mountain View, California | 🇺🇸 | 1d | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8464008) |
 | **Databricks** | Solutions Architect - Public Sector (SLED) | Austin, Texas; Philadelphia, Pennsylvania | 🇺🇸 | 1d | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8969148002) |
 | **Pinterest** | Sr. Software Engineer, Big Data, tvScientific | San Francisco, CA, US; Remote | 🇺🇸 | 1d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8402429) |
+| **Gusto** | Staff Software Engineer, Gustie Assist | Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid | 🇺🇸 | 1d | [Apply](https://job-boards.greenhouse.io/gusto/jobs/8417564) |
 | **Plaid** | Software Engineer | New York City Office | 🇺🇸 | 1d | [Apply](https://jobs.ashbyhq.com/plaid/9d0d825c-08be-4460-82f1-ef464029d588/application) |
 | **Avalara** | Partner Success Manager | Remote | 🇺🇸 | 1d | [Apply](https://app.careerpuck.com/job-board/avalara/job/2026-18499) |
-| **Cloudflare** | Manager, Customer Engineer, Japan | Hybrid | 🇺🇸 | 1d | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8413081?gh_jid=8413081) |
-| **Snowflake** | Senior Forward Deployed Engineer - AI/ML | US-CA-Menlo Park | 🇺🇸 | 1d | [Apply](https://jobs.ashbyhq.com/snowflake/2cdae7d2-7886-4739-b9fe-3b3565ba65d1/application) |
-| **Stripe** | GTM Program Manager, Pricing & Product Changes | Remote | 🇺🇸 | 1d | [Apply](https://stripe.com/jobs/search?gh_jid=8397979) |
+| **Cloudflare** | Manager, Customer Engineer, Japan | Hybrid | 🇺🇸 | 2d | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8413081?gh_jid=8413081) |
+| **Snowflake** | Senior Forward Deployed Engineer - AI/ML | US-CA-Menlo Park | 🇺🇸 | 2d | [Apply](https://jobs.ashbyhq.com/snowflake/2cdae7d2-7886-4739-b9fe-3b3565ba65d1/application) |
+| **Stripe** | GTM Program Manager, Pricing & Product Changes | Remote | 🇺🇸 | 2d | [Apply](https://stripe.com/jobs/search?gh_jid=8397979) |
 | **Twilio** | Manager, RevOps Business Automation (AI Workflows & GTM Systems) | Remote | 🇺🇸 | 2d | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8460569) |
 | **Cloudflare** | Senior Customer Engineer, Enterprise - North Central | Distributed | 🇺🇸 | 2d | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8439590?gh_jid=8439590) |
 | **Dropbox** | Staff Product Designer | Remote - US: Select locations | 🇺🇸 | 2d | [Apply](https://jobs.dropbox.com/listing/8417417?gh_jid=8417417) |
@@ -101,7 +104,7 @@ they ever reach this list.
 | **Samsara** | Sr. Program Manager, Partner Operations & Experience | Remote - DC; Remote - NJ; Remote - NYC; Remote - SF Bay Area; Remote - VA | 🇺🇸 | 2d | [Apply](https://www.samsara.com/company/careers/roles/8412704?gh_jid=8412704) |
 | **Tiger Analytics Inc.** | Senior Data Scientist - Banking or Financial Services | Atlanta, Georgia | 🇺🇸 | 3d | [Apply](https://apply.workable.com/j/A6B4613E11/apply) |
 | **Cloudflare** | Manager, Customer Engineering (China) | Hybrid | 🇺🇸 | 3d | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8387744?gh_jid=8387744) |
-| **Nexus-it** | Security Operations Center (SOC) Analyst | Salt Lake City, UT | 🇺🇸 | 3d | [Apply](https://ats.rippling.com/nexus-it/jobs/ee8c64e8-ef99-4a29-8a0c-14eac6286483) |
+| **Nexus-it** | Security Operations Center (SOC) Analyst | Salt Lake City, UT | 🇺🇸 | 4d | [Apply](https://ats.rippling.com/nexus-it/jobs/ee8c64e8-ef99-4a29-8a0c-14eac6286483) |
 | **Okta** | Sr. Director, Product Marketing - Auth0 | Bellevue, WA, United States; New York, New York, United States; San Francisco, CA | 🇺🇸 | 5d | [Apply](https://www.okta.com/company/careers/opportunity/8430605?gh_jid=8430605) |
 | **Cloudflare** | Senior Growth Marketing Manager | Hybrid | 🇺🇸 | 5d | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8384204?gh_jid=8384204) |
 | **Roblox** | Executive Business Partner, Data, Science and Analytics | San Mateo, CA | 🇺🇸 | 5d | [Apply](https://careers.roblox.com/jobs/8447875?gh_jid=8447875) |
@@ -128,10 +131,10 @@ they ever reach this list.
 | **Stripe** | Frontend Engineer, Payments & Risk | United States | 🇺🇸 | 5d | [Apply](https://stripe.com/jobs/search?gh_jid=8289422) |
 | **Klaviyo** | Senior Lead Machine Learning Engineer | Palo Alto, CA | 🇺🇸 | 5d | [Apply](https://www.klaviyo.com/careers/jobs/8215589003?gh_jid=8215589003) |
 | **Reddit** | Senior Manager, Growth Marketing Strategy & Analytics | Remote | 🇺🇸 | 5d | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8446546) |
-| **Cloudflare** | Senior Customer Engineer, Strategic Pursuits, ANZ (Based in Melbourne) | Hybrid | 🇺🇸 | 5d | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8437033?gh_jid=8437033) |
-| **Cloudflare** | Senior Customer Engineer (Pre-sales), South China | Distributed | 🇺🇸 | 5d | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8413992?gh_jid=8413992) |
-| **Rsa-security** | Software Sr Engineer | Burlington, MA | 🇺🇸 | 5d | [Apply](https://ats.rippling.com/rsa-security/jobs/41b15d1b-c763-4c98-a1ee-4552fa12978b) |
-| **Lyft** | Program Manager, AV Operations Launch | Nashville, TN | 🇺🇸 | 5d | [Apply](https://app.careerpuck.com/job-board/lyft/job/8971629002?gh_jid=8971629002) |
+| **Cloudflare** | Senior Customer Engineer, Strategic Pursuits, ANZ (Based in Melbourne) | Hybrid | 🇺🇸 | 6d | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8437033?gh_jid=8437033) |
+| **Cloudflare** | Senior Customer Engineer (Pre-sales), South China | Distributed | 🇺🇸 | 6d | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8413992?gh_jid=8413992) |
+| **Rsa-security** | Software Sr Engineer | Burlington, MA | 🇺🇸 | 6d | [Apply](https://ats.rippling.com/rsa-security/jobs/41b15d1b-c763-4c98-a1ee-4552fa12978b) |
+| **Lyft** | Program Manager, AV Operations Launch | Nashville, TN | 🇺🇸 | 6d | [Apply](https://app.careerpuck.com/job-board/lyft/job/8971629002?gh_jid=8971629002) |
 | **Dropbox** | Technical Account Manager | Remote - US: All locations | 🇺🇸 | 6d | [Apply](https://jobs.dropbox.com/listing/8411607?gh_jid=8411607) |
 | **Okta** | Physical Security System Program Manager | San Francisco, CA | 🇺🇸 | 6d | [Apply](https://www.okta.com/company/careers/opportunity/8439442?gh_jid=8439442) |
 | **Coinbase** | Senior Software Engineer, Test Infrastructure | Remote | 🇺🇸 | 6d | [Apply](https://www.coinbase.com/careers/positions/7964406?gh_jid=7964406) |
@@ -157,7 +160,7 @@ they ever reach this list.
 | **Dropbox** | Finance Transformation Project Manager, Order to Cash | Remote - US: Select locations | 🇺🇸 | 6d | [Apply](https://jobs.dropbox.com/listing/8386762?gh_jid=8386762) |
 | **Cloudflare** | Senior Customer Engineer, Digital Natives | Distributed | 🇺🇸 | 6d | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8441875?gh_jid=8441875) |
 | **Cloudflare** | Senior Software Engineer, CockroachDB | In-Office | 🇺🇸 | 6d | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8431866?gh_jid=8431866) |
-| **Dropbox** | Solutions Engineer | Remote - US: All locations | 🇺🇸 | 6d | [Apply](https://jobs.dropbox.com/listing/8411560?gh_jid=8411560) |
+| **Dropbox** | Solutions Engineer | Remote - US: All locations | 🇺🇸 | 7d | [Apply](https://jobs.dropbox.com/listing/8411560?gh_jid=8411560) |
 | **Coinbase** | Analyst II, Treasury Operations | Remote | 🇺🇸 | 7d | [Apply](https://www.coinbase.com/careers/positions/8360494?gh_jid=8360494) |
 | **Reddit** | Full-Stack Software Engineer, Signals | Remote | 🇺🇸 | 7d | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8415139) |
 | **Tiger Analytics Inc.** | Senior Manager/AD - Retail Business Consultant -Supply Chain Analytics | San Francisco, California | 🇺🇸 | 7d | [Apply](https://apply.workable.com/j/EE61296215/apply) |
@@ -187,11 +190,11 @@ they ever reach this list.
 | **Intersystems** | Principal Technology Architect | Boston, MA | 🇺🇸 | 7d | [Apply](https://job-boards.greenhouse.io/intersystems/jobs/7781519003) |
 | **Klaviyo** | Principal Engineer - Data Infrastructure | Boston, MA | 🇺🇸 | 7d | [Apply](https://www.klaviyo.com/careers/jobs/8222267003?gh_jid=8222267003) |
 | **Dropbox** | Senior Business Development Manager | Remote - US: San Francisco, CA | 🇺🇸 | 7d | [Apply](https://job-boards.greenhouse.io/dropbox/jobs/8430013) |
-| **Thoughtworks** | Senior Machine Learning Engineer | TW Xi'an | 🇺🇸 | 7d | [Apply](https://jobs.ashbyhq.com/thoughtworks/cff93d37-6aa5-4859-b51b-32bc93b2d852) |
-| **Mongodb** | Product Manager, Tax and Treasury Systems | United States | 🇺🇸 | 7d | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8395643) |
-| **Verkada** | Staff Frontend Engineer - Mapping & Spatial Platform | San Mateo, CA | 🇺🇸 | 7d | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5313911007) |
-| **Affirm** | Software Engineer I, Fullstack (Disputes Platform) | Remote | 🇺🇸 | 7d | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8221921003) |
-| **Coinbase** | Sr. Manager, Platform and Detection Engineering | Remote | 🇺🇸 | 7d | [Apply](https://www.coinbase.com/careers/positions/8431808?gh_jid=8431808) |
+| **Thoughtworks** | Senior Machine Learning Engineer | TW Xi'an | 🇺🇸 | 8d | [Apply](https://jobs.ashbyhq.com/thoughtworks/cff93d37-6aa5-4859-b51b-32bc93b2d852) |
+| **Mongodb** | Product Manager, Tax and Treasury Systems | United States | 🇺🇸 | 8d | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8395643) |
+| **Verkada** | Staff Frontend Engineer - Mapping & Spatial Platform | San Mateo, CA | 🇺🇸 | 8d | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5313911007) |
+| **Affirm** | Software Engineer I, Fullstack (Disputes Platform) | Remote | 🇺🇸 | 8d | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8221921003) |
+| **Coinbase** | Sr. Manager, Platform and Detection Engineering | Remote | 🇺🇸 | 8d | [Apply](https://www.coinbase.com/careers/positions/8431808?gh_jid=8431808) |
 | **Dropbox** | Product Marketing Manager, Dropbox Platform | Remote - US: Select locations | 🇺🇸 | 8d | [Apply](https://jobs.dropbox.com/listing/8412492?gh_jid=8412492) |
 | **Stripe** | Product Operations Manager | NYC, SF, Seattle | 🇺🇸 | 8d | [Apply](https://stripe.com/jobs/search?gh_jid=8435342) |
 | **Roblox** | Senior Frontend Software Engineer - Marketplace | San Mateo, CA | 🇺🇸 | 8d | [Apply](https://careers.roblox.com/jobs/8414771?gh_jid=8414771) |
@@ -215,10 +218,10 @@ they ever reach this list.
 | **Nuro** | Senior Hardware Technical Program Manager, Sensors | Mountain View, California (HQ) | 🇺🇸 | 8d | [Apply](https://nuro.ai/careersitem?gh_jid=8431849) |
 | **Okta** | Solution Architect, Revenue Strategy Planning (Anaplan) | Chicago, Illinois | 🇺🇸 | 8d | [Apply](https://www.okta.com/company/careers/opportunity/8431564?gh_jid=8431564) |
 | **Airbnb** | Staff Software Engineer, Service Tools | United States | 🇺🇸 | 8d | [Apply](https://careers.airbnb.com/positions/8431720?gh_jid=8431720) |
-| **Dropbox** | Senior Atlassian Cloud Engineer, Jira Service Management | Remote - US: Select locations | 🇺🇸 | 8d | [Apply](https://jobs.dropbox.com/listing/8328529?gh_jid=8328529) |
-| **Cloudflare** | Senior Customer Engineer, Japan | Hybrid | 🇺🇸 | 8d | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8413050?gh_jid=8413050) |
-| **Databricks** | Sr. Payroll Analyst | Remote - California; Remote - New York; Remote - Texas; San Francisco, California | 🇺🇸 | 8d | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8922732002) |
-| **Plaid** | Technical Sourcer - Data Science/Machine Learning | Remote | 🇺🇸 | 8d | [Apply](https://jobs.ashbyhq.com/plaid/a4957047-cdb0-4cfc-86f4-635c8bfcf764/application) |
+| **Dropbox** | Senior Atlassian Cloud Engineer, Jira Service Management | Remote - US: Select locations | 🇺🇸 | 9d | [Apply](https://jobs.dropbox.com/listing/8328529?gh_jid=8328529) |
+| **Cloudflare** | Senior Customer Engineer, Japan | Hybrid | 🇺🇸 | 9d | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8413050?gh_jid=8413050) |
+| **Databricks** | Sr. Payroll Analyst | Remote - California; Remote - New York; Remote - Texas; San Francisco, California | 🇺🇸 | 9d | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8922732002) |
+| **Plaid** | Technical Sourcer - Data Science/Machine Learning | Remote | 🇺🇸 | 9d | [Apply](https://jobs.ashbyhq.com/plaid/a4957047-cdb0-4cfc-86f4-635c8bfcf764/application) |
 | **Okta** | Senior Software Engineer | San Francisco, CA | 🇺🇸 | 9d | [Apply](https://www.okta.com/company/careers/opportunity/8359949?gh_jid=8359949) |
 | **Stripe** | Analytics Engineer | New York or San Francisco | 🇺🇸 | 9d | [Apply](https://stripe.com/jobs/search?gh_jid=8430938) |
 | **Roblox** | Product Support Manager, Red Team | San Mateo, CA | 🇺🇸 | 9d | [Apply](https://careers.roblox.com/jobs/8411929?gh_jid=8411929) |
@@ -295,7 +298,7 @@ they ever reach this list.
 | **Thumbtack** | Growth Marketing Manager II | Remote | 🇺🇸 | 15d | [Apply](https://jobs.ashbyhq.com/thumbtack/c521a511-cf06-4d3f-99b4-00e686aeb124/application) |
 | **Zscaler** | Senior Regional Sales Operations Manager | Remote | 🇺🇸 | 15d | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5296738007) |
 | **ServiceNow** | Director, Sales - Moveworks - TMT | Bay Area | 🇺🇸 | 15d | [Apply](https://jobs.smartrecruiters.com/ServiceNow/744000162837835-director-sales-moveworks-tmt) |
-| **Airwallex** | Implementation Manager - Embedded Finance | US - San Francisco | 🇺🇸 | 15d | [Apply](https://jobs.ashbyhq.com/airwallex/ef0f8894-1a69-480a-a080-8e25afabd23a/application) |
+| **Airwallex** | Implementation Manager - Embedded Finance | US - San Francisco | 🇺🇸 | 16d | [Apply](https://jobs.ashbyhq.com/airwallex/ef0f8894-1a69-480a-a080-8e25afabd23a/application) |
 | **Gusto** | Staff Software Engineer, Agent and Partner Experiences | Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid | 🇺🇸 | 16d | [Apply](https://job-boards.greenhouse.io/gusto/jobs/8394504) |
 | **Pinterest** | Sr. Staff Software Engineer - Delivery Retrieval Infrastructure | San Francisco, CA, US; Palo Alto, CA | 🇺🇸 | 16d | [Apply](https://www.pinterestcareers.com/jobs/?gh_jid=8244282) |
 | **Tiger Analytics Inc.** | Test Lead | United States | 🇺🇸 | 16d | [Apply](https://apply.workable.com/j/5401236B24/apply) |
@@ -325,14 +328,14 @@ they ever reach this list.
 | **Databricks** | Solutions Architect - Financial Services (Insurance) | Illinois; Massachusetts; New Jersey; New York | 🇺🇸 | 16d | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8928995002) |
 | **Reddit** | Senior Software Engineer, AI & Science Platform | Remote | 🇺🇸 | 16d | [Apply](https://job-boards.greenhouse.io/reddit/jobs/8411613) |
 | **AbbVie** | AI Engineer | North Chicago, IL | 🇺🇸 | 16d | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017034256) |
-| **Gusto** | Staff Software Engineer, Retirement Engineering | Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid | 🇺🇸 | 16d | [Apply](https://job-boards.greenhouse.io/gusto/jobs/8247588) |
+| **Gusto** | Staff Software Engineer, Retirement Engineering | Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid | 🇺🇸 | 17d | [Apply](https://job-boards.greenhouse.io/gusto/jobs/8247588) |
 | **Tiger Analytics Inc.** | Test Architect | United States | 🇺🇸 | 17d | [Apply](https://apply.workable.com/j/3805414423/apply) |
 | **Airbnb** | Senior Staff Data Scientist - Reputation (Inference) | Remote | 🇺🇸 | 17d | [Apply](https://careers.airbnb.com/positions/8407159?gh_jid=8407159) |
 | **Cloudflare** | Senior Platform Engineer, Replicate | In-Office | 🇺🇸 | 18d | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8406944?gh_jid=8406944) |
-| **ServiceNow** | Solution Marketing Campaign Director, Employee Experience | Santa Clara, CALIFORNIA | 🇺🇸 | 18d | [Apply](https://jobs.smartrecruiters.com/ServiceNow/744000162954819) |
-| **Verkada** | Reliability Engineering and Quality Manager | San Mateo, CA | 🇺🇸 | 18d | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5300741007) |
-| **Cloudflare** | Systems Engineer - Network Software Performance | Hybrid | 🇺🇸 | 18d | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8401122?gh_jid=8401122) |
-| **Databricks** | Sr. Staff Forward Deployed Engineer | Remote - Washington D.C.; Washington, D.C. | 🇺🇸 🔐 | 18d | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8951023002) |
+| **ServiceNow** | Solution Marketing Campaign Director, Employee Experience | Santa Clara, CALIFORNIA | 🇺🇸 | 19d | [Apply](https://jobs.smartrecruiters.com/ServiceNow/744000162954819) |
+| **Verkada** | Reliability Engineering and Quality Manager | San Mateo, CA | 🇺🇸 | 19d | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5300741007) |
+| **Cloudflare** | Systems Engineer - Network Software Performance | Hybrid | 🇺🇸 | 19d | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8401122?gh_jid=8401122) |
+| **Databricks** | Sr. Staff Forward Deployed Engineer | Remote - Washington D.C.; Washington, D.C. | 🇺🇸 🔐 | 19d | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8951023002) |
 | **Affirm** | Software Engineer I, Backend (Streaming Infra) | Remote | 🇺🇸 | 19d | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8201469003) |
 | **Waymo** | Systems Engineer | PERM - N/A | 🇺🇸 | 19d | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8407651) |
 | **Lyft** | Account Manager, Lyft Ads | San Francisco, CA | 🇺🇸 | 19d | [Apply](https://app.careerpuck.com/job-board/lyft/job/8952328002?gh_jid=8952328002) |
@@ -357,7 +360,7 @@ they ever reach this list.
 | **ServiceNow** | Sr Solution Sales Executive CRM (CPQ) | Austin, Texas | 🇺🇸 | 19d | [Apply](https://jobs.smartrecruiters.com/ServiceNow/744000162754811) |
 | **Stripe** | AI Transformation Lead, Marketing | San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the | 🇺🇸 | 19d | [Apply](https://stripe.com/jobs/search?gh_jid=8287910) |
 | **Zuora** | Customer Solution Engineer, Zuora + Workday Financial Management (FINS) | Remote | 🇺🇸 | 19d | [Apply](https://boards.greenhouse.io/zuora/jobs/8397585?gh_jid=8397585) |
-| **Plaid** | Implementation Specialist - Enterprise | San Francisco HQ | 🇺🇸 | 19d | [Apply](https://jobs.ashbyhq.com/plaid/bedae333-aa7f-4bf8-9d20-59fa3ba699b8/application) |
+| **Plaid** | Implementation Specialist - Enterprise | San Francisco HQ | 🇺🇸 | 20d | [Apply](https://jobs.ashbyhq.com/plaid/bedae333-aa7f-4bf8-9d20-59fa3ba699b8/application) |
 | **Airbnb** | Product Manager, AI Trip Planning | San Francisco, CA | 🇺🇸 | 20d | [Apply](https://careers.airbnb.com/positions/8231431?gh_jid=8231431) |
 | **Stripe** | Staff Software Engineer, Mobile Development Productivity | United States | 🇺🇸 | 20d | [Apply](https://stripe.com/jobs/search?gh_jid=8404115) |
 | **Verkada** | Senior Recruiter - Marketing | Austin, TX | 🇺🇸 | 20d | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5302824007) |
@@ -388,8 +391,8 @@ they ever reach this list.
 | **Mongodb** | Senior Program Manager, Governance, Risk and Compliance | United States | 🇺🇸 | 20d | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8395822) |
 | **Cloudflare** | Senior Majors Account Manager | Hybrid | 🇺🇸 | 20d | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8393704?gh_jid=8393704) |
 | **Databricks** | Solutions Architect - Games | Arizona | 🇺🇸 | 20d | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8951414002) |
-| **Waymo** | Staff Software Engineer, Field Response | Mountain View, CA | 🇺🇸 | 20d | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8396989) |
-| **Databricks** | Principal Campaign Marketing Manager, Integrated Campaigns | United States | 🇺🇸 | 20d | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8943066002) |
+| **Waymo** | Staff Software Engineer, Field Response | Mountain View, CA | 🇺🇸 | 21d | [Apply](https://careers.withwaymo.com/jobs?gh_jid=8396989) |
+| **Databricks** | Principal Campaign Marketing Manager, Integrated Campaigns | United States | 🇺🇸 | 21d | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8943066002) |
 | **Zuora** | Principal Product Manager | Foster City, California | 🇺🇸 | 21d | [Apply](https://boards.greenhouse.io/zuora/jobs/8393176?gh_jid=8393176) |
 | **ServiceNow** | Sr Staff Outbound Product Manager | Denver, Colorado | 🇺🇸 | 21d | [Apply](https://jobs.smartrecruiters.com/ServiceNow/744000162408999) |
 | **Socure** | Engineering, New Ventures | Remote | 🇺🇸 | 21d | [Apply](https://jobs.ashbyhq.com/socure/e9665adc-dc72-4337-80d1-5e2e91dc23d9/application) |
@@ -417,16 +420,13 @@ they ever reach this list.
 | **Twilio** | Software Engineer - Platform Engineering | Remote | 🇺🇸 | 21d | [Apply](https://job-boards.greenhouse.io/twilio/jobs/8385593) |
 | **Stripe** | Technical Solutions Engineer | Remote | 🇺🇸 | 21d | [Apply](https://stripe.com/jobs/search?gh_jid=7917880) |
 | **Rubrik** | Principal Program Manager, Quote-to-Invoice (Q2I) | United States | 🇺🇸 | 21d | [Apply](https://www.rubrik.com/company/careers/departments/job.8386772?gh_jid=8386772) |
-| **Samsara** | Customer Success Adoption Specialist | Remote - CA; Remote - Chicago; Remote - Seattle; Remote - TX | 🇺🇸 | 21d | [Apply](https://www.samsara.com/company/careers/roles/8386368?gh_jid=8386368) |
-| **Flexport** | Operations Manager | Phillipsburg Warehouse | 🇺🇸 | 21d | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8396840) |
+| **Samsara** | Customer Success Adoption Specialist | Remote - CA; Remote - Chicago; Remote - Seattle; Remote - TX | 🇺🇸 | 22d | [Apply](https://www.samsara.com/company/careers/roles/8386368?gh_jid=8386368) |
+| **Flexport** | Operations Manager | Phillipsburg Warehouse | 🇺🇸 | 22d | [Apply](https://job-boards.greenhouse.io/flexport/jobs/8396840) |
 | **Zscaler** | Principal Site Reliability Engineer | Remote - USA; Santa Clara, California | 🇺🇸 | 22d | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5277461007) |
 | **Lyft** | People Project Manager | Nashville, TN | 🇺🇸 | 22d | [Apply](https://app.careerpuck.com/job-board/lyft/job/8948517002?gh_jid=8948517002) |
 | **Liveramp-inc** | Principal Product Manager, Data Platform & Data Catalog | New York, NY | 🇺🇸 | 22d | [Apply](https://jobs.ashbyhq.com/liveramp-inc/a9d93d9c-6463-4c86-aaae-d64bd558ce55/application) |
 | **Snowflake** | Executive Assistant, Product | US-WA-Bellevue | 🇺🇸 | 22d | [Apply](https://jobs.ashbyhq.com/snowflake/332a6281-adb1-46e9-8fc7-e2e73bffc27a/application) |
 | **Samsara** | Contract and Billing Specialist - USA | Remote | 🇺🇸 | 22d | [Apply](https://www.samsara.com/company/careers/roles/8397935?gh_jid=8397935) |
-| **ServiceNow** | Strategic Partnerships, Technical Program Manager | New York, New York | 🇺🇸 | 22d | [Apply](https://jobs.smartrecruiters.com/ServiceNow/744000162190039) |
-| **Okta** | Staff Software Engineer | Washington D.C. | 🇺🇸 🔐 | 22d | [Apply](https://www.okta.com/company/careers/opportunity/8385710?gh_jid=8385710) |
-| **Plaid** | Strategic Partner Manager, Banking and Wealth | San Francisco HQ | 🇺🇸 | 22d | [Apply](https://jobs.ashbyhq.com/plaid/5ce95dc1-c7a4-47ed-8f33-5b3ad50bbc90/application) |
 
 ---
 
@@ -458,4 +458,4 @@ https://applyloop.pro/api/public/h1b-jobs
   <p><sub>Built for people on F-1 OPT and H-1B timelines, where speed decides outcomes.</sub></p>
 </div>
 
-<sub>Last updated: 2026-12-10 01:30 UTC</sub>
+<sub>Last updated: 2026-12-10 11:24 UTC</sub>

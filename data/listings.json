@@ -3,9 +3,25 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-10T01:30:44.339Z",
+  "generated_at": "2026-12-10T11:24:11.825Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Waymo",
+      "title": "Systems Test Engineer",
+      "location": "PERM - N/A",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8472088",
+      "date_posted": 1796871839,
+      "flags": []
+    },
+    {
+      "company": "Cloudflare",
+      "title": "Senior Revenue Operations Support Manager (Singapore/Sydney)",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8440324?gh_jid=8440324",
+      "date_posted": 1796864510,
+      "flags": []
+    },
     {
       "company": "Stripe",
       "title": "Staff Data Scientist, MaaS Risk",
@@ -334,6 +350,14 @@
       "location": "San Francisco, CA, US; Remote",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8402429",
       "date_posted": 1796757639,
+      "flags": []
+    },
+    {
+      "company": "Gusto",
+      "title": "Staff Software Engineer, Gustie Assist",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8417564",
+      "date_posted": 1796752027,
       "flags": []
     },
     {
@@ -3184,32 +3208,6 @@
       "location": "Remote",
       "url": "https://www.samsara.com/company/careers/roles/8397935?gh_jid=8397935",
       "date_posted": 1794962153,
-      "flags": []
-    },
-    {
-      "company": "ServiceNow",
-      "title": "Strategic Partnerships, Technical Program Manager",
-      "location": "New York, New York",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162190039",
-      "date_posted": 1794962095,
-      "flags": []
-    },
-    {
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Washington D.C.",
-      "url": "https://www.okta.com/company/careers/opportunity/8385710?gh_jid=8385710",
-      "date_posted": 1794961854,
-      "flags": [
-        "clearance"
-      ]
-    },
-    {
-      "company": "Plaid",
-      "title": "Strategic Partner Manager, Banking and Wealth",
-      "location": "San Francisco HQ",
-      "url": "https://jobs.ashbyhq.com/plaid/5ce95dc1-c7a4-47ed-8f33-5b3ad50bbc90/application",
-      "date_posted": 1794960971,
       "flags": []
     }
   ]
