@@ -3,9 +3,169 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-11T11:23:40.004Z",
+  "generated_at": "2026-12-11T23:21:36.804Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Waymo",
+      "title": "Penetration Tester",
+      "location": "Mountain View, CA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8415403",
+      "date_posted": 1797025863,
+      "flags": []
+    },
+    {
+      "company": "Coinbase",
+      "title": "Security Engineer, Infrastructure",
+      "location": "Remote",
+      "url": "https://www.coinbase.com/careers/positions/8464961?gh_jid=8464961",
+      "date_posted": 1797024599,
+      "flags": []
+    },
+    {
+      "company": "Gusto",
+      "title": "Revenue Data Scientist",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8039553",
+      "date_posted": 1797024275,
+      "flags": []
+    },
+    {
+      "company": "Affirm",
+      "title": "Social Media Specialist - Community, Early Career (SF)",
+      "location": "San Francisco, California",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8228810003",
+      "date_posted": 1797023010,
+      "flags": []
+    },
+    {
+      "company": "Zuora",
+      "title": "Director, Customer Marketing",
+      "location": "Foster City, California",
+      "url": "https://boards.greenhouse.io/zuora/jobs/8384230?gh_jid=8384230",
+      "date_posted": 1797021753,
+      "flags": []
+    },
+    {
+      "company": "Cloudflare",
+      "title": "Revenue Operations Support Manager",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8477140?gh_jid=8477140",
+      "date_posted": 1797021059,
+      "flags": []
+    },
+    {
+      "company": "Zscaler",
+      "title": "Staff Software Engineer - Infrastructure & Cloud Platform",
+      "location": "Bellevue, Washington, USA; Santa Clara, California",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5292849007",
+      "date_posted": 1797020630,
+      "flags": []
+    },
+    {
+      "company": "Pinterest",
+      "title": "Staff Software Engineer, Content Team",
+      "location": "Chicago, IL",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8400917",
+      "date_posted": 1797019569,
+      "flags": []
+    },
+    {
+      "company": "Airbnb",
+      "title": "Staff Client Platform Engineer, Tech Foundations",
+      "location": "San Francisco, CA",
+      "url": "https://careers.airbnb.com/positions/8469738?gh_jid=8469738",
+      "date_posted": 1797019404,
+      "flags": []
+    },
+    {
+      "company": "Roblox",
+      "title": "Software Engineer, Identity and Access Management",
+      "location": "San Mateo, CA",
+      "url": "https://careers.roblox.com/jobs/8402973?gh_jid=8402973",
+      "date_posted": 1797017691,
+      "flags": []
+    },
+    {
+      "company": "Stripe",
+      "title": "Staff Software Engineer, Terminal Developer Productivity",
+      "location": "San Francisco, Seattle",
+      "url": "https://stripe.com/jobs/search?gh_jid=8474306",
+      "date_posted": 1797017535,
+      "flags": []
+    },
+    {
+      "company": "Mongodb",
+      "title": "Software Engineer, Cluster Scalability",
+      "location": "British Columbia; Ontario;",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8416855",
+      "date_posted": 1797016770,
+      "flags": []
+    },
+    {
+      "company": "Twilio",
+      "title": "Manager, Software Engineering",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8417806",
+      "date_posted": 1797016613,
+      "flags": []
+    },
+    {
+      "company": "Reddit",
+      "title": "Client Account Manager, Large Customer Sales (Pharma)",
+      "location": "Chicago, IL; New York City, NY; San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8465230",
+      "date_posted": 1797015869,
+      "flags": []
+    },
+    {
+      "company": "Brex",
+      "title": "Senior Software Engineer, Cloud Infrastructure",
+      "location": "San Francisco, California",
+      "url": "https://www.brex.com/careers/8983662002?gh_jid=8983662002",
+      "date_posted": 1797015306,
+      "flags": []
+    },
+    {
+      "company": "Toast",
+      "title": "Senior Product Designer, Kitchen Operations",
+      "location": "Remote",
+      "url": "https://careers.toasttab.com/jobs?gh_jid=8433882",
+      "date_posted": 1797014913,
+      "flags": []
+    },
+    {
+      "company": "Okta",
+      "title": "Security Software Architect, AI",
+      "location": "San Francisco, CA",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469066",
+      "date_posted": 1797011164,
+      "flags": []
+    },
+    {
+      "company": "Klaviyo",
+      "title": "Customer Success Manager",
+      "location": "Boston, MA",
+      "url": "https://www.klaviyo.com/careers/jobs/8229963003?gh_jid=8229963003",
+      "date_posted": 1797010443,
+      "flags": []
+    },
+    {
+      "company": "Dropbox",
+      "title": "FDE & AI Platform Engineering Manager, Corp IT",
+      "location": "Remote - US: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8328491?gh_jid=8328491",
+      "date_posted": 1797007038,
+      "flags": []
+    },
+    {
+      "company": "Samsara",
+      "title": "Enterprise Sales Engineer",
+      "location": "Remote - DC; Remote - NJ Metro; Remote - NYC; Remote - SF Bay Area; Remote - VA Metro",
+      "url": "https://www.samsara.com/company/careers/roles/8476334?gh_jid=8476334",
+      "date_posted": 1797001382,
+      "flags": []
+    },
     {
       "company": "Cloudflare",
       "title": "Senior Customer Engineer (based in New Zealand)",
@@ -20,6 +180,14 @@
       "location": "San Mateo, CA",
       "url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556",
       "date_posted": 1796950702,
+      "flags": []
+    },
+    {
+      "company": "Tiger Analytics Inc.",
+      "title": "Applied Scientist- Gen AI",
+      "location": "Malvern, Pennsylvania",
+      "url": "https://apply.workable.com/j/511C31FDF9/apply",
+      "date_posted": 1796947200,
       "flags": []
     },
     {
@@ -3040,174 +3208,6 @@
       "location": "Remote",
       "url": "https://careers.toasttab.com/jobs?gh_jid=8402925",
       "date_posted": 1795118365,
-      "flags": []
-    },
-    {
-      "company": "Affirm",
-      "title": "Internal Auditor I (2027 Early Career Program)",
-      "location": "New York, New York",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8206173003",
-      "date_posted": 1795117720,
-      "flags": []
-    },
-    {
-      "company": "Twilio",
-      "title": "Staff Technical Account Manager",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8384556",
-      "date_posted": 1795117512,
-      "flags": []
-    },
-    {
-      "company": "AbbVie",
-      "title": "Software Engineer - Information Security",
-      "location": "North Chicago, IL",
-      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990016975636",
-      "date_posted": 1795116591,
-      "flags": []
-    },
-    {
-      "company": "Reddit",
-      "title": "Senior Staff Machine Learning Engineer, Ads Ranking",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8368600",
-      "date_posted": 1795115882,
-      "flags": []
-    },
-    {
-      "company": "Mongodb",
-      "title": "Senior Financial Analyst",
-      "location": "Austin",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8381864",
-      "date_posted": 1795113754,
-      "flags": []
-    },
-    {
-      "company": "Datadog",
-      "title": "Art Director - Brand",
-      "location": "New York, New York",
-      "url": "https://careers.datadoghq.com/detail/8400585/?gh_jid=8400585",
-      "date_posted": 1795113100,
-      "flags": []
-    },
-    {
-      "company": "Natera",
-      "title": "Software Engineer III",
-      "location": "Austin, TX",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6250690004",
-      "date_posted": 1795112252,
-      "flags": []
-    },
-    {
-      "company": "ServiceNow",
-      "title": "Solution CRM Success Engineer",
-      "location": "Austin, Texas",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162572680",
-      "date_posted": 1795109439,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Marketing Strategy & Operations Lead, Global Demand, Campaigns, Field Marketing",
-      "location": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the",
-      "url": "https://stripe.com/jobs/search?gh_jid=8384782",
-      "date_posted": 1795109248,
-      "flags": []
-    },
-    {
-      "company": "Coinbase",
-      "title": "Senior Product Creative Designer",
-      "location": "Remote",
-      "url": "https://www.coinbase.com/careers/positions/8402798?gh_jid=8402798",
-      "date_posted": 1795108443,
-      "flags": []
-    },
-    {
-      "company": "Pinterest",
-      "title": "Staff Machine Learning Engineer, Homefeed & Search Quality",
-      "location": "San Francisco, CA, US; Remote",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8346516",
-      "date_posted": 1795106193,
-      "flags": []
-    },
-    {
-      "company": "Reddit",
-      "title": "Senior Client Account Manager, Mid-Market (Goods - Shopping)",
-      "location": "New York City, NY",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8351484",
-      "date_posted": 1795103725,
-      "flags": []
-    },
-    {
-      "company": "Mongodb",
-      "title": "Senior Program Manager, Governance, Risk and Compliance",
-      "location": "United States",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8395822",
-      "date_posted": 1795103211,
-      "flags": []
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Senior Majors Account Manager",
-      "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8393704?gh_jid=8393704",
-      "date_posted": 1795098620,
-      "flags": []
-    },
-    {
-      "company": "Databricks",
-      "title": "Solutions Architect - Games",
-      "location": "Arizona",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8951414002",
-      "date_posted": 1795097795,
-      "flags": []
-    },
-    {
-      "company": "Waymo",
-      "title": "Staff Software Engineer, Field Response",
-      "location": "Mountain View, CA",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8396989",
-      "date_posted": 1795060094,
-      "flags": []
-    },
-    {
-      "company": "Databricks",
-      "title": "Principal Campaign Marketing Manager, Integrated Campaigns",
-      "location": "United States",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8943066002",
-      "date_posted": 1795055759,
-      "flags": []
-    },
-    {
-      "company": "Zuora",
-      "title": "Principal Product Manager",
-      "location": "Foster City, California",
-      "url": "https://boards.greenhouse.io/zuora/jobs/8393176?gh_jid=8393176",
-      "date_posted": 1795047456,
-      "flags": []
-    },
-    {
-      "company": "ServiceNow",
-      "title": "Sr Staff Outbound Product Manager",
-      "location": "Denver, Colorado",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162408999",
-      "date_posted": 1795046862,
-      "flags": []
-    },
-    {
-      "company": "Socure",
-      "title": "Engineering, New Ventures",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/socure/e9665adc-dc72-4337-80d1-5e2e91dc23d9/application",
-      "date_posted": 1795042182,
-      "flags": []
-    },
-    {
-      "company": "Brex",
-      "title": "Accounting Partnerships Manager",
-      "location": "New York, New York",
-      "url": "https://www.brex.com/careers/8950778002?gh_jid=8950778002",
-      "date_posted": 1795040582,
       "flags": []
     }
   ]
