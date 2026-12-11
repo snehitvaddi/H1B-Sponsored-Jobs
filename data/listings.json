@@ -3,9 +3,41 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-10T23:22:03.867Z",
+  "generated_at": "2026-12-11T11:23:40.004Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Cloudflare",
+      "title": "Senior Customer Engineer (based in New Zealand)",
+      "location": "Distributed",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8466464?gh_jid=8466464",
+      "date_posted": 1796969655,
+      "flags": []
+    },
+    {
+      "company": "Roblox",
+      "title": "[2027] Data Scientist - PhD Early Career - Economy",
+      "location": "San Mateo, CA",
+      "url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556",
+      "date_posted": 1796950702,
+      "flags": []
+    },
+    {
+      "company": "Coinbase",
+      "title": "Staff Blockchain Security Engineer",
+      "location": "Remote",
+      "url": "https://www.coinbase.com/careers/positions/8448640?gh_jid=8448640",
+      "date_posted": 1796944039,
+      "flags": []
+    },
+    {
+      "company": "Verkada",
+      "title": "Visual Designer",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5317478007",
+      "date_posted": 1796942737,
+      "flags": []
+    },
     {
       "company": "Twilio",
       "title": "Software Engineer (L3)",
@@ -308,6 +340,14 @@
       "location": "Mountain View, California",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
       "date_posted": 1796845110,
+      "flags": []
+    },
+    {
+      "company": "Stripe",
+      "title": "Integrated Campaigns Manager, OpenRouter",
+      "location": "US Remote",
+      "url": "https://stripe.com/jobs/search?gh_jid=8445140",
+      "date_posted": 1796844438,
       "flags": []
     },
     {
@@ -1062,6 +1102,14 @@
       "location": "Nashville, TN",
       "url": "https://app.careerpuck.com/job-board/lyft/job/8971629002?gh_jid=8971629002",
       "date_posted": 1796348176,
+      "flags": []
+    },
+    {
+      "company": "Thumbtack",
+      "title": "Sr. Data Scientist, Business Analytics",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/thumbtack/b9c0ff3d-e1a5-43f7-975d-b8e4495fb17b/application",
+      "date_posted": 1796345138,
       "flags": []
     },
     {
@@ -3160,54 +3208,6 @@
       "location": "New York, New York",
       "url": "https://www.brex.com/careers/8950778002?gh_jid=8950778002",
       "date_posted": 1795040582,
-      "flags": []
-    },
-    {
-      "company": "Sunpower",
-      "title": "Industrial Engineer - Solar Operations & Data Analytics",
-      "location": "Orem, UT",
-      "url": "https://sunpower.breezy.hr/p/eb36f2f3f2d3-industrial-engineer-solar-operations-data-analytics",
-      "date_posted": 1795039965,
-      "flags": []
-    },
-    {
-      "company": "Sunpower",
-      "title": "Solar Electrician",
-      "location": "Richmond, VA",
-      "url": "https://sunpower.breezy.hr/p/fd602b394bdd-solar-electrician",
-      "date_posted": 1795039919,
-      "flags": []
-    },
-    {
-      "company": "Mongodb",
-      "title": "Senior Software Engineer, Cloud Payments",
-      "location": "Atlanta; Austin; Boston; Chicago; Dallas; Denver; Los Angeles; New York City; Palo Alto; Princeton; San Francisco; Seattle; United States; Washington DC",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8397699",
-      "date_posted": 1795039722,
-      "flags": []
-    },
-    {
-      "company": "Liveramp-inc",
-      "title": "Customer Success Manager, Tech Partnerships",
-      "location": "New York, NY",
-      "url": "https://jobs.ashbyhq.com/liveramp-inc/b6578005-5d5f-492b-9f19-3e2efc41c8e3/application",
-      "date_posted": 1795038484,
-      "flags": []
-    },
-    {
-      "company": "Okta",
-      "title": "Staff Software Engineer",
-      "location": "Washington, District of Columbia",
-      "url": "https://www.okta.com/company/careers/opportunity/8359871?gh_jid=8359871",
-      "date_posted": 1795031811,
-      "flags": []
-    },
-    {
-      "company": "Waymo",
-      "title": "Construction Project Specialist, Central US",
-      "location": "Chicago, Illinois",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8386415",
-      "date_posted": 1795031252,
       "flags": []
     }
   ]
