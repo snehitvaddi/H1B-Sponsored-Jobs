@@ -3,9 +3,49 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-11T23:21:36.804Z",
+  "generated_at": "2026-12-12T11:21:44.744Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Stripe",
+      "title": "Social Media Lead",
+      "location": "SF",
+      "url": "https://stripe.com/jobs/search?gh_jid=8240576",
+      "date_posted": 1797051326,
+      "flags": []
+    },
+    {
+      "company": "Rsa-security",
+      "title": "Partner Manager, Public Sector",
+      "location": "Remote (United States)",
+      "url": "https://ats.rippling.com/rsa-security/jobs/82a644f1-4f93-4022-a001-7ae71085012a",
+      "date_posted": 1797048113,
+      "flags": []
+    },
+    {
+      "company": "Cloudflare",
+      "title": "Systems Engineer",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8472062?gh_jid=8472062",
+      "date_posted": 1797040556,
+      "flags": []
+    },
+    {
+      "company": "Toast",
+      "title": "Customer Care Tax Expert",
+      "location": "Remote",
+      "url": "https://careers.toasttab.com/jobs?gh_jid=8465084",
+      "date_posted": 1797031230,
+      "flags": []
+    },
+    {
+      "company": "Coinbase",
+      "title": "Specialist, Custody Product Operations",
+      "location": "Remote",
+      "url": "https://www.coinbase.com/careers/positions/8477722?gh_jid=8477722",
+      "date_posted": 1797028647,
+      "flags": []
+    },
     {
       "company": "Waymo",
       "title": "Penetration Tester",
@@ -336,6 +376,14 @@
     },
     {
       "company": "Flexport",
+      "title": "Capital Solutions Analyst",
+      "location": "Dallas, Texas",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8435053",
+      "date_posted": 1796925451,
+      "flags": []
+    },
+    {
+      "company": "Flexport",
       "title": "Account Manager, Flexport Capital",
       "location": "Bellevue, Washington",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8439445",
@@ -372,6 +420,14 @@
       "location": "US-CA-Menlo Park",
       "url": "https://jobs.ashbyhq.com/snowflake/5e632192-8da3-41e6-b024-c1940e4a4010/application",
       "date_posted": 1796913984,
+      "flags": []
+    },
+    {
+      "company": "Plaid",
+      "title": "Named Enterprise Account Executive, Marketplaces",
+      "location": "New York City Office",
+      "url": "https://jobs.ashbyhq.com/plaid/74e02aa0-abad-46e5-9280-53f0a3d82335",
+      "date_posted": 1796908533,
       "flags": []
     },
     {
@@ -3152,62 +3208,6 @@
       "location": "United States",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8893767002",
       "date_posted": 1795127217,
-      "flags": []
-    },
-    {
-      "company": "ServiceNow",
-      "title": "Director, CRM Sales - Consumer Goods & Retail",
-      "location": "Santa Clara, California",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162613369",
-      "date_posted": 1795126865,
-      "flags": []
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Professional Services Consultant, Application Security",
-      "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8393924?gh_jid=8393924",
-      "date_posted": 1795125916,
-      "flags": []
-    },
-    {
-      "company": "Snowflake",
-      "title": "Software Engineer Intern (Core, Infrastructure & Security) - Summer 2027",
-      "location": "US-CA-Menlo Park",
-      "url": "https://jobs.ashbyhq.com/snowflake/e194759e-3a20-47c9-868d-f47179613897/application",
-      "date_posted": 1795124165,
-      "flags": []
-    },
-    {
-      "company": "Okta",
-      "title": "Manager, Enterprise Influencer Relations",
-      "location": "San Francisco, CA",
-      "url": "https://www.okta.com/company/careers/opportunity/8403496?gh_jid=8403496",
-      "date_posted": 1795123642,
-      "flags": []
-    },
-    {
-      "company": "Verkada",
-      "title": "Staff Frontend Engineer - Mapping & Spatial Platform",
-      "location": "San Mateo, CA",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5302618007",
-      "date_posted": 1795123352,
-      "flags": []
-    },
-    {
-      "company": "Gusto",
-      "title": "Staff Software Engineer, ML Platform",
-      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
-      "url": "https://job-boards.greenhouse.io/gusto/jobs/8257983",
-      "date_posted": 1795122891,
-      "flags": []
-    },
-    {
-      "company": "Toast",
-      "title": "Senior Principal Product Manager - Vision AI",
-      "location": "Remote",
-      "url": "https://careers.toasttab.com/jobs?gh_jid=8402925",
-      "date_posted": 1795118365,
       "flags": []
     }
   ]
