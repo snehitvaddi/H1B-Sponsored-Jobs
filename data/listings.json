@@ -3,9 +3,17 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-12T11:21:44.744Z",
+  "generated_at": "2026-12-12T23:20:01.872Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Cloudflare",
+      "title": "Technical Program Manager, Data Center Spares and RMA",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8384330?gh_jid=8384330",
+      "date_posted": 1797106922,
+      "flags": []
+    },
     {
       "company": "Stripe",
       "title": "Social Media Lead",
@@ -31,6 +39,14 @@
       "flags": []
     },
     {
+      "company": "Pinterest",
+      "title": "Product Manager Intern 2027 (USA)",
+      "location": "San Francisco, CA",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443069",
+      "date_posted": 1797034434,
+      "flags": []
+    },
+    {
       "company": "Toast",
       "title": "Customer Care Tax Expert",
       "location": "Remote",
@@ -44,6 +60,14 @@
       "location": "Remote",
       "url": "https://www.coinbase.com/careers/positions/8477722?gh_jid=8477722",
       "date_posted": 1797028647,
+      "flags": []
+    },
+    {
+      "company": "Reddit",
+      "title": "Client Account Manager, Large Customer Sales (Tech)",
+      "location": "New York City, NY; San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8444258",
+      "date_posted": 1797026906,
       "flags": []
     },
     {
@@ -439,6 +463,14 @@
       "flags": []
     },
     {
+      "company": "LiveRamp, Inc.",
+      "title": "Sr. Product Analytics & Insight Engineer",
+      "location": "San Francisco, CA",
+      "url": "https://jobs.ashbyhq.com/liveramp-inc/9ca89d78-5cd9-4fdd-b9e4-7b91a24e0bc9",
+      "date_posted": 1796864763,
+      "flags": []
+    },
+    {
       "company": "Cloudflare",
       "title": "Senior Revenue Operations Support Manager (Singapore/Sydney)",
       "location": "Hybrid",
@@ -508,6 +540,14 @@
       "location": "New England",
       "url": "https://job-boards.greenhouse.io/verkada/jobs/5213832007",
       "date_posted": 1796853102,
+      "flags": []
+    },
+    {
+      "company": "Twilio",
+      "title": "Software Development Engineer 3",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8306760",
+      "date_posted": 1796850194,
       "flags": []
     },
     {
@@ -3168,46 +3208,6 @@
       "location": "Austin, TX",
       "url": "https://job-boards.greenhouse.io/verkada/jobs/5302824007",
       "date_posted": 1795135170,
-      "flags": []
-    },
-    {
-      "company": "Natera",
-      "title": "Lab Assistant I- Temp to hire",
-      "location": "San Carlos, CA",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6214719004",
-      "date_posted": 1795134424,
-      "flags": []
-    },
-    {
-      "company": "Roblox",
-      "title": "Senior Software Engineer - UGC Marketplace",
-      "location": "San Mateo, CA",
-      "url": "https://careers.roblox.com/jobs/8397795?gh_jid=8397795",
-      "date_posted": 1795132530,
-      "flags": []
-    },
-    {
-      "company": "Waymo",
-      "title": "2027 Summer Intern, PhD, Agentic AI",
-      "location": "Mountain View, California",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8401116",
-      "date_posted": 1795129523,
-      "flags": []
-    },
-    {
-      "company": "Pinterest",
-      "title": "Staff Machine Learning Engineer, Ads Lightweight Ranking",
-      "location": "San Francisco, CA, US; Remote",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8354411",
-      "date_posted": 1795127413,
-      "flags": []
-    },
-    {
-      "company": "Databricks",
-      "title": "Solutions Architect - Public Sector (Manufacturing / Supply Chain)",
-      "location": "United States",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8893767002",
-      "date_posted": 1795127217,
       "flags": []
     }
   ]
