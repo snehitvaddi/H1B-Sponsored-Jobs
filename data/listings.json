@@ -3,7 +3,7 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-12T23:20:01.872Z",
+  "generated_at": "2026-12-13T11:22:00.343Z",
   "count": 400,
   "jobs": [
     {
@@ -12,6 +12,14 @@
       "location": "Hybrid",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8384330?gh_jid=8384330",
       "date_posted": 1797106922,
+      "flags": []
+    },
+    {
+      "company": "Coinbase",
+      "title": "Senior Technical Program Manager, Onboarding, Growth & Yield",
+      "location": "Remote",
+      "url": "https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646",
+      "date_posted": 1797099730,
       "flags": []
     },
     {
@@ -220,6 +228,14 @@
       "location": "Remote - US: Select locations",
       "url": "https://jobs.dropbox.com/listing/8328491?gh_jid=8328491",
       "date_posted": 1797007038,
+      "flags": []
+    },
+    {
+      "company": "AbbVie",
+      "title": "Manager, Finance SAC Reporting & Dashboard COE",
+      "location": "Trenton, NJ",
+      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017396686",
+      "date_posted": 1797004250,
       "flags": []
     },
     {
@@ -3192,22 +3208,6 @@
       "location": "San Francisco, CA",
       "url": "https://careers.airbnb.com/positions/8231431?gh_jid=8231431",
       "date_posted": 1795136173,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Staff Software Engineer, Mobile Development Productivity",
-      "location": "United States",
-      "url": "https://stripe.com/jobs/search?gh_jid=8404115",
-      "date_posted": 1795135558,
-      "flags": []
-    },
-    {
-      "company": "Verkada",
-      "title": "Senior Recruiter - Marketing",
-      "location": "Austin, TX",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5302824007",
-      "date_posted": 1795135170,
       "flags": []
     }
   ]
