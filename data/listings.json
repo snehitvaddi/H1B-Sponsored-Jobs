@@ -3,9 +3,25 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-13T11:22:00.343Z",
+  "generated_at": "2026-12-13T23:20:47.348Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Cloudflare",
+      "title": "Senior Customer Engineer, iGaming",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8414004?gh_jid=8414004",
+      "date_posted": 1797169575,
+      "flags": []
+    },
+    {
+      "company": "Thoughtspot",
+      "title": "Senior Solutions Engineer",
+      "location": "Remote; New York, NY",
+      "url": "https://ats.rippling.com/thoughtspot/jobs/fe31852e-6103-4185-823f-6252eb6c9276",
+      "date_posted": 1797127306,
+      "flags": []
+    },
     {
       "company": "Cloudflare",
       "title": "Technical Program Manager, Data Center Spares and RMA",
@@ -3192,22 +3208,6 @@
       "location": "Remote",
       "url": "https://boards.greenhouse.io/zuora/jobs/8397585?gh_jid=8397585",
       "date_posted": 1795181526,
-      "flags": []
-    },
-    {
-      "company": "Plaid",
-      "title": "Implementation Specialist - Enterprise",
-      "location": "San Francisco HQ",
-      "url": "https://jobs.ashbyhq.com/plaid/bedae333-aa7f-4bf8-9d20-59fa3ba699b8/application",
-      "date_posted": 1795138678,
-      "flags": []
-    },
-    {
-      "company": "Airbnb",
-      "title": "Product Manager, AI Trip Planning",
-      "location": "San Francisco, CA",
-      "url": "https://careers.airbnb.com/positions/8231431?gh_jid=8231431",
-      "date_posted": 1795136173,
       "flags": []
     }
   ]
