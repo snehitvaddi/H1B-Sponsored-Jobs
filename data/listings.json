@@ -3,9 +3,97 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-14T11:25:09.626Z",
+  "generated_at": "2026-12-14T23:21:39.144Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Samsara",
+      "title": "Staff Applied Scientist, Safety AI",
+      "location": "Remote - DC; Remote - NYC; Remote - SF Bay Area; Remote",
+      "url": "https://www.samsara.com/company/careers/roles/8430147?gh_jid=8430147",
+      "date_posted": 1797285510,
+      "flags": []
+    },
+    {
+      "company": "Airbnb",
+      "title": "Staff Data Scientist, Marketplace Intelligence and Forecasting",
+      "location": "San Francisco, CA",
+      "url": "https://careers.airbnb.com/positions/8470346?gh_jid=8470346",
+      "date_posted": 1797283839,
+      "flags": []
+    },
+    {
+      "company": "Pinterest",
+      "title": "Sr. Lead Project & Program Manager",
+      "location": "San Francisco, CA, US; New York, NY, US; Remote",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8454917",
+      "date_posted": 1797283494,
+      "flags": []
+    },
+    {
+      "company": "Lyft",
+      "title": "Senior Product Manager, Rider Products & Experience",
+      "location": "San Francisco, CA",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8985681002?gh_jid=8985681002",
+      "date_posted": 1797283378,
+      "flags": []
+    },
+    {
+      "company": "Databricks",
+      "title": "Product Marketing Manager, Machine Learning",
+      "location": "West Coast",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8984329002",
+      "date_posted": 1797282233,
+      "flags": []
+    },
+    {
+      "company": "Natera",
+      "title": "Sr Director, Security Engineering",
+      "location": "US Remote",
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6291316004",
+      "date_posted": 1797281148,
+      "flags": []
+    },
+    {
+      "company": "Stripe",
+      "title": "Finance & Strategy Analyst, Crypto",
+      "location": "SF, SEA, NYC, CHI",
+      "url": "https://stripe.com/jobs/search?gh_jid=8477964",
+      "date_posted": 1797278956,
+      "flags": []
+    },
+    {
+      "company": "Datadog",
+      "title": "Senior Security Engineer, Security Incident Response Team (SIRT)",
+      "location": "New York, New York",
+      "url": "https://careers.datadoghq.com/detail/8485523/?gh_jid=8485523",
+      "date_posted": 1797274652,
+      "flags": []
+    },
+    {
+      "company": "Cloudflare",
+      "title": "Forward Deployed Engineer, Professional Services - Zero Trust/CF1",
+      "location": "Distributed",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8473213?gh_jid=8473213",
+      "date_posted": 1797274244,
+      "flags": []
+    },
+    {
+      "company": "Mongodb",
+      "title": "Senior Solutions Architect",
+      "location": "Columbus",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8457293",
+      "date_posted": 1797270342,
+      "flags": []
+    },
+    {
+      "company": "Twilio",
+      "title": "Staff, Applied Data Scientist",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8405793",
+      "date_posted": 1797266679,
+      "flags": []
+    },
     {
       "company": "Coursera",
       "title": "Senior FP&A Manager, R&D",
@@ -68,6 +156,14 @@
       "location": "Hybrid",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8472062?gh_jid=8472062",
       "date_posted": 1797040556,
+      "flags": []
+    },
+    {
+      "company": "Zscaler",
+      "title": "Senior Product Marketing Manager - AI Security",
+      "location": "Santa Clara, California",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5313896007",
+      "date_posted": 1797037399,
       "flags": []
     },
     {
@@ -3112,102 +3208,6 @@
       "location": "US-CA-Dublin",
       "url": "https://jobs.ashbyhq.com/snowflake/52e81f8c-520b-4f67-b1ca-0af1c08fd7f7/application",
       "date_posted": 1795205828,
-      "flags": []
-    },
-    {
-      "company": "Mongodb",
-      "title": "Workplace Coordinator",
-      "location": "Palo Alto",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8402068",
-      "date_posted": 1795205292,
-      "flags": []
-    },
-    {
-      "company": "Coursera",
-      "title": "Senior Benefits Manager",
-      "location": "United States",
-      "url": "https://job-boards.greenhouse.io/coursera/jobs/6266909004",
-      "date_posted": 1795203951,
-      "flags": []
-    },
-    {
-      "company": "Zscaler",
-      "title": "Software Development Engineer",
-      "location": "Santa Clara, California",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
-      "date_posted": 1795196320,
-      "flags": []
-    },
-    {
-      "company": "Zscaler",
-      "title": "Sr. Software Development Engineer",
-      "location": "Santa Clara, California",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283490007",
-      "date_posted": 1795196315,
-      "flags": []
-    },
-    {
-      "company": "Airbnb",
-      "title": "Staff Data Scientist - Martech Platform (ML/Algos)",
-      "location": "Remote",
-      "url": "https://careers.airbnb.com/positions/8350696?gh_jid=8350696",
-      "date_posted": 1795195938,
-      "flags": []
-    },
-    {
-      "company": "Smartsheet",
-      "title": "Director, Finance Systems & ERP",
-      "location": "-REMOTE, USA",
-      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8406388",
-      "date_posted": 1795193285,
-      "flags": []
-    },
-    {
-      "company": "Brex",
-      "title": "Account Manager I",
-      "location": "New York, New York",
-      "url": "https://www.brex.com/careers/8956699002?gh_jid=8956699002",
-      "date_posted": 1795192852,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Technical Recruiter, OpenRouter (Fixed Term)",
-      "location": "SF, NYC, CHI, US-Remote",
-      "url": "https://stripe.com/jobs/search?gh_jid=8404144",
-      "date_posted": 1795192608,
-      "flags": []
-    },
-    {
-      "company": "Datadog",
-      "title": "Manager, Commercial Sales Engineering",
-      "location": "Boston, Massachusetts",
-      "url": "https://careers.datadoghq.com/detail/8403219/?gh_jid=8403219",
-      "date_posted": 1795192601,
-      "flags": []
-    },
-    {
-      "company": "Mongodb",
-      "title": "Senior Solutions Architect - Application Modernization",
-      "location": "California; Los Angeles; San Diego; San Francisco",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8406130",
-      "date_posted": 1795190856,
-      "flags": []
-    },
-    {
-      "company": "Toast",
-      "title": "Product Marketing Manager, Fintech",
-      "location": "Remote",
-      "url": "https://careers.toasttab.com/jobs?gh_jid=8393113",
-      "date_posted": 1795190798,
-      "flags": []
-    },
-    {
-      "company": "ServiceNow",
-      "title": "Sr Solution Sales Executive CRM (CPQ)",
-      "location": "Austin, Texas",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162754811",
-      "date_posted": 1795187455,
       "flags": []
     }
   ]
