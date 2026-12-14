@@ -3,9 +3,17 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-13T23:20:47.348Z",
+  "generated_at": "2026-12-14T11:25:09.626Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Coursera",
+      "title": "Senior FP&A Manager, R&D",
+      "location": "San Francisco, California",
+      "url": "https://job-boards.greenhouse.io/coursera/jobs/6290977004",
+      "date_posted": 1797197736,
+      "flags": []
+    },
     {
       "company": "Cloudflare",
       "title": "Senior Customer Engineer, iGaming",
@@ -276,6 +284,14 @@
       "location": "San Mateo, CA",
       "url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556",
       "date_posted": 1796950702,
+      "flags": []
+    },
+    {
+      "company": "Databricks",
+      "title": "Sr. Director of Corporate Communications",
+      "location": "San Francisco, California",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8632280002",
+      "date_posted": 1796949283,
       "flags": []
     },
     {
@@ -3192,22 +3208,6 @@
       "location": "Austin, Texas",
       "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162754811",
       "date_posted": 1795187455,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "AI Transformation Lead, Marketing",
-      "location": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the",
-      "url": "https://stripe.com/jobs/search?gh_jid=8287910",
-      "date_posted": 1795187126,
-      "flags": []
-    },
-    {
-      "company": "Zuora",
-      "title": "Customer Solution Engineer, Zuora + Workday Financial Management (FINS)",
-      "location": "Remote",
-      "url": "https://boards.greenhouse.io/zuora/jobs/8397585?gh_jid=8397585",
-      "date_posted": 1795181526,
       "flags": []
     }
   ]
