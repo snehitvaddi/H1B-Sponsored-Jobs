@@ -3,9 +3,65 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-14T23:21:39.144Z",
+  "generated_at": "2026-12-15T11:23:50.833Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Mongodb",
+      "title": "Technical Accounting Manager",
+      "location": "Palo Alto",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8477753",
+      "date_posted": 1797324345,
+      "flags": []
+    },
+    {
+      "company": "Airbnb",
+      "title": "Senior Lead Program Manager, In House",
+      "location": "San Francisco",
+      "url": "https://careers.airbnb.com/positions/8486645?gh_jid=8486645",
+      "date_posted": 1797308050,
+      "flags": []
+    },
+    {
+      "company": "Stripe",
+      "title": "Global Head of Specialist Solutions Architecture, Money Management",
+      "location": "United States",
+      "url": "https://stripe.com/jobs/search?gh_jid=8024026",
+      "date_posted": 1797302782,
+      "flags": []
+    },
+    {
+      "company": "Okta",
+      "title": "Senior Product Marketing Specialist, Technical Marketing",
+      "location": "San Francisco, CA",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486467",
+      "date_posted": 1797299994,
+      "flags": []
+    },
+    {
+      "company": "Pinterest",
+      "title": "Marketing Operations Manager (tvScientific)",
+      "location": "San Francisco, CA, US; New York, NY",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8130614",
+      "date_posted": 1797293291,
+      "flags": []
+    },
+    {
+      "company": "Waymo",
+      "title": "Senior Staff Integrated Hardware Systems Engineer",
+      "location": "Mountain View, CA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8470588",
+      "date_posted": 1797290573,
+      "flags": []
+    },
+    {
+      "company": "Databricks",
+      "title": "Manager, Field Engineering - Retail",
+      "location": "Central - United States; West Coast",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8976821002",
+      "date_posted": 1797286544,
+      "flags": []
+    },
     {
       "company": "Samsara",
       "title": "Staff Applied Scientist, Safety AI",
@@ -3152,62 +3208,6 @@
       "location": "San Francisco, CA",
       "url": "https://app.careerpuck.com/job-board/lyft/job/8952328002?gh_jid=8952328002",
       "date_posted": 1795222085,
-      "flags": []
-    },
-    {
-      "company": "Lyft",
-      "title": "Senior Director, Infrastructure Engineering",
-      "location": "San Francisco, CA",
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8957597002?gh_jid=8957597002",
-      "date_posted": 1795221012,
-      "flags": []
-    },
-    {
-      "company": "Tiger Analytics Inc.",
-      "title": "Gen AI Data Engineer",
-      "location": "United States",
-      "url": "https://apply.workable.com/tiger-analytics/j/B831132AFA",
-      "date_posted": 1795220771,
-      "flags": []
-    },
-    {
-      "company": "Okta",
-      "title": "Staff Product Marketing Manager - Comp Intel",
-      "location": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States; Toronto, ON, Canada",
-      "url": "https://www.okta.com/company/careers/opportunity/8406600?gh_jid=8406600",
-      "date_posted": 1795220753,
-      "flags": []
-    },
-    {
-      "company": "Illumio",
-      "title": "Sr. Software Engineer - Full Stack",
-      "location": "HQ - Sunnyvale (Office)",
-      "url": "https://jobs.ashbyhq.com/illumio/64074483-56d2-4d35-a07c-25991dd5ba81/application",
-      "date_posted": 1795220524,
-      "flags": []
-    },
-    {
-      "company": "Airbnb",
-      "title": "Senior Software Engineer, Partner Integrations",
-      "location": "Remote",
-      "url": "https://careers.airbnb.com/positions/8406371?gh_jid=8406371",
-      "date_posted": 1795212551,
-      "flags": []
-    },
-    {
-      "company": "Reddit",
-      "title": "Staff Product Manager, Agentic Ads Buying",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8407162",
-      "date_posted": 1795207688,
-      "flags": []
-    },
-    {
-      "company": "Snowflake",
-      "title": "Technical Account Manager",
-      "location": "US-CA-Dublin",
-      "url": "https://jobs.ashbyhq.com/snowflake/52e81f8c-520b-4f67-b1ca-0af1c08fd7f7/application",
-      "date_posted": 1795205828,
       "flags": []
     }
   ]
