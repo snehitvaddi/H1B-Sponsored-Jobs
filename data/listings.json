@@ -3,9 +3,97 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-16T11:20:40.042Z",
+  "generated_at": "2026-12-16T23:19:14.009Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Flexport",
+      "title": "Senior Security Engineer, Detection & Response",
+      "location": "Bellevue, Washington",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8490147",
+      "date_posted": 1797457937,
+      "flags": []
+    },
+    {
+      "company": "Waymo",
+      "title": "Staff Systems Engineer, Vehicle Controls (Autonomous Driving & Active Safety)",
+      "location": "Mountain View, CA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8487535",
+      "date_posted": 1797457688,
+      "flags": []
+    },
+    {
+      "company": "Roblox",
+      "title": "Senior Software Engineer, Data Platform Orchestration",
+      "location": "San Mateo, CA",
+      "url": "https://careers.roblox.com/jobs/8445237?gh_jid=8445237",
+      "date_posted": 1797456979,
+      "flags": []
+    },
+    {
+      "company": "Lyft",
+      "title": "Product Manager, Rider App",
+      "location": "San Francisco, CA",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8982324002?gh_jid=8982324002",
+      "date_posted": 1797455070,
+      "flags": []
+    },
+    {
+      "company": "Natera",
+      "title": "Senior LIMS Systems Engineer (contract)",
+      "location": "US Remote",
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6274278004",
+      "date_posted": 1797454722,
+      "flags": []
+    },
+    {
+      "company": "Toast",
+      "title": "Staff Software Engineer, Toast Books",
+      "location": "Remote",
+      "url": "https://careers.toasttab.com/jobs?gh_jid=8457548",
+      "date_posted": 1797454693,
+      "flags": []
+    },
+    {
+      "company": "Mongodb",
+      "title": "Manager, Solutions Architecture",
+      "location": "Denver; Los Angeles; Seattle",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8474780",
+      "date_posted": 1797449983,
+      "flags": []
+    },
+    {
+      "company": "Reddit",
+      "title": "Learning Architect, AI Readiness",
+      "location": "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8414951",
+      "date_posted": 1797443291,
+      "flags": []
+    },
+    {
+      "company": "Airbnb",
+      "title": "Senior Integration Engineer",
+      "location": "San Francisco, CA",
+      "url": "https://careers.airbnb.com/positions/8495251?gh_jid=8495251",
+      "date_posted": 1797441152,
+      "flags": []
+    },
+    {
+      "company": "Cloudflare",
+      "title": "Senior Systems Engineer - Revenue Engineering",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8495232?gh_jid=8495232",
+      "date_posted": 1797440714,
+      "flags": []
+    },
+    {
+      "company": "Datadog",
+      "title": "Senior Enterprise Customer Success Manager",
+      "location": "Chicago, Illinois, USA; Denver, Colorado",
+      "url": "https://careers.datadoghq.com/detail/8460526/?gh_jid=8460526",
+      "date_posted": 1797430271,
+      "flags": []
+    },
     {
       "company": "Reddit",
       "title": "Backend Engineer III, User Safety",
@@ -15,11 +103,35 @@
       "flags": []
     },
     {
+      "company": "Coinbase",
+      "title": "Software Engineer (Prime Spot)",
+      "location": "Remote",
+      "url": "https://www.coinbase.com/careers/positions/8401028?gh_jid=8401028",
+      "date_posted": 1797382840,
+      "flags": []
+    },
+    {
+      "company": "Snowflake",
+      "title": "Senior Manager, Data Engineering",
+      "location": "US-CA-Menlo Park",
+      "url": "https://jobs.ashbyhq.com/snowflake/6dbb2fb3-fa97-4ee6-8741-0aad9a0be386/application",
+      "date_posted": 1797382745,
+      "flags": []
+    },
+    {
       "company": "Databricks",
       "title": "Sr. Forward Deployed Engineer (Financial Services)",
       "location": "Chicago, Illinois",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979819002",
       "date_posted": 1797379772,
+      "flags": []
+    },
+    {
+      "company": "Zscaler",
+      "title": "Principal Specialist Sales Engineer, Zero Trust Branch - South/East Majors",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5327792007",
+      "date_posted": 1797379461,
       "flags": []
     },
     {
@@ -332,6 +444,22 @@
       "location": "Remote - US: Select locations",
       "url": "https://jobs.dropbox.com/listing/8433775?gh_jid=8433775",
       "date_posted": 1797259070,
+      "flags": []
+    },
+    {
+      "company": "Tripadvisor",
+      "title": "Senior Financial Reporting Accountant",
+      "location": "Needham- MA",
+      "url": "https://job-boards.greenhouse.io/tripadvisor/jobs/8484990",
+      "date_posted": 1797258938,
+      "flags": []
+    },
+    {
+      "company": "Appian",
+      "title": "Lead Software Engineer - Cloud Operations",
+      "location": "McLean, Virginia",
+      "url": "https://job-boards.greenhouse.io/appian/jobs/8476858",
+      "date_posted": 1797257691,
       "flags": []
     },
     {
@@ -3078,134 +3206,6 @@
       "location": "Bay Area",
       "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162837835-director-sales-moveworks-tmt",
       "date_posted": 1795528966,
-      "flags": []
-    },
-    {
-      "company": "Airwallex",
-      "title": "Implementation Manager - Embedded Finance",
-      "location": "US - San Francisco",
-      "url": "https://jobs.ashbyhq.com/airwallex/ef0f8894-1a69-480a-a080-8e25afabd23a/application",
-      "date_posted": 1795494784,
-      "flags": []
-    },
-    {
-      "company": "Gusto",
-      "title": "Staff Software Engineer, Agent and Partner Experiences",
-      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
-      "url": "https://job-boards.greenhouse.io/gusto/jobs/8394504",
-      "date_posted": 1795483651,
-      "flags": []
-    },
-    {
-      "company": "Pinterest",
-      "title": "Sr. Staff Software Engineer - Delivery Retrieval Infrastructure",
-      "location": "San Francisco, CA, US; Palo Alto, CA",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8244282",
-      "date_posted": 1795479028,
-      "flags": []
-    },
-    {
-      "company": "Tiger Analytics Inc.",
-      "title": "Test Lead",
-      "location": "United States",
-      "url": "https://apply.workable.com/j/5401236B24/apply",
-      "date_posted": 1795478400,
-      "flags": []
-    },
-    {
-      "company": "Zscaler",
-      "title": "Principal Software Development Engineer, AI Security (C++/Rust/Go)",
-      "location": "Bellevue, Washington, USA; Santa Clara, California",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5291926007",
-      "date_posted": 1795478039,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Head of Global Partnerships and Startup and Ecosystem Product, Finance & Strategy",
-      "location": "SF, NYC, SEA",
-      "url": "https://stripe.com/jobs/search?gh_jid=8404667",
-      "date_posted": 1795476109,
-      "flags": []
-    },
-    {
-      "company": "Sunpower",
-      "title": "Solar Electrician",
-      "location": "Richmond, VA",
-      "url": "https://sunpower.breezy.hr/p/e2c2624dc94f-solar-electrician",
-      "date_posted": 1795474658,
-      "flags": []
-    },
-    {
-      "company": "Smartsheet",
-      "title": "Principal Pricing Program & Operations Manager (Remote Eligible)",
-      "location": "-REMOTE, USA",
-      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8412684",
-      "date_posted": 1795474653,
-      "flags": []
-    },
-    {
-      "company": "Waymo",
-      "title": "Safety Communications Manager",
-      "location": "Mountain View, CA, USA; San Francisco, CA, USA;",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8397708",
-      "date_posted": 1795470690,
-      "flags": []
-    },
-    {
-      "company": "Nuro",
-      "title": "Technical Program Manager, Systems Intern",
-      "location": "Mountain View, California (HQ)",
-      "url": "https://nuro.ai/careersitem?gh_jid=8412577",
-      "date_posted": 1795470612,
-      "flags": []
-    },
-    {
-      "company": "Samsara",
-      "title": "Supply Chain Program Manager",
-      "location": "Remote - US;",
-      "url": "https://www.samsara.com/company/careers/roles/8393540?gh_jid=8393540",
-      "date_posted": 1795469126,
-      "flags": []
-    },
-    {
-      "company": "Brex",
-      "title": "Senior Lifecycle Marketing Manager, Customer",
-      "location": "San Francisco, California",
-      "url": "https://www.brex.com/careers/8959110002?gh_jid=8959110002",
-      "date_posted": 1795468771,
-      "flags": []
-    },
-    {
-      "company": "Dropbox",
-      "title": "Senior Security Engineer, Offensive Security",
-      "location": "Remote - US: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8328556?gh_jid=8328556",
-      "date_posted": 1795468591,
-      "flags": []
-    },
-    {
-      "company": "Airbnb",
-      "title": "Tax Senior Principal, New Business Initiatives",
-      "location": "San Francisco",
-      "url": "https://careers.airbnb.com/positions/8411290?gh_jid=8411290",
-      "date_posted": 1795468184,
-      "flags": []
-    },
-    {
-      "company": "Databricks",
-      "title": "Strategy & Execution Manager, Product Lead",
-      "location": "New York City, New York; San Francisco, California",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8913000002",
-      "date_posted": 1795465960,
-      "flags": []
-    },
-    {
-      "company": "Pinterest",
-      "title": "Senior Technical Program Manager, Infrastructure",
-      "location": "San Francisco, CA, US; Remote",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8368950",
-      "date_posted": 1795465275,
       "flags": []
     }
   ]
