@@ -3,9 +3,49 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-15T23:21:49.217Z",
+  "generated_at": "2026-12-16T11:20:40.042Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Reddit",
+      "title": "Backend Engineer III, User Safety",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8263445",
+      "date_posted": 1797385398,
+      "flags": []
+    },
+    {
+      "company": "Databricks",
+      "title": "Sr. Forward Deployed Engineer (Financial Services)",
+      "location": "Chicago, Illinois",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979819002",
+      "date_posted": 1797379772,
+      "flags": []
+    },
+    {
+      "company": "Gusto",
+      "title": "Senior Software Engineer, AI Security (Enterprise Security)",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8417534",
+      "date_posted": 1797377797,
+      "flags": []
+    },
+    {
+      "company": "Roblox",
+      "title": "Senior Software Engineer, Matchmaking",
+      "location": "San Mateo, CA",
+      "url": "https://careers.roblox.com/jobs/8443488?gh_jid=8443488",
+      "date_posted": 1797376482,
+      "flags": []
+    },
+    {
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Backend (AI Enablement)",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223487003",
+      "date_posted": 1797376118,
+      "flags": []
+    },
     {
       "company": "Okta",
       "title": "Sr. Site Reliability Engineer, Kubernetes",
@@ -223,6 +263,14 @@
       "flags": []
     },
     {
+      "company": "ServiceTitan",
+      "title": "Staff Engineer -Applied AI and Salesforce",
+      "location": "United States Remote",
+      "url": "https://jobs.ashbyhq.com/ServiceTitan/cce68bf8-9e0c-4b30-bef3-067a3f9dbca1",
+      "date_posted": 1797283121,
+      "flags": []
+    },
+    {
       "company": "Databricks",
       "title": "Product Marketing Manager, Machine Learning",
       "location": "West Coast",
@@ -276,6 +324,14 @@
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/twilio/jobs/8405793",
       "date_posted": 1797266679,
+      "flags": []
+    },
+    {
+      "company": "Dropbox",
+      "title": "Partner Sales Manager - LATAM",
+      "location": "Remote - US: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8433775?gh_jid=8433775",
+      "date_posted": 1797259070,
       "flags": []
     },
     {
@@ -2569,6 +2625,14 @@
       "flags": []
     },
     {
+      "company": "Waymo",
+      "title": "Senior Systems Engineer, Vehicle Security",
+      "location": "Mountain View, CA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8422771",
+      "date_posted": 1795878090,
+      "flags": []
+    },
+    {
       "company": "Stripe",
       "title": "Software Engineer",
       "location": "South San Francisco, CA",
@@ -3142,70 +3206,6 @@
       "location": "San Francisco, CA, US; Remote",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8368950",
       "date_posted": 1795465275,
-      "flags": []
-    },
-    {
-      "company": "Mongodb",
-      "title": "Senior Software Engineer, Atlas Clusters Platform",
-      "location": "New York City",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8406252",
-      "date_posted": 1795463165,
-      "flags": []
-    },
-    {
-      "company": "Smartsheet",
-      "title": "Software Engineer II, AI Experience (Remote Eligible)",
-      "location": "-REMOTE, USA",
-      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8412232",
-      "date_posted": 1795462713,
-      "flags": []
-    },
-    {
-      "company": "Roblox",
-      "title": "Senior Security Operations Engineer, Incident Response",
-      "location": "San Mateo, CA",
-      "url": "https://careers.roblox.com/jobs/8260128?gh_jid=8260128",
-      "date_posted": 1795461471,
-      "flags": []
-    },
-    {
-      "company": "Natera",
-      "title": "Sr EHR Implementation Manager",
-      "location": "US Remote",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6266956004",
-      "date_posted": 1795460785,
-      "flags": []
-    },
-    {
-      "company": "Zscaler",
-      "title": "Principal Technical Program Manager",
-      "location": "Santa Clara, California",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5291936007",
-      "date_posted": 1795460366,
-      "flags": []
-    },
-    {
-      "company": "Toast",
-      "title": "Software Engineer II, Consumer",
-      "location": "Remote",
-      "url": "https://careers.toasttab.com/jobs?gh_jid=8164283",
-      "date_posted": 1795460082,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Software Engineer, Core Technology",
-      "location": "South San Francisco, CA",
-      "url": "https://stripe.com/jobs/search?gh_jid=8411988",
-      "date_posted": 1795457434,
-      "flags": []
-    },
-    {
-      "company": "Asana",
-      "title": "Staff Product Manager, Reporting",
-      "location": "New York City",
-      "url": "https://www.asana.com/jobs/apply/8338204?gh_jid=8338204",
-      "date_posted": 1795455556,
       "flags": []
     }
   ]
