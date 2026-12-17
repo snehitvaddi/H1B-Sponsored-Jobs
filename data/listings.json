@@ -3,9 +3,81 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-16T23:19:14.009Z",
+  "generated_at": "2026-12-17T11:20:32.077Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Cloudflare",
+      "title": "Senior Product Manager, Containers",
+      "location": "Hybrid; In-Office",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8493747?gh_jid=8493747",
+      "date_posted": 1797501159,
+      "flags": []
+    },
+    {
+      "company": "Verkada",
+      "title": "Enterprise Solutions Engineer, Muni",
+      "location": "Dallas, TX",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5329463007",
+      "date_posted": 1797473211,
+      "flags": []
+    },
+    {
+      "company": "Airbnb",
+      "title": "Business Operations and Growth Lead",
+      "location": "United States",
+      "url": "https://careers.airbnb.com/positions/8474214?gh_jid=8474214",
+      "date_posted": 1797467766,
+      "flags": []
+    },
+    {
+      "company": "Stripe",
+      "title": "Engineering Manager, Dashboard Agentic Experiences",
+      "location": "United States",
+      "url": "https://stripe.com/jobs/search?gh_jid=8477558",
+      "date_posted": 1797466158,
+      "flags": []
+    },
+    {
+      "company": "Databricks",
+      "title": "Sr. Forward Deployed Engineer (Financial Services)",
+      "location": "New York City, New York",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979821002",
+      "date_posted": 1797466040,
+      "flags": []
+    },
+    {
+      "company": "Coinbase",
+      "title": "Staff Software Engineer, Native Mobile (iOS/Android)",
+      "location": "Remote",
+      "url": "https://www.coinbase.com/careers/positions/8314303?gh_jid=8314303",
+      "date_posted": 1797464751,
+      "flags": []
+    },
+    {
+      "company": "Zscaler",
+      "title": "Sr Staff Site Reliability Engineer, Cloud Infrastructure & Operations",
+      "location": "Santa Clara, California",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5328936007",
+      "date_posted": 1797462980,
+      "flags": []
+    },
+    {
+      "company": "Roblox",
+      "title": "Software Engineer, Subscriptions",
+      "location": "San Mateo, CA",
+      "url": "https://careers.roblox.com/jobs/8431246?gh_jid=8431246",
+      "date_posted": 1797461770,
+      "flags": []
+    },
+    {
+      "company": "Twilio",
+      "title": "Sr Architect, Machine Learning - Identity, Fraud & Risk",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8396149",
+      "date_posted": 1797460794,
+      "flags": []
+    },
     {
       "company": "Flexport",
       "title": "Senior Security Engineer, Detection & Response",
@@ -316,6 +388,14 @@
       "location": "San Francisco, CA",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8486467",
       "date_posted": 1797299994,
+      "flags": []
+    },
+    {
+      "company": "AppFolio Inc",
+      "title": "Sr. Tax Analyst",
+      "location": "Office Hub - Santa Barbara",
+      "url": "https://jobs.ashbyhq.com/appfolio/d2e78f12-1e3b-4e67-8fac-1a7c23a8f7d8",
+      "date_posted": 1797296335,
       "flags": []
     },
     {
@@ -3126,86 +3206,6 @@
       "location": "Remote",
       "url": "https://www.brex.com/careers/8960878002?gh_jid=8960878002",
       "date_posted": 1795546157,
-      "flags": []
-    },
-    {
-      "company": "Affirm",
-      "title": "Affirm Bank Accounting Lead",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8202736003",
-      "date_posted": 1795544763,
-      "flags": []
-    },
-    {
-      "company": "Waymo",
-      "title": "Staff Software Engineer, Trip Platform",
-      "location": "Mountain view, CA; San Francisco, CA",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8399242",
-      "date_posted": 1795540632,
-      "flags": []
-    },
-    {
-      "company": "Zuora",
-      "title": "Sr Product Manager",
-      "location": "Foster City, California",
-      "url": "https://boards.greenhouse.io/zuora/jobs/8393185?gh_jid=8393185",
-      "date_posted": 1795540221,
-      "flags": []
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Senior Customer Engineer, Central & Eastern Europe - Hebrew Speaking",
-      "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8312646?gh_jid=8312646",
-      "date_posted": 1795540111,
-      "flags": []
-    },
-    {
-      "company": "Datadog",
-      "title": "Senior Platform Product Manager, FinOps",
-      "location": "New York, New York",
-      "url": "https://careers.datadoghq.com/detail/8414413/?gh_jid=8414413",
-      "date_posted": 1795539711,
-      "flags": []
-    },
-    {
-      "company": "Okta",
-      "title": "Staff Observability Infrastructure Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.okta.com/company/careers/opportunity/8359929?gh_jid=8359929",
-      "date_posted": 1795538659,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Software Engineer, Experimental Projects",
-      "location": "New York City",
-      "url": "https://stripe.com/jobs/search?gh_jid=8394936",
-      "date_posted": 1795537941,
-      "flags": []
-    },
-    {
-      "company": "Thumbtack",
-      "title": "Growth Marketing Manager II",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/thumbtack/c521a511-cf06-4d3f-99b4-00e686aeb124/application",
-      "date_posted": 1795535800,
-      "flags": []
-    },
-    {
-      "company": "Zscaler",
-      "title": "Senior Regional Sales Operations Manager",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5296738007",
-      "date_posted": 1795533957,
-      "flags": []
-    },
-    {
-      "company": "ServiceNow",
-      "title": "Director, Sales - Moveworks - TMT",
-      "location": "Bay Area",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162837835-director-sales-moveworks-tmt",
-      "date_posted": 1795528966,
       "flags": []
     }
   ]
