@@ -3,9 +3,161 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-17T11:20:32.077Z",
+  "generated_at": "2026-12-17T23:19:07.943Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Twilio",
+      "title": "Senior Program Manager - Disaster Recovery",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8494787",
+      "date_posted": 1797543995,
+      "flags": []
+    },
+    {
+      "company": "Cloudflare",
+      "title": "Customer Engineering Manager, Majors",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8495615?gh_jid=8495615",
+      "date_posted": 1797543563,
+      "flags": []
+    },
+    {
+      "company": "Natera",
+      "title": "Senior Software Engineer",
+      "location": "US Remote",
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6261266004",
+      "date_posted": 1797543530,
+      "flags": []
+    },
+    {
+      "company": "Okta",
+      "title": "Partner Marketing Manager, Cloud Service Providers",
+      "location": "Chicago, Illinois",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8497261",
+      "date_posted": 1797543244,
+      "flags": []
+    },
+    {
+      "company": "Rubrik",
+      "title": "Inside Sales Engineer",
+      "location": "Central/West",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8407087?gh_jid=8407087",
+      "date_posted": 1797542433,
+      "flags": []
+    },
+    {
+      "company": "Verkada",
+      "title": "Associate Recruiter - Marketing",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5330512007",
+      "date_posted": 1797540661,
+      "flags": []
+    },
+    {
+      "company": "Plaid",
+      "title": "Senior Data Scientist",
+      "location": "New York City Office",
+      "url": "https://jobs.ashbyhq.com/plaid/c169026e-3f8c-4d9e-a2cd-55f52eddca9b/application",
+      "date_posted": 1797540080,
+      "flags": []
+    },
+    {
+      "company": "Lyft",
+      "title": "Staff Data Scientist, Rider Experience",
+      "location": "San Francisco, CA",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8988738002?gh_jid=8988738002",
+      "date_posted": 1797538057,
+      "flags": []
+    },
+    {
+      "company": "Stripe",
+      "title": "Product Designer, Revenue",
+      "location": "United States",
+      "url": "https://stripe.com/jobs/search?gh_jid=8485545",
+      "date_posted": 1797535704,
+      "flags": []
+    },
+    {
+      "company": "Anaplan",
+      "title": "Director, Deal Desk, AMER",
+      "location": "Austin",
+      "url": "https://job-boards.greenhouse.io/anaplan/jobs/8991089002",
+      "date_posted": 1797533621,
+      "flags": []
+    },
+    {
+      "company": "Pinterest",
+      "title": "Sales Financial Analyst II",
+      "location": "San Francisco, CA, US; Los Angeles, CA, US; Seattle, WA",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8474621",
+      "date_posted": 1797533348,
+      "flags": []
+    },
+    {
+      "company": "Datadog",
+      "title": "Field Marketing Manager (TOLA)",
+      "location": "San Francisco, California",
+      "url": "https://careers.datadoghq.com/detail/8473467/?gh_jid=8473467",
+      "date_posted": 1797532198,
+      "flags": []
+    },
+    {
+      "company": "Affirm",
+      "title": "Revenue Operations Lead (Compensation)",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8233606003",
+      "date_posted": 1797530669,
+      "flags": []
+    },
+    {
+      "company": "Coinbase",
+      "title": "Senior Product Manager, Derivatives",
+      "location": "Remote",
+      "url": "https://www.coinbase.com/careers/positions/8498908?gh_jid=8498908",
+      "date_posted": 1797530563,
+      "flags": []
+    },
+    {
+      "company": "Databricks",
+      "title": "Sr. Solutions Engineer",
+      "location": "Colorado; Mountain View, California; New York City, New York; Seattle, Washington;",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8969901002",
+      "date_posted": 1797526163,
+      "flags": []
+    },
+    {
+      "company": "Zscaler",
+      "title": "Staff Software Development Engineer-Development, Security, and Operations (DevSecOps)",
+      "location": "Santa Clara, California",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5326927007",
+      "date_posted": 1797524134,
+      "flags": []
+    },
+    {
+      "company": "Smartsheet",
+      "title": "Product Manager II, Smart Assist (Remote Eligible)",
+      "location": "Bellevue, WA",
+      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8498350",
+      "date_posted": 1797521750,
+      "flags": []
+    },
+    {
+      "company": "Dropbox",
+      "title": "Account Executive, Growth",
+      "location": "Remote - US: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8487913?gh_jid=8487913",
+      "date_posted": 1797518039,
+      "flags": []
+    },
+    {
+      "company": "Thoughtspot",
+      "title": "Senior Manager, Financial Cloud & AI Operations (FIN OPs)",
+      "location": "Mountain View, CA",
+      "url": "https://ats.rippling.com/thoughtspot/jobs/c445d7e8-267a-40ea-85fe-ff8537aed379",
+      "date_posted": 1797516226,
+      "flags": []
+    },
     {
       "company": "Cloudflare",
       "title": "Senior Product Manager, Containers",
@@ -28,6 +180,14 @@
       "location": "United States",
       "url": "https://careers.airbnb.com/positions/8474214?gh_jid=8474214",
       "date_posted": 1797467766,
+      "flags": []
+    },
+    {
+      "company": "Flexport",
+      "title": "Staff Security Engineer, Product Security",
+      "location": "Bellevue, Washington",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8490144",
+      "date_posted": 1797467381,
       "flags": []
     },
     {
@@ -3046,166 +3206,6 @@
       "location": "Remote",
       "url": "https://www.coinbase.com/careers/positions/8415721?gh_jid=8415721",
       "date_posted": 1795565004,
-      "flags": []
-    },
-    {
-      "company": "Tiger Analytics Inc.",
-      "title": "Senior Manager - Data & AI",
-      "location": "Tampa, Florida",
-      "url": "https://apply.workable.com/j/295EABBBEA/apply",
-      "date_posted": 1795564800,
-      "flags": []
-    },
-    {
-      "company": "Anaplan",
-      "title": "Anaplan Solution Architect",
-      "location": "Minneapolis",
-      "url": "https://job-boards.greenhouse.io/anaplan/jobs/8949486002",
-      "date_posted": 1795562167,
-      "flags": []
-    },
-    {
-      "company": "Natera",
-      "title": "Histology Lab Assistant",
-      "location": "San Carlos, CA",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6190401004",
-      "date_posted": 1795560517,
-      "flags": []
-    },
-    {
-      "company": "Liveramp-inc",
-      "title": "Director of AI-Driven Quality & Reliability Engineering",
-      "location": "San Francisco, CA",
-      "url": "https://jobs.ashbyhq.com/liveramp-inc/907b4e9c-ac0b-46c3-a59f-103d17df91e3/application",
-      "date_posted": 1795560505,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Analytics Engineer",
-      "location": "New York",
-      "url": "https://stripe.com/jobs/search?gh_jid=8415333",
-      "date_posted": 1795559742,
-      "flags": []
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Senior Solutions Engineer, Cloudflare One (SASE/SSE) - Brazil",
-      "location": "Distributed",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8415399?gh_jid=8415399",
-      "date_posted": 1795557513,
-      "flags": []
-    },
-    {
-      "company": "Asana",
-      "title": "SEC Reporting and Equity Accounting Manager",
-      "location": "San Francisco",
-      "url": "https://www.asana.com/jobs/apply/8386666?gh_jid=8386666",
-      "date_posted": 1795557388,
-      "flags": []
-    },
-    {
-      "company": "Coursera",
-      "title": "Senior GTM Workflow & Process Analyst",
-      "location": "United States",
-      "url": "https://job-boards.greenhouse.io/coursera/jobs/6266564004",
-      "date_posted": 1795557143,
-      "flags": []
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Customer Engineering Manager",
-      "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8400327?gh_jid=8400327",
-      "date_posted": 1795554693,
-      "flags": []
-    },
-    {
-      "company": "Databricks",
-      "title": "Sr. Manager, Field Engineering - Real Money Games",
-      "location": "United States",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8586534002",
-      "date_posted": 1795554626,
-      "flags": []
-    },
-    {
-      "company": "Point72",
-      "title": "Software Engineer, PMRA Systems",
-      "location": "Stamford, CT or New York, NY",
-      "url": "https://boards.greenhouse.io/point72/jobs/8959723002?gh_jid=8959723002",
-      "date_posted": 1795552408,
-      "flags": []
-    },
-    {
-      "company": "Waymo",
-      "title": "Senior Financial Analyst",
-      "location": "Mountain View, CA",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8380693",
-      "date_posted": 1795551121,
-      "flags": []
-    },
-    {
-      "company": "Verkada",
-      "title": "(Sr) Associate / Manager, Corporate Finance - Capital Markets",
-      "location": "San Mateo, CA",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5308613007",
-      "date_posted": 1795550400,
-      "flags": []
-    },
-    {
-      "company": "Twilio",
-      "title": "Technical Account Manager",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8350195",
-      "date_posted": 1795549105,
-      "flags": []
-    },
-    {
-      "company": "Rubrik",
-      "title": "Software Engineer - Data Protection",
-      "location": "Palo Alto, CA",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8314058?gh_jid=8314058",
-      "date_posted": 1795549078,
-      "flags": []
-    },
-    {
-      "company": "Snowflake",
-      "title": "Principal Product Marketing Manager - AI",
-      "location": "US-CA-Menlo Park",
-      "url": "https://jobs.ashbyhq.com/snowflake/0d7f4c12-fc1b-481d-b61b-4984ece8606d/application",
-      "date_posted": 1795548450,
-      "flags": []
-    },
-    {
-      "company": "Coinbase",
-      "title": "Brand Partnership Associate, Sports",
-      "location": "Remote",
-      "url": "https://www.coinbase.com/careers/positions/8268156?gh_jid=8268156",
-      "date_posted": 1795548443,
-      "flags": []
-    },
-    {
-      "company": "Marlabs",
-      "title": "QA Engineer - AI Platform",
-      "location": "Indianapolis, IN",
-      "url": "https://marlabs.breezy.hr/p/7f18a0a6f79a-qa-engineer-ai-platform",
-      "date_posted": 1795548095,
-      "flags": []
-    },
-    {
-      "company": "Netskope",
-      "title": "Director, Product Management, Platform Management",
-      "location": "Santa Clara, California",
-      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8414818",
-      "date_posted": 1795546629,
-      "flags": []
-    },
-    {
-      "company": "Brex",
-      "title": "Field Marketing Coordinator, Upmarket",
-      "location": "Remote",
-      "url": "https://www.brex.com/careers/8960878002?gh_jid=8960878002",
-      "date_posted": 1795546157,
       "flags": []
     }
   ]
