@@ -3,9 +3,153 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-18T11:20:37.497Z",
+  "generated_at": "2026-12-18T23:19:11.044Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Roblox",
+      "title": "Principal Frontend Software Engineer - Communications",
+      "location": "San Mateo, CA",
+      "url": "https://careers.roblox.com/jobs/8356968?gh_jid=8356968",
+      "date_posted": 1797630608,
+      "flags": []
+    },
+    {
+      "company": "Brex",
+      "title": "Enterprise Customer Success Manager",
+      "location": "Seattle, Washington",
+      "url": "https://www.brex.com/careers/8993783002?gh_jid=8993783002",
+      "date_posted": 1797629854,
+      "flags": []
+    },
+    {
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (Code Standards)",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8230078003",
+      "date_posted": 1797629527,
+      "flags": []
+    },
+    {
+      "company": "Twilio",
+      "title": "Technical Support Engineer 3",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8484656",
+      "date_posted": 1797628095,
+      "flags": []
+    },
+    {
+      "company": "Rubrik",
+      "title": "Product Management Intern (Identity Resilience), Summer 2027",
+      "location": "Palo Alto, CA",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140",
+      "date_posted": 1797627884,
+      "flags": []
+    },
+    {
+      "company": "Appfolio",
+      "title": "Manager, Software Engineer - Workato",
+      "location": "Office Hub - Santa Barbara",
+      "url": "https://jobs.ashbyhq.com/appfolio/08512c6a-344f-49bb-8f5e-0256c0102105/application",
+      "date_posted": 1797626108,
+      "flags": []
+    },
+    {
+      "company": "Snowflake",
+      "title": "Principal Software Engineer - Data Lake",
+      "location": "US-WA-Bellevue",
+      "url": "https://jobs.ashbyhq.com/snowflake/e2739aab-b0a2-4583-92c1-13bbd4fd9672/application",
+      "date_posted": 1797625646,
+      "flags": []
+    },
+    {
+      "company": "Lyft",
+      "title": "Senior Director, Global Accounting Operations",
+      "location": "San Francisco, CA",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8993375002?gh_jid=8993375002",
+      "date_posted": 1797625600,
+      "flags": []
+    },
+    {
+      "company": "Netskope",
+      "title": "VP, Finance",
+      "location": "Santa Clara, California",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8450762",
+      "date_posted": 1797625384,
+      "flags": []
+    },
+    {
+      "company": "Datadog",
+      "title": "Staff Software Engineer - Infrastructure Experiences",
+      "location": "New York, New York",
+      "url": "https://careers.datadoghq.com/detail/8501791/?gh_jid=8501791",
+      "date_posted": 1797624753,
+      "flags": []
+    },
+    {
+      "company": "Okta",
+      "title": "Staff Product Manager - Infrastructure (Security Initiatives and Growth Bets)",
+      "location": "Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Toronto, ON, Canada; Washington D.C.",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501519",
+      "date_posted": 1797623944,
+      "flags": []
+    },
+    {
+      "company": "Toast",
+      "title": "Senior Product Analyst",
+      "location": "Remote",
+      "url": "https://careers.toasttab.com/jobs?gh_jid=8498587",
+      "date_posted": 1797619744,
+      "flags": []
+    },
+    {
+      "company": "Stripe",
+      "title": "Specialist Solutions Architect, Payments (OCS)",
+      "location": "United States",
+      "url": "https://stripe.com/jobs/search?gh_jid=8465988",
+      "date_posted": 1797619606,
+      "flags": []
+    },
+    {
+      "company": "Verkada",
+      "title": "Product Design Mechanical Engineer (Summer Co-op)",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5326620007",
+      "date_posted": 1797615241,
+      "flags": []
+    },
+    {
+      "company": "Zscaler",
+      "title": "Senior Sales Engineer, Enterprise - Chicago",
+      "location": "Remote - Illinois",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324888007",
+      "date_posted": 1797613039,
+      "flags": []
+    },
+    {
+      "company": "Nuro",
+      "title": "Staff Software Engineer, C++ Onboard Infrastructure",
+      "location": "Mountain View, California (HQ)",
+      "url": "https://nuro.ai/careersitem?gh_jid=8501183",
+      "date_posted": 1797612436,
+      "flags": []
+    },
+    {
+      "company": "Databricks",
+      "title": "Solutions Architect - Financial Services (Insurance)",
+      "location": "Boston, Massachusetts; Chicago, Illinois; New Jersey; New York; Washington, D.C.",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8992199002",
+      "date_posted": 1797611878,
+      "flags": []
+    },
+    {
+      "company": "Cloudflare",
+      "title": "Software Engineer, Application Security",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8495452?gh_jid=8495452",
+      "date_posted": 1797606583,
+      "flags": []
+    },
     {
       "company": "Cloudflare",
       "title": "Technical Accounting Analyst (Infrastructure)",
@@ -36,6 +180,14 @@
       "location": "San Mateo, CA",
       "url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779",
       "date_posted": 1797553386,
+      "flags": []
+    },
+    {
+      "company": "Reddit",
+      "title": "Client Account Manager, Large Customer Sales (Media & Entertainment)",
+      "location": "New York City, NY",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8443418",
+      "date_posted": 1797552348,
       "flags": []
     },
     {
@@ -3054,158 +3206,6 @@
       "location": "Columbus, Ohio",
       "url": "https://apply.workable.com/j/9651C6E905/apply",
       "date_posted": 1795996800,
-      "flags": []
-    },
-    {
-      "company": "Coinbase",
-      "title": "Senior Product Designer",
-      "location": "Remote",
-      "url": "https://www.coinbase.com/careers/positions/8407169?gh_jid=8407169",
-      "date_posted": 1795909939,
-      "flags": []
-    },
-    {
-      "company": "Waymo",
-      "title": "Senior Systems Engineer, Vehicle Security",
-      "location": "Mountain View, CA",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8422771",
-      "date_posted": 1795878090,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Software Engineer",
-      "location": "South San Francisco, CA",
-      "url": "https://stripe.com/jobs/search?gh_jid=8421452",
-      "date_posted": 1795812965,
-      "flags": []
-    },
-    {
-      "company": "Klaviyo",
-      "title": "Lead Security Engineer, Cloud Infrastructure",
-      "location": "Boston, MA",
-      "url": "https://www.klaviyo.com/careers/jobs/8210535003?gh_jid=8210535003",
-      "date_posted": 1795802509,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Software Engineer, Full Stack Atlas",
-      "location": "South San Francisco, CA",
-      "url": "https://stripe.com/jobs/search?gh_jid=8421000",
-      "date_posted": 1795797542,
-      "flags": []
-    },
-    {
-      "company": "Affirm",
-      "title": "Senior Software Engineer, Backend (Trust Infra)",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8199161003",
-      "date_posted": 1795786955,
-      "flags": []
-    },
-    {
-      "company": "Roblox",
-      "title": "Principal Security Software Engineer - Identity Access Management (IAM)",
-      "location": "San Mateo, CA",
-      "url": "https://careers.roblox.com/jobs/8283619?gh_jid=8283619",
-      "date_posted": 1795731618,
-      "flags": []
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Senior Manager, Customer Engineering - Digital Natives",
-      "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8405433?gh_jid=8405433",
-      "date_posted": 1795704646,
-      "flags": []
-    },
-    {
-      "company": "Netskope",
-      "title": "Manager, Solutions Engineer (Healthcare)",
-      "location": "United States",
-      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8415775",
-      "date_posted": 1795652056,
-      "flags": []
-    },
-    {
-      "company": "Reddit",
-      "title": "Senior Client Account Manager, Large Customer Sales (Financial Services)",
-      "location": "New York City, NY",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8411910",
-      "date_posted": 1795651648,
-      "flags": []
-    },
-    {
-      "company": "Smartsheet",
-      "title": "Sr. Customer Success Manager - East",
-      "location": "-REMOTE, USA",
-      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8418213",
-      "date_posted": 1795648129,
-      "flags": []
-    },
-    {
-      "company": "Snowflake",
-      "title": "Principal Technical Account Manager",
-      "location": "US-NY-New York",
-      "url": "https://jobs.ashbyhq.com/snowflake/2897a232-98d8-429b-85a9-4008aaaf7822/application",
-      "date_posted": 1795644359,
-      "flags": []
-    },
-    {
-      "company": "Samsara",
-      "title": "Solutions Integration Engineer II",
-      "location": "Remote - CA; Remote - Chicago; Remote - Seattle; Remote - TX",
-      "url": "https://www.samsara.com/company/careers/roles/8412267?gh_jid=8412267",
-      "date_posted": 1795641243,
-      "flags": []
-    },
-    {
-      "company": "Brex",
-      "title": "Revenue Operations Senior Analyst",
-      "location": "Salt Lake City, Utah",
-      "url": "https://www.brex.com/careers/8963008002?gh_jid=8963008002",
-      "date_posted": 1795639050,
-      "flags": []
-    },
-    {
-      "company": "Coinbase",
-      "title": "Security Engineer Intern",
-      "location": "Hybrid - New York, NY",
-      "url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869",
-      "date_posted": 1795638133,
-      "flags": []
-    },
-    {
-      "company": "Cargurus",
-      "title": "Software Development Engineer II",
-      "location": "Boston, Massachusetts",
-      "url": "https://careers.cargurus.com/us/en/job/8417873?gh_jid=8417873",
-      "date_posted": 1795634555,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Staff Software Engineer, Batch Compute",
-      "location": "Seattle",
-      "url": "https://stripe.com/jobs/search?gh_jid=8417797",
-      "date_posted": 1795632660,
-      "flags": []
-    },
-    {
-      "company": "Waymo",
-      "title": "Rapid Deploy Program Manager",
-      "location": "Mountain View, CA",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8354618",
-      "date_posted": 1795629738,
-      "flags": []
-    },
-    {
-      "company": "Reddit",
-      "title": "Software Engineer, Ads",
-      "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8415553",
-      "date_posted": 1795629503,
       "flags": []
     }
   ]
