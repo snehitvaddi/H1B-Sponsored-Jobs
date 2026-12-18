@@ -3,9 +3,73 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-17T23:19:07.943Z",
+  "generated_at": "2026-12-18T11:20:37.497Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Cloudflare",
+      "title": "Technical Accounting Analyst (Infrastructure)",
+      "location": "In-Office",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8485088?gh_jid=8485088",
+      "date_posted": 1797570671,
+      "flags": []
+    },
+    {
+      "company": "Okta",
+      "title": "Partner Marketing Manager, GSI/SI, Solution Providers",
+      "location": "Bellevue, WA",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8500028",
+      "date_posted": 1797561083,
+      "flags": []
+    },
+    {
+      "company": "Mongodb",
+      "title": "Senior Software Engineer, Atlas Clusters",
+      "location": "New York City; San Francisco",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8486016",
+      "date_posted": 1797555921,
+      "flags": []
+    },
+    {
+      "company": "Roblox",
+      "title": "[2027] Analytics Data Product Intern",
+      "location": "San Mateo, CA",
+      "url": "https://careers.roblox.com/jobs/8347779?gh_jid=8347779",
+      "date_posted": 1797553386,
+      "flags": []
+    },
+    {
+      "company": "Toast",
+      "title": "Senior Product Manager, Payments",
+      "location": "Remote",
+      "url": "https://careers.toasttab.com/jobs?gh_jid=8498938",
+      "date_posted": 1797551447,
+      "flags": []
+    },
+    {
+      "company": "Samsara",
+      "title": "Head of Machine Learning - Perception and Detections",
+      "location": "Remote - SF Bay Area",
+      "url": "https://www.samsara.com/company/careers/roles/8429945?gh_jid=8429945",
+      "date_posted": 1797551078,
+      "flags": []
+    },
+    {
+      "company": "Reddit",
+      "title": "Senior Product Manager, Ads Ranking",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8316020",
+      "date_posted": 1797547059,
+      "flags": []
+    },
+    {
+      "company": "Airbnb",
+      "title": "Senior Fullstack Software Engineer",
+      "location": "San Francisco, CA",
+      "url": "https://careers.airbnb.com/positions/8495674?gh_jid=8495674",
+      "date_posted": 1797546181,
+      "flags": []
+    },
     {
       "company": "Twilio",
       "title": "Senior Program Manager - Disaster Recovery",
@@ -500,6 +564,14 @@
       "location": "NYC, SF, Chi, Remote",
       "url": "https://stripe.com/jobs/search?gh_jid=8467496",
       "date_posted": 1797347925,
+      "flags": []
+    },
+    {
+      "company": "Rubrik",
+      "title": "Senior Business Analyst.",
+      "location": "Palo Alto, CA",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8485739?gh_jid=8485739",
+      "date_posted": 1797346549,
       "flags": []
     },
     {
@@ -3134,78 +3206,6 @@
       "location": "San Francisco, CA",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8415553",
       "date_posted": 1795629503,
-      "flags": []
-    },
-    {
-      "company": "Pinterest",
-      "title": "Client Account Manager II, Travel",
-      "location": "San Francisco, CA, US; Seattle, WA",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8399210",
-      "date_posted": 1795626400,
-      "flags": []
-    },
-    {
-      "company": "Okta",
-      "title": "Senior Product Marketing Manager, Corporate Messaging",
-      "location": "Bellevue, WA, United States; Chicago, Illinois, United States; San Francisco, CA, United States; Toronto, ON, Canada",
-      "url": "https://www.okta.com/company/careers/opportunity/8407533?gh_jid=8407533",
-      "date_posted": 1795624117,
-      "flags": []
-    },
-    {
-      "company": "Datadog",
-      "title": "Senior Director, Growth Marketing",
-      "location": "New York, New York, USA; San Francisco, California",
-      "url": "https://careers.datadoghq.com/detail/8416965/?gh_jid=8416965",
-      "date_posted": 1795623841,
-      "flags": []
-    },
-    {
-      "company": "Databricks",
-      "title": "Lakebase Associate Director, Financial Services",
-      "location": "Remote - New York",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569483002",
-      "date_posted": 1795621880,
-      "flags": []
-    },
-    {
-      "company": "Dropbox",
-      "title": "Marketing Operations Manager",
-      "location": "Remote - US: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8366660?gh_jid=8366660",
-      "date_posted": 1795619607,
-      "flags": []
-    },
-    {
-      "company": "Asana",
-      "title": "Staff Product Designer",
-      "location": "New York City",
-      "url": "https://www.asana.com/jobs/apply/8369137?gh_jid=8369137",
-      "date_posted": 1795615870,
-      "flags": []
-    },
-    {
-      "company": "Samsara",
-      "title": "Sr. Marketing Ops Manager I",
-      "location": "Remote - CA; Remote - Chicago; Remote - FL; Remote - Houston; Remote - PA",
-      "url": "https://www.samsara.com/company/careers/roles/8411822?gh_jid=8411822",
-      "date_posted": 1795569173,
-      "flags": []
-    },
-    {
-      "company": "Okta",
-      "title": "Senior Software Engineer, Actions (Auth0)",
-      "location": "Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Washington, District of Columbia",
-      "url": "https://www.okta.com/company/careers/opportunity/8415766?gh_jid=8415766",
-      "date_posted": 1795565396,
-      "flags": []
-    },
-    {
-      "company": "Coinbase",
-      "title": "Senior Product Manager, Workforce Management",
-      "location": "Remote",
-      "url": "https://www.coinbase.com/careers/positions/8415721?gh_jid=8415721",
-      "date_posted": 1795565004,
       "flags": []
     }
   ]
