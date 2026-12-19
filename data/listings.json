@@ -3,7 +3,7 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-19T11:20:21.886Z",
+  "generated_at": "2026-12-19T23:19:03.385Z",
   "count": 400,
   "jobs": [
     {
@@ -140,6 +140,14 @@
       "location": "United States",
       "url": "https://stripe.com/jobs/search?gh_jid=8465988",
       "date_posted": 1797619606,
+      "flags": []
+    },
+    {
+      "company": "UiPath",
+      "title": "Engineering Manager, Forward Deployed Engineering",
+      "location": "Bellevue",
+      "url": "https://jobs.ashbyhq.com/uipath/a6357dff-ac0e-4150-a939-050ec6bb5b81",
+      "date_posted": 1797618347,
       "flags": []
     },
     {
@@ -3198,14 +3206,6 @@
       "location": "Salt Lake City, Utah",
       "url": "https://www.brex.com/careers/8966011002?gh_jid=8966011002",
       "date_posted": 1796071079,
-      "flags": []
-    },
-    {
-      "company": "Nuro",
-      "title": "Machine Learning Engineer, Sensor Simulation",
-      "location": "Mountain View, California (HQ)",
-      "url": "https://nuro.ai/careersitem?gh_jid=8430558",
-      "date_posted": 1796065955,
       "flags": []
     }
   ]
