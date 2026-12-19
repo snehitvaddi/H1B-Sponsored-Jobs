@@ -3,9 +3,41 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-18T23:19:11.044Z",
+  "generated_at": "2026-12-19T11:20:21.886Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Cloudflare",
+      "title": "Intern Program Manager (12 month contract)",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397",
+      "date_posted": 1797642082,
+      "flags": []
+    },
+    {
+      "company": "Brex",
+      "title": "Director, Partnership Revenue Operations",
+      "location": "New York, New York",
+      "url": "https://www.brex.com/careers/8994201002?gh_jid=8994201002",
+      "date_posted": 1797636447,
+      "flags": []
+    },
+    {
+      "company": "Roblox",
+      "title": "Senior Trade Marketing Manager",
+      "location": "San Mateo, CA",
+      "url": "https://careers.roblox.com/jobs/8469873?gh_jid=8469873",
+      "date_posted": 1797633157,
+      "flags": []
+    },
+    {
+      "company": "Snowflake",
+      "title": "Senior Manager, Product Management- Openflow",
+      "location": "US-WA-Bellevue",
+      "url": "https://jobs.ashbyhq.com/snowflake/8b2a06a3-762c-4cdd-b744-f86c9e8938a8/application",
+      "date_posted": 1797631338,
+      "flags": []
+    },
     {
       "company": "Roblox",
       "title": "Principal Frontend Software Engineer - Communications",
@@ -271,6 +303,14 @@
       "flags": []
     },
     {
+      "company": "Sophos",
+      "title": "Sr. Channel Marketing Manager, North America",
+      "location": "United States",
+      "url": "https://jobs.ashbyhq.com/sophos/540f5eda-1ffb-401b-ac3c-f25193a84924",
+      "date_posted": 1797540371,
+      "flags": []
+    },
+    {
       "company": "Plaid",
       "title": "Senior Data Scientist",
       "location": "New York City Office",
@@ -420,6 +460,14 @@
       "location": "New York City, New York",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979821002",
       "date_posted": 1797466040,
+      "flags": []
+    },
+    {
+      "company": "ServiceTitan",
+      "title": "Lead Strategic Program Manager",
+      "location": "Washington Remote",
+      "url": "https://jobs.ashbyhq.com/ServiceTitan/b766194f-3e47-472d-b873-1777d9adb524",
+      "date_posted": 1797465863,
       "flags": []
     },
     {
@@ -3158,54 +3206,6 @@
       "location": "Mountain View, California (HQ)",
       "url": "https://nuro.ai/careersitem?gh_jid=8430558",
       "date_posted": 1796065955,
-      "flags": []
-    },
-    {
-      "company": "Snowflake",
-      "title": "Software Engineer - Engineering Systems, Continuous Integration",
-      "location": "US-WA-Bellevue",
-      "url": "https://jobs.ashbyhq.com/snowflake/588be0e2-889d-4324-a72a-48fc0b1d9594/application",
-      "date_posted": 1796063589,
-      "flags": []
-    },
-    {
-      "company": "Okta",
-      "title": "Product Marketing Manager, Ecosystem",
-      "location": "San Francisco, CA",
-      "url": "https://www.okta.com/company/careers/opportunity/8407547?gh_jid=8407547",
-      "date_posted": 1796061535,
-      "flags": []
-    },
-    {
-      "company": "Samsara",
-      "title": "Enterprise Sales Engineer - TOLA",
-      "location": "Remote - OK; Remote - TX",
-      "url": "https://www.samsara.com/company/careers/roles/7985041?gh_jid=7985041",
-      "date_posted": 1796060841,
-      "flags": []
-    },
-    {
-      "company": "Mongodb",
-      "title": "Staff Data Product Manager, Finance",
-      "location": "New York City; Palo Alto",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8397111",
-      "date_posted": 1796059644,
-      "flags": []
-    },
-    {
-      "company": "ServiceNow",
-      "title": "Sr. Customer Success Executive",
-      "location": "Addison, Texas",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000164365406",
-      "date_posted": 1796059609,
-      "flags": []
-    },
-    {
-      "company": "Tiger Analytics Inc.",
-      "title": "SAS Data Modeling Expert - AML & Credit Risk",
-      "location": "Columbus, Ohio",
-      "url": "https://apply.workable.com/j/9651C6E905/apply",
-      "date_posted": 1795996800,
       "flags": []
     }
   ]
