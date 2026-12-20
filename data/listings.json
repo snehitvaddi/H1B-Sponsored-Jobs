@@ -3,7 +3,7 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-19T23:19:03.385Z",
+  "generated_at": "2026-12-20T11:20:34.527Z",
   "count": 400,
   "jobs": [
     {
@@ -212,6 +212,14 @@
       "location": "New York City; San Francisco",
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8486016",
       "date_posted": 1797555921,
+      "flags": []
+    },
+    {
+      "company": "ServiceTitan",
+      "title": "Account Executive - IC",
+      "location": "California Remote",
+      "url": "https://jobs.ashbyhq.com/ServiceTitan/b52f4f10-15c7-4be5-a632-b7d0d937c6a3",
+      "date_posted": 1797555680,
       "flags": []
     },
     {
@@ -588,6 +596,14 @@
       "location": "Hybrid",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8495232?gh_jid=8495232",
       "date_posted": 1797440714,
+      "flags": []
+    },
+    {
+      "company": "Sophos",
+      "title": "Product Marketing Manager, Network Security",
+      "location": "United States",
+      "url": "https://jobs.ashbyhq.com/sophos/3378658d-8d19-45f7-ace7-1152a19748e4/application",
+      "date_posted": 1797439200,
       "flags": []
     },
     {
@@ -3190,22 +3206,6 @@
       "location": "San Francisco, CA, US; Seattle, WA, US; Remote",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8357828",
       "date_posted": 1796072266,
-      "flags": []
-    },
-    {
-      "company": "Reddit",
-      "title": "Engineering Manager, Brand Safety & Verification",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8329520",
-      "date_posted": 1796071403,
-      "flags": []
-    },
-    {
-      "company": "Brex",
-      "title": "Support Specialist",
-      "location": "Salt Lake City, Utah",
-      "url": "https://www.brex.com/careers/8966011002?gh_jid=8966011002",
-      "date_posted": 1796071079,
       "flags": []
     }
   ]
