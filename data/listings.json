@@ -3,9 +3,25 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-20T23:19:26.517Z",
+  "generated_at": "2026-12-21T11:20:57.119Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Cloudflare",
+      "title": "Senior GL Accountant",
+      "location": "In-Office",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8497560?gh_jid=8497560",
+      "date_posted": 1797835789,
+      "flags": []
+    },
+    {
+      "company": "Natera",
+      "title": "Associate Director, RWD Analytics - Spatial Transcriptomics & Reverse Translation",
+      "location": "US Remote",
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6291603004",
+      "date_posted": 1797792712,
+      "flags": []
+    },
     {
       "company": "Cloudflare",
       "title": "Intern Program Manager (12 month contract)",
@@ -3190,22 +3206,6 @@
       "location": "Palo Alto, CA",
       "url": "https://www.rubrik.com/company/careers/departments/job.8323495?gh_jid=8323495",
       "date_posted": 1796072410,
-      "flags": []
-    },
-    {
-      "company": "Toast",
-      "title": "Senior Principal Analyst, Care Analytics",
-      "location": "Boston, MA",
-      "url": "https://careers.toasttab.com/jobs?gh_jid=8381043",
-      "date_posted": 1796072401,
-      "flags": []
-    },
-    {
-      "company": "Pinterest",
-      "title": "Staff Product Manager, Privacy",
-      "location": "San Francisco, CA, US; Seattle, WA, US; Remote",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8357828",
-      "date_posted": 1796072266,
       "flags": []
     }
   ]
