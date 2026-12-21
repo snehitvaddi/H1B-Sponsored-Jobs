@@ -3,9 +3,97 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-21T11:20:57.119Z",
+  "generated_at": "2026-12-21T23:19:28.916Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Brex",
+      "title": "Senior Revenue Operations Analyst- Strategy & Planning",
+      "location": "San Francisco, California",
+      "url": "https://www.brex.com/careers/8996086002?gh_jid=8996086002",
+      "date_posted": 1797890186,
+      "flags": []
+    },
+    {
+      "company": "Rubrik",
+      "title": "Marketing Engineer, GTM",
+      "location": "Palo Alto",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8499028?gh_jid=8499028",
+      "date_posted": 1797889763,
+      "flags": []
+    },
+    {
+      "company": "Plaid",
+      "title": "Support Specialist",
+      "location": "New York City Office",
+      "url": "https://jobs.ashbyhq.com/plaid/9d0ec2aa-bed2-4575-9e5d-27d9f36f81af/application",
+      "date_posted": 1797888732,
+      "flags": []
+    },
+    {
+      "company": "Airbnb",
+      "title": "Staff Software Engineer, Services and Experiences",
+      "location": "San Francisco, CA",
+      "url": "https://careers.airbnb.com/positions/8506464?gh_jid=8506464",
+      "date_posted": 1797885009,
+      "flags": []
+    },
+    {
+      "company": "Carvana",
+      "title": "Customer Service Delivery Advocate",
+      "location": "Tucson, AZ",
+      "url": "https://www.carvana.com/careers/apply?gh_jid=8507257",
+      "date_posted": 1797884838,
+      "flags": []
+    },
+    {
+      "company": "Datadog",
+      "title": "Enterprise Sales Engineer - TOLA",
+      "location": "Texas, USA, Remote",
+      "url": "https://careers.datadoghq.com/detail/8498418/?gh_jid=8498418",
+      "date_posted": 1797881444,
+      "flags": []
+    },
+    {
+      "company": "Pinterest",
+      "title": "Sr. Systems Engineer, Procurement Team",
+      "location": "San Francisco, CA, US; Remote",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8470928",
+      "date_posted": 1797876859,
+      "flags": []
+    },
+    {
+      "company": "Cloudflare",
+      "title": "Systems Reliability Engineer (SRE), Edge",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8494821?gh_jid=8494821",
+      "date_posted": 1797867998,
+      "flags": []
+    },
+    {
+      "company": "Okta",
+      "title": "Senior Manager, Partner Marketing, Global Partner Programs & Alliances",
+      "location": "Bellevue, WA",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501357",
+      "date_posted": 1797865911,
+      "flags": []
+    },
+    {
+      "company": "Coinbase",
+      "title": "Growth Operations Manager, Partner Programs",
+      "location": "Remote",
+      "url": "https://www.coinbase.com/careers/positions/8502459?gh_jid=8502459",
+      "date_posted": 1797863803,
+      "flags": []
+    },
+    {
+      "company": "Stripe",
+      "title": "Operations Program Manager (Collections)",
+      "location": "San Francisco, NYC",
+      "url": "https://stripe.com/jobs/search?gh_jid=8499999",
+      "date_posted": 1797858650,
+      "flags": []
+    },
     {
       "company": "Cloudflare",
       "title": "Senior GL Accountant",
@@ -44,6 +132,14 @@
       "location": "San Mateo, CA",
       "url": "https://careers.roblox.com/jobs/8469873?gh_jid=8469873",
       "date_posted": 1797633157,
+      "flags": []
+    },
+    {
+      "company": "Gusto",
+      "title": "Staff Software Engineer, Gustie Assist",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, ON - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8417572",
+      "date_posted": 1797631567,
       "flags": []
     },
     {
@@ -924,6 +1020,14 @@
       "location": "San Francisco, CA",
       "url": "https://app.careerpuck.com/job-board/lyft/job/8985681002?gh_jid=8985681002",
       "date_posted": 1797283378,
+      "flags": []
+    },
+    {
+      "company": "ServiceTitan",
+      "title": "Corporate, Solutions Engineer",
+      "location": "United States Remote",
+      "url": "https://jobs.ashbyhq.com/ServiceTitan/c2f65f7b-a987-46b6-b120-82f38c6ec4c6/application",
+      "date_posted": 1797283332,
       "flags": []
     },
     {
@@ -3102,110 +3206,6 @@
       "location": "Chicago, Illinois",
       "url": "https://www.okta.com/company/careers/opportunity/8431564?gh_jid=8431564",
       "date_posted": 1796143493,
-      "flags": []
-    },
-    {
-      "company": "Airbnb",
-      "title": "Staff Software Engineer, Service Tools",
-      "location": "United States",
-      "url": "https://careers.airbnb.com/positions/8431720?gh_jid=8431720",
-      "date_posted": 1796142216,
-      "flags": []
-    },
-    {
-      "company": "Dropbox",
-      "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
-      "location": "Remote - US: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8328529?gh_jid=8328529",
-      "date_posted": 1796102111,
-      "flags": []
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Senior Customer Engineer, Japan",
-      "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8413050?gh_jid=8413050",
-      "date_posted": 1796099891,
-      "flags": []
-    },
-    {
-      "company": "Databricks",
-      "title": "Sr. Payroll Analyst",
-      "location": "Remote - California; Remote - New York; Remote - Texas; San Francisco, California",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922732002",
-      "date_posted": 1796089742,
-      "flags": []
-    },
-    {
-      "company": "Plaid",
-      "title": "Technical Sourcer - Data Science/Machine Learning",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/plaid/a4957047-cdb0-4cfc-86f4-635c8bfcf764/application",
-      "date_posted": 1796089238,
-      "flags": []
-    },
-    {
-      "company": "Okta",
-      "title": "Senior Software Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.okta.com/company/careers/opportunity/8359949?gh_jid=8359949",
-      "date_posted": 1796085823,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Analytics Engineer",
-      "location": "New York or San Francisco",
-      "url": "https://stripe.com/jobs/search?gh_jid=8430938",
-      "date_posted": 1796082166,
-      "flags": []
-    },
-    {
-      "company": "Roblox",
-      "title": "Product Support Manager, Red Team",
-      "location": "San Mateo, CA",
-      "url": "https://careers.roblox.com/jobs/8411929?gh_jid=8411929",
-      "date_posted": 1796080175,
-      "flags": []
-    },
-    {
-      "company": "Coinbase",
-      "title": "Staff Product Manager, Social Support",
-      "location": "Remote",
-      "url": "https://www.coinbase.com/careers/positions/8031207?gh_jid=8031207",
-      "date_posted": 1796078436,
-      "flags": []
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Senior Startups Growth Account Executive (SF)",
-      "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8430150?gh_jid=8430150",
-      "date_posted": 1796078397,
-      "flags": []
-    },
-    {
-      "company": "Waymo",
-      "title": "Program Manager, Regulatory Response",
-      "location": "San Francisco, CA, USA; Mountain View, CA",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8413073",
-      "date_posted": 1796077193,
-      "flags": []
-    },
-    {
-      "company": "Natera",
-      "title": "Staff Software Engineer in Test",
-      "location": "US Remote",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6272206004",
-      "date_posted": 1796072526,
-      "flags": []
-    },
-    {
-      "company": "Rubrik",
-      "title": "Sr. Manager, Strategic Marketing",
-      "location": "Palo Alto, CA",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8323495?gh_jid=8323495",
-      "date_posted": 1796072410,
       "flags": []
     }
   ]
