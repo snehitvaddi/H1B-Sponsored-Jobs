@@ -3,9 +3,73 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-21T23:19:28.916Z",
+  "generated_at": "2026-12-22T11:20:37.894Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Pinterest",
+      "title": "Sr. Technical Program Manager",
+      "location": "Palo Alto, CA, US; Remote",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8474066",
+      "date_posted": 1797909021,
+      "flags": []
+    },
+    {
+      "company": "Mongodb",
+      "title": "Director, Site Reliability Engineering",
+      "location": "New York",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8431398",
+      "date_posted": 1797903597,
+      "flags": []
+    },
+    {
+      "company": "Cloudflare",
+      "title": "Principal Software Engineer",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8456893?gh_jid=8456893",
+      "date_posted": 1797896207,
+      "flags": []
+    },
+    {
+      "company": "Airbnb",
+      "title": "Senior Staff Software Engineer, Services & Experiences",
+      "location": "San Francisco, CA",
+      "url": "https://careers.airbnb.com/positions/8507536?gh_jid=8507536",
+      "date_posted": 1797893857,
+      "flags": []
+    },
+    {
+      "company": "Anaplan",
+      "title": "Sr. Public Relations Program Manager",
+      "location": "Reston",
+      "url": "https://job-boards.greenhouse.io/anaplan/jobs/8994502002",
+      "date_posted": 1797892883,
+      "flags": []
+    },
+    {
+      "company": "Waymo",
+      "title": "Senior Software Engineer, Fleet Optimization",
+      "location": "Mountain View, CA, USA; San Francisco, CA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8347361",
+      "date_posted": 1797891552,
+      "flags": []
+    },
+    {
+      "company": "Datadog",
+      "title": "Director, Product Design - Application Observability",
+      "location": "New York, New York",
+      "url": "https://careers.datadoghq.com/detail/8496703/?gh_jid=8496703",
+      "date_posted": 1797891135,
+      "flags": []
+    },
+    {
+      "company": "Nuro",
+      "title": "2027 Summer Intern, MS/PhD, Scenario Reconstruction",
+      "location": "Mountain View, California (HQ)",
+      "url": "https://nuro.ai/careersitem?gh_jid=8470431",
+      "date_posted": 1797890808,
+      "flags": []
+    },
     {
       "company": "Brex",
       "title": "Senior Revenue Operations Analyst- Strategy & Planning",
@@ -3142,70 +3206,6 @@
       "location": "-REMOTE, USA",
       "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8434679",
       "date_posted": 1796152373,
-      "flags": []
-    },
-    {
-      "company": "Zscaler",
-      "title": "Commercial Sales Engineer - South",
-      "location": "Remote - Alabama, USA; Remote - Florida, USA; Remote - Georgia, USA; Remote - North Carolina, USA; Remote - South Carolina",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5308657007",
-      "date_posted": 1796150734,
-      "flags": []
-    },
-    {
-      "company": "Affirm",
-      "title": "Software Engineer II, Fullstack (Zero to One Labs)",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003",
-      "date_posted": 1796149695,
-      "flags": []
-    },
-    {
-      "company": "Databricks",
-      "title": "Sr. Solutions Architect, CustomerLake",
-      "location": "United States",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927839002",
-      "date_posted": 1796148505,
-      "flags": []
-    },
-    {
-      "company": "Verkada",
-      "title": "Embedded Software Engineer - University Graduate 2027",
-      "location": "San Mateo, CA",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5298961007",
-      "date_posted": 1796148256,
-      "flags": []
-    },
-    {
-      "company": "Socure",
-      "title": "Staff Forward Deployment Engineer, New Ventures",
-      "location": "Hub - New York",
-      "url": "https://jobs.ashbyhq.com/socure/af4287f1-41bc-4774-8f1f-072071d80590",
-      "date_posted": 1796144516,
-      "flags": []
-    },
-    {
-      "company": "Socure",
-      "title": "Staff Backend Engineer, New Ventures",
-      "location": "Hub - Seattle",
-      "url": "https://jobs.ashbyhq.com/socure/79c7a0e0-f4d8-4ccc-b1e6-478033055e7c/application",
-      "date_posted": 1796144509,
-      "flags": []
-    },
-    {
-      "company": "Nuro",
-      "title": "Senior Hardware Technical Program Manager, Sensors",
-      "location": "Mountain View, California (HQ)",
-      "url": "https://nuro.ai/careersitem?gh_jid=8431849",
-      "date_posted": 1796143731,
-      "flags": []
-    },
-    {
-      "company": "Okta",
-      "title": "Solution Architect, Revenue Strategy Planning (Anaplan)",
-      "location": "Chicago, Illinois",
-      "url": "https://www.okta.com/company/careers/opportunity/8431564?gh_jid=8431564",
-      "date_posted": 1796143493,
       "flags": []
     }
   ]
