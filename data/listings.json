@@ -3,9 +3,89 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-22T11:20:37.894Z",
+  "generated_at": "2026-12-22T23:19:20.231Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Rubrik",
+      "title": "Senior Manager, Renewal Finance",
+      "location": "Palo Alto, CA",
+      "url": "https://www.rubrik.com/company/careers/departments/job.8507498?gh_jid=8507498",
+      "date_posted": 1797975841,
+      "flags": []
+    },
+    {
+      "company": "Cloudflare",
+      "title": "Senior Customer Engineer, Named - Northeast",
+      "location": "Distributed",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8510090?gh_jid=8510090",
+      "date_posted": 1797974599,
+      "flags": []
+    },
+    {
+      "company": "Gusto",
+      "title": "Principal Software Engineer, Benefits",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8485433",
+      "date_posted": 1797973706,
+      "flags": []
+    },
+    {
+      "company": "Waymo",
+      "title": "2027 Summer Intern, MS/PhD, Machine Learning Intern",
+      "location": "Mountain View, California",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8508232",
+      "date_posted": 1797967598,
+      "flags": []
+    },
+    {
+      "company": "Datadog",
+      "title": "Senior Field Marketing Manager",
+      "location": "New York, New York",
+      "url": "https://careers.datadoghq.com/detail/8499679/?gh_jid=8499679",
+      "date_posted": 1797964142,
+      "flags": []
+    },
+    {
+      "company": "Okta",
+      "title": "Staff Technical Program Manager",
+      "location": "San Francisco, CA",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8508640",
+      "date_posted": 1797961464,
+      "flags": []
+    },
+    {
+      "company": "Anaplan",
+      "title": "Transformation & Process Program Manager",
+      "location": "San Ramon",
+      "url": "https://job-boards.greenhouse.io/anaplan/jobs/8994498002",
+      "date_posted": 1797957265,
+      "flags": []
+    },
+    {
+      "company": "Databricks",
+      "title": "Sr. Staff Certification Platform Engineer",
+      "location": "United States",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8996166002",
+      "date_posted": 1797956926,
+      "flags": []
+    },
+    {
+      "company": "Appfolio",
+      "title": "Growth Account Executive, Emerging",
+      "location": "Office Hub - Dallas, TX",
+      "url": "https://jobs.ashbyhq.com/appfolio/50bc2a1a-6db2-4849-a324-36a3b848e691/application",
+      "date_posted": 1797951277,
+      "flags": []
+    },
+    {
+      "company": "Nuro",
+      "title": "Senior Machine Learning Engineer, Unusual Scenes",
+      "location": "Mountain View, California (HQ)",
+      "url": "https://nuro.ai/careersitem?gh_jid=8357717",
+      "date_posted": 1797923890,
+      "flags": []
+    },
     {
       "company": "Pinterest",
       "title": "Sr. Technical Program Manager",
@@ -20,6 +100,14 @@
       "location": "New York",
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8431398",
       "date_posted": 1797903597,
+      "flags": []
+    },
+    {
+      "company": "Coinbase",
+      "title": "Senior Threat Intelligence Platform Engineer",
+      "location": "Remote",
+      "url": "https://www.coinbase.com/careers/positions/8508296?gh_jid=8508296",
+      "date_posted": 1797897758,
       "flags": []
     },
     {
@@ -1039,6 +1127,14 @@
       "flags": []
     },
     {
+      "company": "Tiger Analytics Inc.",
+      "title": "Sr Power BI Consultant",
+      "location": "Diamond Bar, California",
+      "url": "https://apply.workable.com/j/D0A9A14749/apply",
+      "date_posted": 1797292800,
+      "flags": []
+    },
+    {
       "company": "Waymo",
       "title": "Senior Staff Integrated Hardware Systems Engineer",
       "location": "Mountain View, CA",
@@ -1151,6 +1247,14 @@
       "flags": []
     },
     {
+      "company": "Plaid",
+      "title": "Account Manager - Fintech Named",
+      "location": "New York City Office",
+      "url": "https://jobs.ashbyhq.com/plaid/ebdeb2e4-7fff-4b49-a3f1-8b54d4cf82ba/application",
+      "date_posted": 1797270087,
+      "flags": []
+    },
+    {
       "company": "Twilio",
       "title": "Staff, Applied Data Scientist",
       "location": "Remote",
@@ -1220,6 +1324,14 @@
       "location": "Remote",
       "url": "https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646",
       "date_posted": 1797099730,
+      "flags": []
+    },
+    {
+      "company": "Twilio",
+      "title": "Software Engineer (L2)",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8476924",
+      "date_posted": 1797090236,
       "flags": []
     },
     {
@@ -3094,118 +3206,6 @@
       "location": "Remote",
       "url": "https://www.coinbase.com/careers/positions/8431808?gh_jid=8431808",
       "date_posted": 1796175217,
-      "flags": []
-    },
-    {
-      "company": "Dropbox",
-      "title": "Product Marketing Manager, Dropbox Platform",
-      "location": "Remote - US: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8412492?gh_jid=8412492",
-      "date_posted": 1796168376,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Product Operations Manager",
-      "location": "NYC, SF, Seattle",
-      "url": "https://stripe.com/jobs/search?gh_jid=8435342",
-      "date_posted": 1796167159,
-      "flags": []
-    },
-    {
-      "company": "Roblox",
-      "title": "Senior Frontend Software Engineer - Marketplace",
-      "location": "San Mateo, CA",
-      "url": "https://careers.roblox.com/jobs/8414771?gh_jid=8414771",
-      "date_posted": 1796164998,
-      "flags": []
-    },
-    {
-      "company": "Waymo",
-      "title": "Machine Learning Engineer, DRV, Scenes",
-      "location": "Mountain View, California, United States, San Francisco, California",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8435392",
-      "date_posted": 1796162946,
-      "flags": []
-    },
-    {
-      "company": "Databricks",
-      "title": "Sr. Staff Product Security Engineer",
-      "location": "United States",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8614587002",
-      "date_posted": 1796161269,
-      "flags": []
-    },
-    {
-      "company": "Coinbase",
-      "title": "Marketing Insights Analyst, Growth Marketing",
-      "location": "Remote",
-      "url": "https://www.coinbase.com/careers/positions/8434913?gh_jid=8434913",
-      "date_posted": 1796159113,
-      "flags": []
-    },
-    {
-      "company": "Twilio",
-      "title": "Software Development Engineer 3",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8405803",
-      "date_posted": 1796158949,
-      "flags": []
-    },
-    {
-      "company": "Samsara",
-      "title": "Sr. Sales Operations Analyst",
-      "location": "Remote - AZ; Remote - FL; Remote - GA; Remote - NC; Remote - NV; Remote - PA; Remote - TX",
-      "url": "https://www.samsara.com/company/careers/roles/8435201?gh_jid=8435201",
-      "date_posted": 1796158799,
-      "flags": []
-    },
-    {
-      "company": "Snowflake",
-      "title": "Senior Strategic Sourcing Manager: AI & Cloud Infrastructure",
-      "location": "US-CA-Dublin",
-      "url": "https://jobs.ashbyhq.com/snowflake/0ddafec6-21fb-4b2a-b7ba-7d137695340c/application",
-      "date_posted": 1796158275,
-      "flags": []
-    },
-    {
-      "company": "Datadog",
-      "title": "Enterprise Sales Engineer - SLED",
-      "location": "California, USA, Remote; Colorado, USA, Remote; Oregon, USA, Remote; Texas, USA, Remote; Washington, USA, Remote",
-      "url": "https://careers.datadoghq.com/detail/8413903/?gh_jid=8413903",
-      "date_posted": 1796156624,
-      "flags": []
-    },
-    {
-      "company": "Twilio",
-      "title": "Software Engineer Platform Access L3",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8419044",
-      "date_posted": 1796156121,
-      "flags": []
-    },
-    {
-      "company": "Poshmark",
-      "title": "Staff, Applied AI Scientist",
-      "location": "US California (Redwood City) - Office",
-      "url": "https://jobs.ashbyhq.com/poshmark/cf124dba-3990-4b1b-bdd3-f7db31b1a011",
-      "date_posted": 1796155637,
-      "flags": []
-    },
-    {
-      "company": "Appfolio",
-      "title": "Sr. Software Engineer - Investor/Owner",
-      "location": "Office Hub - Santa Barbara",
-      "url": "https://jobs.ashbyhq.com/appfolio/3d24c44b-3ba6-400b-8499-a784eadab6ae/application",
-      "date_posted": 1796154813,
-      "flags": []
-    },
-    {
-      "company": "Smartsheet",
-      "title": "Sr. Software Engineer II, AI Experience (Remote Eligible)",
-      "location": "-REMOTE, USA",
-      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8434679",
-      "date_posted": 1796152373,
       "flags": []
     }
   ]
