@@ -3,9 +3,105 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-23T11:21:22.482Z",
+  "generated_at": "2026-12-23T23:19:36.580Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Affirm",
+      "title": "Product Marketing Lead",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8236615003",
+      "date_posted": 1798055126,
+      "flags": []
+    },
+    {
+      "company": "Smartsheet",
+      "title": "Senior Product Manager I - Finance & Procurement Systems (Remote Eligible)",
+      "location": "-REMOTE, USA",
+      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8512098",
+      "date_posted": 1798054973,
+      "flags": []
+    },
+    {
+      "company": "Asana",
+      "title": "Sales Engineer, L3",
+      "location": "Chicago",
+      "url": "https://www.asana.com/jobs/apply/8304422?gh_jid=8304422",
+      "date_posted": 1798054162,
+      "flags": []
+    },
+    {
+      "company": "Lyft",
+      "title": "Senior Manager, Finance M&A Integration",
+      "location": "New York, NY; San Francisco, CA",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8982345002?gh_jid=8982345002",
+      "date_posted": 1798052685,
+      "flags": []
+    },
+    {
+      "company": "Databricks",
+      "title": "AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)",
+      "location": "New York City, New York; San Francisco, California",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
+      "date_posted": 1798051363,
+      "flags": []
+    },
+    {
+      "company": "Natera",
+      "title": "Regional Customer Support Specialist - Temp-to-Hire Opportunity",
+      "location": "US Remote",
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6304595004",
+      "date_posted": 1798047662,
+      "flags": []
+    },
+    {
+      "company": "Nuro",
+      "title": "Staff Product Manager, Autonomous Vehicle Routing",
+      "location": "Mountain View, California (HQ)",
+      "url": "https://nuro.ai/careersitem?gh_jid=8510389",
+      "date_posted": 1798047635,
+      "flags": []
+    },
+    {
+      "company": "Stripe",
+      "title": "Staff Software Engineer, Network Primitives",
+      "location": "New York, NY",
+      "url": "https://stripe.com/jobs/search?gh_jid=8470904",
+      "date_posted": 1798044272,
+      "flags": []
+    },
+    {
+      "company": "Okta",
+      "title": "Staff Software Engineer TS/SCI Fullscope Poly",
+      "location": "Washington, District of Columbia",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8397966",
+      "date_posted": 1798043867,
+      "flags": []
+    },
+    {
+      "company": "Gallup",
+      "title": "Senior Python Developer",
+      "location": "Omaha Riverfront",
+      "url": "https://job-boards.greenhouse.io/gallup/jobs/4547061009",
+      "date_posted": 1798041862,
+      "flags": []
+    },
+    {
+      "company": "Snowflake",
+      "title": "AI Product Support Specialist, SW Region",
+      "location": "US-FL-Remote",
+      "url": "https://jobs.ashbyhq.com/snowflake/6e9ec91b-2502-432a-a9e5-8949b5fbc374/application",
+      "date_posted": 1798037782,
+      "flags": []
+    },
+    {
+      "company": "Cloudflare",
+      "title": "Senior Customer Engineer, Enterprise - South Carolina",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8508389?gh_jid=8508389",
+      "date_posted": 1798037222,
+      "flags": []
+    },
     {
       "company": "Cloudflare",
       "title": "Marketing Manager - Japan",
@@ -28,6 +124,14 @@
       "location": "San Francisco, CA, US; Remote",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8499452",
       "date_posted": 1797984942,
+      "flags": []
+    },
+    {
+      "company": "Appfolio",
+      "title": "Sr. Manager, Customer Success",
+      "location": "Office Hub - San Diego, CA",
+      "url": "https://jobs.ashbyhq.com/appfolio/cc1be938-09ef-4698-b4c1-78e5f577358e/application",
+      "date_posted": 1797984422,
       "flags": []
     },
     {
@@ -111,6 +215,14 @@
       "flags": []
     },
     {
+      "company": "Carvana",
+      "title": "Customer Experience Delivery Driver",
+      "location": "Reno, NV",
+      "url": "https://www.carvana.com/careers/apply?gh_jid=8509494",
+      "date_posted": 1797959706,
+      "flags": []
+    },
+    {
       "company": "Anaplan",
       "title": "Transformation & Process Program Manager",
       "location": "San Ramon",
@@ -172,6 +284,14 @@
       "location": "Hybrid",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8456893?gh_jid=8456893",
       "date_posted": 1797896207,
+      "flags": []
+    },
+    {
+      "company": "Toast",
+      "title": "Senior Customer Success Manager I, Regional Mid-Market",
+      "location": "Remote",
+      "url": "https://careers.toasttab.com/jobs?gh_jid=8501853",
+      "date_posted": 1797893879,
       "flags": []
     },
     {
@@ -444,6 +564,14 @@
       "location": "Bellevue, WA, United States; Chicago, Illinois, United States; New York, New York, United States; Toronto, ON, Canada; Washington D.C.",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501519",
       "date_posted": 1797623944,
+      "flags": []
+    },
+    {
+      "company": "Thumbtack",
+      "title": "Senior Software Engineer, Design Systems",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/thumbtack/60a23d36-7d5e-477a-9db3-2d2872da9f4c/application",
+      "date_posted": 1797623403,
       "flags": []
     },
     {
@@ -3078,134 +3206,6 @@
       "location": "US-Remote or San Francisco",
       "url": "https://stripe.com/jobs/search?gh_jid=8404125",
       "date_posted": 1796251760,
-      "flags": []
-    },
-    {
-      "company": "Datadog",
-      "title": "Enterprise Sales Engineer - NorthCentral",
-      "location": "Illinois, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Wisconsin, USA, Remote",
-      "url": "https://careers.datadoghq.com/detail/8414272/?gh_jid=8414272",
-      "date_posted": 1796251335,
-      "flags": []
-    },
-    {
-      "company": "Coursera",
-      "title": "Senior Solutions Engineer, Higher Ed/Government",
-      "location": "United States",
-      "url": "https://job-boards.greenhouse.io/coursera/jobs/6277506004",
-      "date_posted": 1796250724,
-      "flags": []
-    },
-    {
-      "company": "Brex",
-      "title": "Senior Accountant - International Financial Reporting",
-      "location": "New York, New York",
-      "url": "https://www.brex.com/careers/8969926002?gh_jid=8969926002",
-      "date_posted": 1796250588,
-      "flags": []
-    },
-    {
-      "company": "Asana",
-      "title": "Head of Revenue Marketing",
-      "location": "San Francisco",
-      "url": "https://www.asana.com/jobs/apply/8227264?gh_jid=8227264",
-      "date_posted": 1796249370,
-      "flags": []
-    },
-    {
-      "company": "Gusto",
-      "title": "Staff Software Engineer, Compliance Intelligence",
-      "location": "New York, NY - Hybrid; San Francisco, CA - Hybrid",
-      "url": "https://job-boards.greenhouse.io/gusto/jobs/8311020",
-      "date_posted": 1796242774,
-      "flags": []
-    },
-    {
-      "company": "Samsara",
-      "title": "Creative Director",
-      "location": "Remote",
-      "url": "https://www.samsara.com/company/careers/roles/8325219?gh_jid=8325219",
-      "date_posted": 1796241498,
-      "flags": []
-    },
-    {
-      "company": "Natera",
-      "title": "Clinical Billing Genetic Counselor",
-      "location": "US Remote",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6276979004",
-      "date_posted": 1796237088,
-      "flags": []
-    },
-    {
-      "company": "Toast",
-      "title": "Senior Product Manager, International Payments",
-      "location": "Remote, US (East Coast)",
-      "url": "https://careers.toasttab.com/jobs?gh_jid=8397045",
-      "date_posted": 1796236815,
-      "flags": []
-    },
-    {
-      "company": "Airbnb",
-      "title": "Staff Machine Learning Engineer, AI Platform",
-      "location": "United States",
-      "url": "https://careers.airbnb.com/positions/8412761?gh_jid=8412761",
-      "date_posted": 1796235161,
-      "flags": []
-    },
-    {
-      "company": "Mongodb",
-      "title": "Senior Financial Analyst",
-      "location": "New York City",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8417337",
-      "date_posted": 1796234174,
-      "flags": []
-    },
-    {
-      "company": "Datadog",
-      "title": "Product Manager II, Open Telemetry",
-      "location": "New York, New York",
-      "url": "https://careers.datadoghq.com/detail/8438412/?gh_jid=8438412",
-      "date_posted": 1796233715,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Specialist Solutions Architect, Tax",
-      "location": "AMER",
-      "url": "https://stripe.com/jobs/search?gh_jid=8331459",
-      "date_posted": 1796232000,
-      "flags": []
-    },
-    {
-      "company": "Illumio",
-      "title": "Sr. Product Marketing Manager",
-      "location": "Sunnyvale, California - HQ",
-      "url": "https://jobs.ashbyhq.com/illumio/dbfc48cb-e00b-4e6d-917a-7247a0f5b655/application",
-      "date_posted": 1796231849,
-      "flags": []
-    },
-    {
-      "company": "Netskope",
-      "title": "Sr. Analyst, Corporate Finance",
-      "location": "Santa Clara, California",
-      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8438235",
-      "date_posted": 1796230789,
-      "flags": []
-    },
-    {
-      "company": "Okta",
-      "title": "Staff Technical Program Manager, PSIRT",
-      "location": "San Francisco, CA",
-      "url": "https://www.okta.com/company/careers/opportunity/8431497?gh_jid=8431497",
-      "date_posted": 1796230004,
-      "flags": []
-    },
-    {
-      "company": "Toast",
-      "title": "Software Engineering Manager II, Retail",
-      "location": "Remote",
-      "url": "https://careers.toasttab.com/jobs?gh_jid=8403418",
-      "date_posted": 1796228850,
       "flags": []
     }
   ]
