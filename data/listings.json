@@ -3,15 +3,39 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-24T11:20:31.611Z",
+  "generated_at": "2026-12-24T23:19:17.700Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Pinterest",
+      "title": "Sr. Client Account Manager, Mid-Market",
+      "location": "Chicago, IL",
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510413",
+      "date_posted": 1798144467,
+      "flags": []
+    },
+    {
+      "company": "Brex",
+      "title": "Senior Product Marketing Manager",
+      "location": "San Francisco, California",
+      "url": "https://www.brex.com/careers/8999765002?gh_jid=8999765002",
+      "date_posted": 1798142507,
+      "flags": []
+    },
     {
       "company": "Plaid",
       "title": "Product Marketing Lead, Consumer",
       "location": "San Francisco HQ",
       "url": "https://jobs.ashbyhq.com/plaid/3927f4e6-f789-4cc0-8feb-8e6fb8f633c9/application",
       "date_posted": 1798072373,
+      "flags": []
+    },
+    {
+      "company": "Gusto",
+      "title": "Tax Resolution Advocate - Future Opportunities",
+      "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8512289",
+      "date_posted": 1798061109,
       "flags": []
     },
     {
@@ -68,6 +92,14 @@
       "location": "Mountain View, California (HQ)",
       "url": "https://nuro.ai/careersitem?gh_jid=8510389",
       "date_posted": 1798047635,
+      "flags": []
+    },
+    {
+      "company": "Klaviyo",
+      "title": "Senior GTM Partner Systems Engineer (Salesforce)",
+      "location": "San Francisco, CA",
+      "url": "https://www.klaviyo.com/careers/jobs/8242556003?gh_jid=8242556003",
+      "date_posted": 1798044818,
       "flags": []
     },
     {
@@ -820,6 +852,14 @@
       "location": "United States",
       "url": "https://stripe.com/jobs/search?gh_jid=8485545",
       "date_posted": 1797535704,
+      "flags": []
+    },
+    {
+      "company": "Carvana",
+      "title": "ADESA Customer Experience Advocate",
+      "location": "Tempe, Arizona",
+      "url": "https://www.carvana.com/careers/apply?gh_jid=8499170",
+      "date_posted": 1797535427,
       "flags": []
     },
     {
@@ -3166,46 +3206,6 @@
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/reddit/jobs/8415139",
       "date_posted": 1796258726,
-      "flags": []
-    },
-    {
-      "company": "Tiger Analytics Inc.",
-      "title": "Senior Manager/AD - Retail Business Consultant -Supply Chain Analytics",
-      "location": "San Francisco, California",
-      "url": "https://apply.workable.com/j/EE61296215/apply",
-      "date_posted": 1796256000,
-      "flags": []
-    },
-    {
-      "company": "Roblox",
-      "title": "Senior Software Engineer - IAM",
-      "location": "San Mateo, CA",
-      "url": "https://careers.roblox.com/jobs/8265850?gh_jid=8265850",
-      "date_posted": 1796254467,
-      "flags": []
-    },
-    {
-      "company": "Zscaler",
-      "title": "Principal Software Development Engineer",
-      "location": "USA - Update Location",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5298023007",
-      "date_posted": 1796253485,
-      "flags": []
-    },
-    {
-      "company": "Netskope",
-      "title": "Site Reliability Engineer",
-      "location": "Santa Clara, California",
-      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8438470",
-      "date_posted": 1796252947,
-      "flags": []
-    },
-    {
-      "company": "Datadog",
-      "title": "Senior Product Solutions Architect, APM",
-      "location": "Boston, Massachusetts, USA; Chicago, Illinois, USA; Denver, Colorado, USA; New York, New York, USA; San Francisco, California",
-      "url": "https://careers.datadoghq.com/detail/8429524/?gh_jid=8429524",
-      "date_posted": 1796252387,
       "flags": []
     }
   ]
