@@ -3,9 +3,17 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-23T23:19:36.580Z",
+  "generated_at": "2026-12-24T11:20:31.611Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Plaid",
+      "title": "Product Marketing Lead, Consumer",
+      "location": "San Francisco HQ",
+      "url": "https://jobs.ashbyhq.com/plaid/3927f4e6-f789-4cc0-8feb-8e6fb8f633c9/application",
+      "date_posted": 1798072373,
+      "flags": []
+    },
     {
       "company": "Affirm",
       "title": "Product Marketing Lead",
@@ -3198,14 +3206,6 @@
       "location": "Boston, Massachusetts, USA; Chicago, Illinois, USA; Denver, Colorado, USA; New York, New York, USA; San Francisco, California",
       "url": "https://careers.datadoghq.com/detail/8429524/?gh_jid=8429524",
       "date_posted": 1796252387,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Platform Partner Marketing Manager",
-      "location": "US-Remote or San Francisco",
-      "url": "https://stripe.com/jobs/search?gh_jid=8404125",
-      "date_posted": 1796251760,
       "flags": []
     }
   ]
