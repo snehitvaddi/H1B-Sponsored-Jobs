@@ -3,7 +3,7 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-24T23:19:17.700Z",
+  "generated_at": "2026-12-25T11:20:41.879Z",
   "count": 400,
   "jobs": [
     {
@@ -120,6 +120,14 @@
     },
     {
       "company": "Gallup",
+      "title": "Data Scientist",
+      "location": "Omaha Riverfront",
+      "url": "https://job-boards.greenhouse.io/gallup/jobs/4552923009",
+      "date_posted": 1798043234,
+      "flags": []
+    },
+    {
+      "company": "Gallup",
       "title": "Senior Python Developer",
       "location": "Omaha Riverfront",
       "url": "https://job-boards.greenhouse.io/gallup/jobs/4547061009",
@@ -215,6 +223,14 @@
       "flags": []
     },
     {
+      "company": "Socure",
+      "title": "Senior Strategic Customer Success Manager",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/socure/0dbf0789-e0fd-4e73-a897-cd2285e3af2a/application",
+      "date_posted": 1797975464,
+      "flags": []
+    },
+    {
       "company": "Cloudflare",
       "title": "Senior Customer Engineer, Named - Northeast",
       "location": "Distributed",
@@ -252,6 +268,14 @@
       "location": "San Francisco, CA",
       "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8508640",
       "date_posted": 1797961464,
+      "flags": []
+    },
+    {
+      "company": "Illumio",
+      "title": "Sr. Staff Security Engineer",
+      "location": "Sunnyvale, California - HQ",
+      "url": "https://jobs.ashbyhq.com/illumio/c0cf7de5-dbfb-4750-8627-a2b10a874424/application",
+      "date_posted": 1797960259,
       "flags": []
     },
     {
@@ -3182,30 +3206,6 @@
       "location": "In-Office",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8431866?gh_jid=8431866",
       "date_posted": 1796297484,
-      "flags": []
-    },
-    {
-      "company": "Dropbox",
-      "title": "Solutions Engineer",
-      "location": "Remote - US: All locations",
-      "url": "https://jobs.dropbox.com/listing/8411560?gh_jid=8411560",
-      "date_posted": 1796273249,
-      "flags": []
-    },
-    {
-      "company": "Coinbase",
-      "title": "Analyst II, Treasury Operations",
-      "location": "Remote",
-      "url": "https://www.coinbase.com/careers/positions/8360494?gh_jid=8360494",
-      "date_posted": 1796260457,
-      "flags": []
-    },
-    {
-      "company": "Reddit",
-      "title": "Full-Stack Software Engineer, Signals",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8415139",
-      "date_posted": 1796258726,
       "flags": []
     }
   ]
