@@ -3,7 +3,7 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-25T23:19:28.697Z",
+  "generated_at": "2026-12-26T11:20:16.924Z",
   "count": 400,
   "jobs": [
     {
@@ -20,6 +20,14 @@
       "location": "San Francisco, California",
       "url": "https://www.brex.com/careers/8999765002?gh_jid=8999765002",
       "date_posted": 1798142507,
+      "flags": []
+    },
+    {
+      "company": "LPA, Inc.",
+      "title": "Project Manager (Inspire Design)",
+      "location": "Irvine, CA",
+      "url": "https://jobs.ashbyhq.com/lpadesignstudios/b888eb81-156c-4e80-92b0-a4a4d6a00356",
+      "date_posted": 1798125880,
       "flags": []
     },
     {
@@ -3198,14 +3206,6 @@
       "location": "Remote - US: Select locations",
       "url": "https://jobs.dropbox.com/listing/8386762?gh_jid=8386762",
       "date_posted": 1796310288,
-      "flags": []
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Senior Customer Engineer, Digital Natives",
-      "location": "Distributed",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8441875?gh_jid=8441875",
-      "date_posted": 1796304565,
       "flags": []
     }
   ]
