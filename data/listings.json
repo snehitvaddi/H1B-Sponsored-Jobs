@@ -3,9 +3,17 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-26T11:20:16.924Z",
+  "generated_at": "2026-12-26T23:19:16.122Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Arrow International, Inc.",
+      "title": "VP, AI & Business Automation",
+      "location": "Cleveland, OH",
+      "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4756009",
+      "date_posted": 1798151541,
+      "flags": []
+    },
     {
       "company": "Pinterest",
       "title": "Sr. Client Account Manager, Mid-Market",
@@ -556,6 +564,14 @@
       "location": "US-WA-Bellevue",
       "url": "https://jobs.ashbyhq.com/snowflake/8b2a06a3-762c-4cdd-b744-f86c9e8938a8/application",
       "date_posted": 1797631338,
+      "flags": []
+    },
+    {
+      "company": "Neo4j",
+      "title": "Solutions Engineer",
+      "location": "Remote: West Coast",
+      "url": "https://boards.greenhouse.io/neo4j/jobs/4737575006?gh_jid=4737575006",
+      "date_posted": 1797630929,
       "flags": []
     },
     {
@@ -2537,6 +2553,14 @@
       "flags": []
     },
     {
+      "company": "Brex",
+      "title": "Business Banking Manager",
+      "location": "New York, New York",
+      "url": "https://boards.greenhouse.io/brex/jobs/8975353002",
+      "date_posted": 1796689782,
+      "flags": []
+    },
+    {
       "company": "Twilio",
       "title": "Manager, RevOps Business Automation (AI Workflows & GTM Systems)",
       "location": "Remote",
@@ -3182,30 +3206,6 @@
       "location": "Boston, MA",
       "url": "https://careers.toasttab.com/jobs?gh_jid=8414848",
       "date_posted": 1796317251,
-      "flags": []
-    },
-    {
-      "company": "Databricks",
-      "title": "Solutions Architect - Agencies",
-      "location": "New York City, New York",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8970734002",
-      "date_posted": 1796316174,
-      "flags": []
-    },
-    {
-      "company": "Reddit",
-      "title": "Senior Client Account Manager, App Dev Enterprise",
-      "location": "New York City, NY",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8442276",
-      "date_posted": 1796314161,
-      "flags": []
-    },
-    {
-      "company": "Dropbox",
-      "title": "Finance Transformation Project Manager, Order to Cash",
-      "location": "Remote - US: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8386762?gh_jid=8386762",
-      "date_posted": 1796310288,
       "flags": []
     }
   ]
