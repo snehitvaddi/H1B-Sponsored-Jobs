@@ -3,7 +3,7 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-27T11:21:02.639Z",
+  "generated_at": "2026-12-27T23:19:15.936Z",
   "count": 400,
   "jobs": [
     {
@@ -20,6 +20,14 @@
       "location": "Atlanta, Georgia",
       "url": "https://job-boards.greenhouse.io/flexport/jobs/8466481",
       "date_posted": 1798254437,
+      "flags": []
+    },
+    {
+      "company": "Propeller",
+      "title": "Forward Deployed Engineer",
+      "location": "Denver, Colorado",
+      "url": "https://jobs.workable.com/view/vme8oZZ3dY2Uemii3YGYst/hybrid-forward-deployed-engineer-in-denver-at-propeller",
+      "date_posted": 1798228343,
       "flags": []
     },
     {
@@ -2399,6 +2407,14 @@
       "flags": []
     },
     {
+      "company": "Blox",
+      "title": "Manufacturing Tooling Engineer",
+      "location": "BESSEMER, AL",
+      "url": "https://recruiting.paylocity.com/recruiting/jobs/Details/4492818/Blox/Manufacturing-Tooling-Engineer",
+      "date_posted": 1796771612,
+      "flags": []
+    },
+    {
       "company": "Verkada",
       "title": "Manager, Finance Operations",
       "location": "San Mateo, CA",
@@ -3190,22 +3206,6 @@
       "location": "New York, New York",
       "url": "https://careers.datadoghq.com/detail/8443296/?gh_jid=8443296",
       "date_posted": 1796323426,
-      "flags": []
-    },
-    {
-      "company": "Plaid",
-      "title": "Tech Lead Software Engineer, Unified Link",
-      "location": "San Francisco HQ",
-      "url": "https://jobs.ashbyhq.com/plaid/c8c9f90e-1a7d-4efc-930d-c0f716523bad/application",
-      "date_posted": 1796322510,
-      "flags": []
-    },
-    {
-      "company": "Samsara",
-      "title": "Senior Manager, Talent Brand",
-      "location": "San Francisco - SF9",
-      "url": "https://www.samsara.com/company/careers/roles/8433297?gh_jid=8433297",
-      "date_posted": 1796320524,
       "flags": []
     }
   ]
