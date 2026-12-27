@@ -3,9 +3,25 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-26T23:19:16.122Z",
+  "generated_at": "2026-12-27T11:21:02.639Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Clear",
+      "title": "Engineering Intern",
+      "location": "New York, NY",
+      "url": "https://job-boards.greenhouse.io/clear/jobs/8501848",
+      "date_posted": 1798345035,
+      "flags": []
+    },
+    {
+      "company": "Flexport",
+      "title": "Senior Manager, Trucking Procurement",
+      "location": "Atlanta, Georgia",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8466481",
+      "date_posted": 1798254437,
+      "flags": []
+    },
     {
       "company": "Arrow International, Inc.",
       "title": "VP, AI & Business Automation",
@@ -532,6 +548,14 @@
       "location": "Hybrid",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397",
       "date_posted": 1797642082,
+      "flags": []
+    },
+    {
+      "company": "Buzzfeed",
+      "title": "Director, Technical Accounting & SEC Reporting",
+      "location": "Los Angeles, New York or Remote",
+      "url": "https://job-boards.greenhouse.io/buzzfeed/jobs/8502476",
+      "date_posted": 1797636782,
       "flags": []
     },
     {
@@ -1836,6 +1860,14 @@
       "location": "Remote",
       "url": "https://careers.toasttab.com/jobs?gh_jid=8433882",
       "date_posted": 1797014913,
+      "flags": []
+    },
+    {
+      "company": "Adonis",
+      "title": "Director, Health System Sales",
+      "location": "New York City",
+      "url": "https://jobs.ashbyhq.com/adonis/3a339042-84b8-4490-8113-aa58851fe6e4",
+      "date_posted": 1797013320,
       "flags": []
     },
     {
@@ -3174,38 +3206,6 @@
       "location": "San Francisco - SF9",
       "url": "https://www.samsara.com/company/careers/roles/8433297?gh_jid=8433297",
       "date_posted": 1796320524,
-      "flags": []
-    },
-    {
-      "company": "Thumbtack",
-      "title": "Full-Stack Engineer, AI Platform",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/thumbtack/f8e13e37-c559-49e1-9b52-5871ce5cf2ae/application",
-      "date_posted": 1796320395,
-      "flags": []
-    },
-    {
-      "company": "Gusto",
-      "title": "Staff Software Engineer, Unified Service Platform",
-      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid",
-      "url": "https://job-boards.greenhouse.io/gusto/jobs/8230900",
-      "date_posted": 1796320260,
-      "flags": []
-    },
-    {
-      "company": "Roblox",
-      "title": "Product Manager, Account Access & Controls",
-      "location": "San Mateo, CA",
-      "url": "https://careers.roblox.com/jobs/8350310?gh_jid=8350310",
-      "date_posted": 1796318412,
-      "flags": []
-    },
-    {
-      "company": "Toast",
-      "title": "Senior Program Manager, Talent Operations",
-      "location": "Boston, MA",
-      "url": "https://careers.toasttab.com/jobs?gh_jid=8414848",
-      "date_posted": 1796317251,
       "flags": []
     }
   ]
