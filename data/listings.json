@@ -3,9 +3,81 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-28T11:20:39.916Z",
+  "generated_at": "2026-12-28T23:19:56.230Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Waymo",
+      "title": "Staff Systems Engineer, Vehicle Security",
+      "location": "Mountain View, CA",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8518007",
+      "date_posted": 1798493432,
+      "flags": []
+    },
+    {
+      "company": "Dropbox",
+      "title": "Global Marketing Campaigns Intern (Summer 2027)",
+      "location": "Remote - US: All locations",
+      "url": "https://jobs.dropbox.com/listing/8509807?gh_jid=8509807",
+      "date_posted": 1798483256,
+      "flags": []
+    },
+    {
+      "company": "Snowflake",
+      "title": "Senior Release Manager",
+      "location": "US-CA-Menlo Park",
+      "url": "https://jobs.ashbyhq.com/snowflake/0daa902f-64ce-4aba-a015-abcca5f867e8/application",
+      "date_posted": 1798482191,
+      "flags": []
+    },
+    {
+      "company": "Verkada",
+      "title": "Backend Engineer - Intercom",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5328023007",
+      "date_posted": 1798481808,
+      "flags": []
+    },
+    {
+      "company": "Zscaler",
+      "title": "Principal Software Engineer - Platform Intelligence",
+      "location": "Santa Clara, California",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324366007",
+      "date_posted": 1798480138,
+      "flags": []
+    },
+    {
+      "company": "Natera",
+      "title": "Customer Experience Associate",
+      "location": "US Remote",
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6304958004",
+      "date_posted": 1798479612,
+      "flags": []
+    },
+    {
+      "company": "Smartsheet",
+      "title": "Senior Manager, Indirect Tax",
+      "location": "-REMOTE, USA",
+      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8517571",
+      "date_posted": 1798477719,
+      "flags": []
+    },
+    {
+      "company": "Datadog",
+      "title": "Global Campaign Manager, Field Enablement & Registration Growth - DASH & Summits",
+      "location": "New York, New York",
+      "url": "https://careers.datadoghq.com/detail/8508391/?gh_jid=8508391",
+      "date_posted": 1798474359,
+      "flags": []
+    },
+    {
+      "company": "Reddit",
+      "title": "Experience Program Manager, Events",
+      "location": "Chicago, IL; Los Angeles, CA; New York City, NY; San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8477770",
+      "date_posted": 1798470076,
+      "flags": []
+    },
     {
       "company": "Clear",
       "title": "Engineering Intern",
@@ -3134,78 +3206,6 @@
       "location": "San Francisco, CA",
       "url": "https://www.okta.com/company/careers/opportunity/8439442?gh_jid=8439442",
       "date_posted": 1796341018,
-      "flags": []
-    },
-    {
-      "company": "Coinbase",
-      "title": "Senior Software Engineer, Test Infrastructure",
-      "location": "Remote",
-      "url": "https://www.coinbase.com/careers/positions/7964406?gh_jid=7964406",
-      "date_posted": 1796338414,
-      "flags": []
-    },
-    {
-      "company": "Zscaler",
-      "title": "Sr Staff Software Engineer- Go/Java (Service Platform & Orchestration)",
-      "location": "Santa Clara, California",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5113110007",
-      "date_posted": 1796336645,
-      "flags": []
-    },
-    {
-      "company": "Thumbtack",
-      "title": "Data Scientist II, Business Analytics",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/thumbtack/29ebb16a-538a-45f3-ba5c-a89c751b5be5/application",
-      "date_posted": 1796334316,
-      "flags": []
-    },
-    {
-      "company": "Okta",
-      "title": "Senior Software Engineer, OIN",
-      "location": "Bellevue, WA",
-      "url": "https://www.okta.com/company/careers/opportunity/8440097?gh_jid=8440097",
-      "date_posted": 1796332649,
-      "flags": []
-    },
-    {
-      "company": "Zscaler",
-      "title": "Retention Growth Manager - LATAM",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5302887007",
-      "date_posted": 1796330770,
-      "flags": []
-    },
-    {
-      "company": "Pinterest",
-      "title": "Data Science Manager II, Search Quality & Intelligence",
-      "location": "San Francisco, CA, US; Remote",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8384746",
-      "date_posted": 1796329854,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "AI Solutions Program Manager, Finance",
-      "location": "SF, SEA, NYC, CHI",
-      "url": "https://stripe.com/jobs/search?gh_jid=8404118",
-      "date_posted": 1796329440,
-      "flags": []
-    },
-    {
-      "company": "Brex",
-      "title": "Senior Solutions Architect",
-      "location": "Seattle, Washington",
-      "url": "https://www.brex.com/careers/8971415002?gh_jid=8971415002",
-      "date_posted": 1796329301,
-      "flags": []
-    },
-    {
-      "company": "Mongodb",
-      "title": "Senior Director, Product Analytics",
-      "location": "New York City;",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8439002",
-      "date_posted": 1796324856,
       "flags": []
     }
   ]
