@@ -3,7 +3,7 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-27T23:19:15.936Z",
+  "generated_at": "2026-12-28T11:20:39.916Z",
   "count": 400,
   "jobs": [
     {
@@ -12,6 +12,14 @@
       "location": "New York, NY",
       "url": "https://job-boards.greenhouse.io/clear/jobs/8501848",
       "date_posted": 1798345035,
+      "flags": []
+    },
+    {
+      "company": "Clear",
+      "title": "Conversational AI & Member Experience Intern",
+      "location": "New York, New York",
+      "url": "https://job-boards.greenhouse.io/clear/jobs/8507036",
+      "date_posted": 1798337873,
       "flags": []
     },
     {
@@ -76,6 +84,14 @@
       "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid",
       "url": "https://job-boards.greenhouse.io/gusto/jobs/8512289",
       "date_posted": 1798061109,
+      "flags": []
+    },
+    {
+      "company": "Consilio",
+      "title": "Senior Software Engineer (Full Stack)",
+      "location": "Virtual",
+      "url": "https://job-boards.greenhouse.io/consilio/jobs/4567759009",
+      "date_posted": 1798060688,
       "flags": []
     },
     {
@@ -1324,6 +1340,14 @@
       "location": "US-WA-Bellevue",
       "url": "https://jobs.ashbyhq.com/snowflake/ec3a2950-4e2d-4bc5-a4cf-361e44cfc333/application",
       "date_posted": 1797364908,
+      "flags": []
+    },
+    {
+      "company": "Veolia",
+      "title": "Sr. Mechanical & Electrical Installation Category Manager",
+      "location": "Trevose, PA",
+      "url": "https://jobs.smartrecruiters.com/Veolia/744000167292449",
+      "date_posted": 1797362662,
       "flags": []
     },
     {
@@ -3182,30 +3206,6 @@
       "location": "New York City;",
       "url": "https://www.mongodb.com/careers/job/?gh_jid=8439002",
       "date_posted": 1796324856,
-      "flags": []
-    },
-    {
-      "company": "Airbnb",
-      "title": "Staff iOS Engineer, App Foundation",
-      "location": "Remote",
-      "url": "https://careers.airbnb.com/positions/8443252?gh_jid=8443252",
-      "date_posted": 1796323561,
-      "flags": []
-    },
-    {
-      "company": "Coinbase",
-      "title": "Staff Product Designer, Equities & Options",
-      "location": "Remote",
-      "url": "https://www.coinbase.com/careers/positions/8439583?gh_jid=8439583",
-      "date_posted": 1796323472,
-      "flags": []
-    },
-    {
-      "company": "Datadog",
-      "title": "Director, Product Design - Cloud Security",
-      "location": "New York, New York",
-      "url": "https://careers.datadoghq.com/detail/8443296/?gh_jid=8443296",
-      "date_posted": 1796323426,
       "flags": []
     }
   ]
