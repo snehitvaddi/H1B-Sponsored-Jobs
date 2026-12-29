@@ -3,9 +3,97 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-29T11:20:32.359Z",
+  "generated_at": "2026-12-29T23:19:26.163Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Zscaler",
+      "title": "Sr. Staff Software Engineer-Backend Platform (Zero Trust Exchange)",
+      "location": "Santa Clara, California",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5239544007",
+      "date_posted": 1798579941,
+      "flags": []
+    },
+    {
+      "company": "Socure",
+      "title": "Organic Marketing (AEO/SEO)",
+      "location": "Hub - San Francisco",
+      "url": "https://jobs.ashbyhq.com/socure/5032a455-f9a8-4815-9089-06329b306a4c/application",
+      "date_posted": 1798579287,
+      "flags": []
+    },
+    {
+      "company": "Forward Financing",
+      "title": "Manager, DevOps & SRE",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/Forward%20Financing/00687b9f-501a-4238-a6d4-b46c00e25264/application",
+      "date_posted": 1798577526,
+      "flags": []
+    },
+    {
+      "company": "Verkada",
+      "title": "Analytics Engineer",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5331670007",
+      "date_posted": 1798573331,
+      "flags": []
+    },
+    {
+      "company": "Braze",
+      "title": "Senior Technical Architect",
+      "location": "Chicago",
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8521400",
+      "date_posted": 1798570602,
+      "flags": []
+    },
+    {
+      "company": "ServiceTitan",
+      "title": "Senior Staff Product Manager, Billing",
+      "location": "New York Remote",
+      "url": "https://jobs.ashbyhq.com/ServiceTitan/4a36ac10-a3c4-4d6d-a4c0-af1ccd4a0466/application",
+      "date_posted": 1798568585,
+      "flags": []
+    },
+    {
+      "company": "Stripe",
+      "title": "Program Manager, Strategic Support",
+      "location": "AMER",
+      "url": "https://stripe.com/jobs/search?gh_jid=8486682",
+      "date_posted": 1798567804,
+      "flags": []
+    },
+    {
+      "company": "Gusto",
+      "title": "Senior Staff Software Engineer, Money Group",
+      "location": "Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Toronto, ON - Hybrid",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/8243505",
+      "date_posted": 1798562739,
+      "flags": []
+    },
+    {
+      "company": "Dropbox",
+      "title": "Program Manager, GTM Enablement Onboarding & Content",
+      "location": "Remote - US: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8494956?gh_jid=8494956",
+      "date_posted": 1798556350,
+      "flags": []
+    },
+    {
+      "company": "Datadog",
+      "title": "Deal Desk Analyst",
+      "location": "New York, New York",
+      "url": "https://careers.datadoghq.com/detail/8501893/?gh_jid=8501893",
+      "date_posted": 1798554068,
+      "flags": []
+    },
+    {
+      "company": "Cloudflare",
+      "title": "Principal Data Center Design Engineer",
+      "location": "Hybrid",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8518255?gh_jid=8518255",
+      "date_posted": 1798505814,
+      "flags": []
+    },
     {
       "company": "Zscaler",
       "title": "Staff Product Manager",
@@ -3118,94 +3206,6 @@
       "location": "New York, NY",
       "url": "https://app.careerpuck.com/job-board/lyft/job/8971623002?gh_jid=8971623002",
       "date_posted": 1796404928,
-      "flags": []
-    },
-    {
-      "company": "Affirm",
-      "title": "Staff Software Engineer, Full Stack (App Experience)",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8216745003",
-      "date_posted": 1796403067,
-      "flags": []
-    },
-    {
-      "company": "Dropbox",
-      "title": "Senior Developer Support Engineer, Object Storage",
-      "location": "Remote - US: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8430025?gh_jid=8430025",
-      "date_posted": 1796402652,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Frontend Engineer, Payments & Risk",
-      "location": "United States",
-      "url": "https://stripe.com/jobs/search?gh_jid=8289422",
-      "date_posted": 1796401980,
-      "flags": []
-    },
-    {
-      "company": "Klaviyo",
-      "title": "Senior Lead Machine Learning Engineer",
-      "location": "Palo Alto, CA",
-      "url": "https://www.klaviyo.com/careers/jobs/8215589003?gh_jid=8215589003",
-      "date_posted": 1796401023,
-      "flags": []
-    },
-    {
-      "company": "Reddit",
-      "title": "Senior Manager, Growth Marketing Strategy & Analytics",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/reddit/jobs/8446546",
-      "date_posted": 1796395255,
-      "flags": []
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Senior Customer Engineer, Strategic Pursuits, ANZ (Based in Melbourne)",
-      "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8437033?gh_jid=8437033",
-      "date_posted": 1796378907,
-      "flags": []
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Senior Customer Engineer (Pre-sales), South China",
-      "location": "Distributed",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8413992?gh_jid=8413992",
-      "date_posted": 1796367011,
-      "flags": []
-    },
-    {
-      "company": "Rsa-security",
-      "title": "Software Sr Engineer",
-      "location": "Burlington, MA",
-      "url": "https://ats.rippling.com/rsa-security/jobs/41b15d1b-c763-4c98-a1ee-4552fa12978b",
-      "date_posted": 1796356915,
-      "flags": []
-    },
-    {
-      "company": "Lyft",
-      "title": "Program Manager, AV Operations Launch",
-      "location": "Nashville, TN",
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8971629002?gh_jid=8971629002",
-      "date_posted": 1796348176,
-      "flags": []
-    },
-    {
-      "company": "Thumbtack",
-      "title": "Sr. Data Scientist, Business Analytics",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/thumbtack/b9c0ff3d-e1a5-43f7-975d-b8e4495fb17b/application",
-      "date_posted": 1796345138,
-      "flags": []
-    },
-    {
-      "company": "Dropbox",
-      "title": "Technical Account Manager",
-      "location": "Remote - US: All locations",
-      "url": "https://jobs.dropbox.com/listing/8411607?gh_jid=8411607",
-      "date_posted": 1796341575,
       "flags": []
     }
   ]
