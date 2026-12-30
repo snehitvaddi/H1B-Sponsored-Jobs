@@ -3,9 +3,49 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-30T11:20:40.839Z",
+  "generated_at": "2026-12-30T23:19:32.021Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Waymo",
+      "title": "Senior Staff Software Engineer, Machine Learning, Post Training",
+      "location": "Mountain View, California",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=8495501",
+      "date_posted": 1798665420,
+      "flags": []
+    },
+    {
+      "company": "Socure",
+      "title": "Field Marketing Specialist",
+      "location": "Hub - New York",
+      "url": "https://jobs.ashbyhq.com/socure/5e965ac1-b66b-453a-b2fd-b7e879ef9607/application",
+      "date_posted": 1798658821,
+      "flags": []
+    },
+    {
+      "company": "Snowflake",
+      "title": "Senior Technical Account Manager",
+      "location": "US-CA-Menlo Park",
+      "url": "https://jobs.ashbyhq.com/snowflake/d29ea78a-4733-4195-9d4c-9ca622b0e2d1/application",
+      "date_posted": 1798658707,
+      "flags": []
+    },
+    {
+      "company": "Roblox",
+      "title": "Technical Developer Support Specialist, Jumpstart (Part-Time Contract)",
+      "location": "Remote",
+      "url": "https://careers.roblox.com/jobs/8493017?gh_jid=8493017",
+      "date_posted": 1798643369,
+      "flags": []
+    },
+    {
+      "company": "Lyft",
+      "title": "Software Engineer",
+      "location": "New York, NY",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/9003112002?gh_jid=9003112002",
+      "date_posted": 1798591687,
+      "flags": []
+    },
     {
       "company": "23andme",
       "title": "Sr. Software Engineer (Health AI and Machine Learning)",
@@ -1420,6 +1460,14 @@
       "location": "Chicago, Illinois, USA; Denver, Colorado",
       "url": "https://careers.datadoghq.com/detail/8460526/?gh_jid=8460526",
       "date_posted": 1797430271,
+      "flags": []
+    },
+    {
+      "company": "Forgen",
+      "title": "Truck Driver",
+      "location": "Mount Vernon, Texas",
+      "url": "https://job-boards.greenhouse.io/forgen/jobs/5327390007",
+      "date_posted": 1797429952,
       "flags": []
     },
     {
@@ -3158,54 +3206,6 @@
       "location": "Remote",
       "url": "https://careers.toasttab.com/jobs?gh_jid=8167216",
       "date_posted": 1796415433,
-      "flags": []
-    },
-    {
-      "company": "Toast",
-      "title": "Senior Product Manager - Segment Lead",
-      "location": "Remote",
-      "url": "https://careers.toasttab.com/jobs?gh_jid=8442991",
-      "date_posted": 1796415126,
-      "flags": []
-    },
-    {
-      "company": "Zscaler",
-      "title": "Regional Sales Operations Manager",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5316333007",
-      "date_posted": 1796414921,
-      "flags": []
-    },
-    {
-      "company": "Affirm",
-      "title": "Software Engineer I, Backend",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8222697003",
-      "date_posted": 1796412166,
-      "flags": []
-    },
-    {
-      "company": "Datadog",
-      "title": "Senior Sales Engineer - Key Accounts",
-      "location": "Illinois, USA, Remote; Iowa, USA, Remote; Minnesota, USA, Remote; Missouri, USA, Remote; Tennessee, USA, Remote; Texas, USA, Remote; Wisconsin, USA, Remote",
-      "url": "https://careers.datadoghq.com/detail/8443242/?gh_jid=8443242",
-      "date_posted": 1796410637,
-      "flags": []
-    },
-    {
-      "company": "Verkada",
-      "title": "Customer Success Manager - Federal Executive Protection and Residential Security",
-      "location": "Washington, D.C.",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5317243007",
-      "date_posted": 1796410371,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Technical Program Manager, Security",
-      "location": "NYC-Privy",
-      "url": "https://stripe.com/jobs/search?gh_jid=8431441",
-      "date_posted": 1796408001,
       "flags": []
     }
   ]
