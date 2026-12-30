@@ -3,9 +3,17 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-29T23:19:26.163Z",
+  "generated_at": "2026-12-30T11:20:40.839Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "23andme",
+      "title": "Sr. Software Engineer (Health AI and Machine Learning)",
+      "location": "San Francisco Bay Area, CA",
+      "url": "https://ats.rippling.com/23andme/jobs/8b36aa00-6102-4e3d-80eb-4377e9c131c8",
+      "date_posted": 1798588945,
+      "flags": []
+    },
     {
       "company": "Zscaler",
       "title": "Sr. Staff Software Engineer-Backend Platform (Zero Trust Exchange)",
@@ -108,6 +116,22 @@
       "location": "Mountain View, CA",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8518007",
       "date_posted": 1798493432,
+      "flags": []
+    },
+    {
+      "company": "Natera",
+      "title": "Biopharma Business Development Manager",
+      "location": "US Remote",
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6304531004",
+      "date_posted": 1798487868,
+      "flags": []
+    },
+    {
+      "company": "Sprinter Health",
+      "title": "Mobile Medical Assistant (Cincinnati)",
+      "location": "Cincinnati, OH",
+      "url": "https://jobs.ashbyhq.com/sprinter-health/9ff41606-c60a-4fa7-8a39-83eafe6e88d4",
+      "date_posted": 1798487282,
       "flags": []
     },
     {
@@ -3182,30 +3206,6 @@
       "location": "NYC-Privy",
       "url": "https://stripe.com/jobs/search?gh_jid=8431441",
       "date_posted": 1796408001,
-      "flags": []
-    },
-    {
-      "company": "AbbVie",
-      "title": "Maintenance Technician III (Instrumentation Technician)",
-      "location": "United States",
-      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990014988326-electrical-maintenance-technician-ii",
-      "date_posted": 1796407373,
-      "flags": []
-    },
-    {
-      "company": "Twilio",
-      "title": "Senior Web UX Designer",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8433710",
-      "date_posted": 1796406991,
-      "flags": []
-    },
-    {
-      "company": "Lyft",
-      "title": "Senior Program Manager, SCC",
-      "location": "New York, NY",
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8971623002?gh_jid=8971623002",
-      "date_posted": 1796404928,
       "flags": []
     }
   ]
