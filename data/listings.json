@@ -3,9 +3,25 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-30T23:19:32.021Z",
+  "generated_at": "2026-12-31T11:20:38.259Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Nuro",
+      "title": "2027 Summer Intern, Embedded Software Engineer",
+      "location": "Mountain View, California (HQ)",
+      "url": "https://nuro.ai/careersitem?gh_jid=8470421",
+      "date_posted": 1798678899,
+      "flags": []
+    },
+    {
+      "company": "Flexport",
+      "title": "Senior Financial Analyst, North America Sales & Operations Finance",
+      "location": "Chicago, Illinois",
+      "url": "https://job-boards.greenhouse.io/flexport/jobs/8522712",
+      "date_posted": 1798671673,
+      "flags": []
+    },
     {
       "company": "Waymo",
       "title": "Senior Staff Software Engineer, Machine Learning, Post Training",
@@ -28,6 +44,14 @@
       "location": "US-CA-Menlo Park",
       "url": "https://jobs.ashbyhq.com/snowflake/d29ea78a-4733-4195-9d4c-9ca622b0e2d1/application",
       "date_posted": 1798658707,
+      "flags": []
+    },
+    {
+      "company": "Jnd-inc",
+      "title": "[Mid Level] Korean Bilingual Finance Manager 1 - Mobile Business Strategy & Channel Inventory Analysis (18591-1)",
+      "location": "Plano, TX",
+      "url": "https://jnd-inc.breezy.hr/p/1b4b54d70baa-mid-level-korean-bilingual-finance-manager-1-mobile-business-strategy-channel-inventory-analysis-18591-1",
+      "date_posted": 1798653977,
       "flags": []
     },
     {
@@ -1151,6 +1175,14 @@
       "flags": []
     },
     {
+      "company": "Brain Co.",
+      "title": "Full Cycle Recruiter, Business & Product",
+      "location": "San Francisco Bay Area",
+      "url": "https://jobs.ashbyhq.com/brainco/8cf04664-d044-4bde-ad5c-5980f9a58098",
+      "date_posted": 1797541136,
+      "flags": []
+    },
+    {
       "company": "Verkada",
       "title": "Associate Recruiter - Marketing",
       "location": "San Mateo, CA",
@@ -1740,6 +1772,14 @@
       "location": "Mountain View, CA",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8470588",
       "date_posted": 1797290573,
+      "flags": []
+    },
+    {
+      "company": "Verkada",
+      "title": "Manager, Pricing & Commercial Operations",
+      "location": "New York City, NY",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5326397007",
+      "date_posted": 1797289204,
       "flags": []
     },
     {
@@ -3145,6 +3185,14 @@
       "flags": []
     },
     {
+      "company": "Doximity",
+      "title": "Internal Auditor",
+      "location": "San Francisco, CA or Remote (U.S.)",
+      "url": "https://job-boards.greenhouse.io/doximity/jobs/8439586",
+      "date_posted": 1796425735,
+      "flags": []
+    },
+    {
       "company": "Twilio",
       "title": "Staff Software Engineer, Backend",
       "location": "Remote",
@@ -3158,54 +3206,6 @@
       "location": "Remote - US: Select locations",
       "url": "https://jobs.dropbox.com/listing/8411745?gh_jid=8411745",
       "date_posted": 1796421832,
-      "flags": []
-    },
-    {
-      "company": "Mongodb",
-      "title": "Senior Financial Analyst",
-      "location": "Austin; New York City; Palo Alto",
-      "url": "https://www.mongodb.com/careers/job/?gh_jid=8393141",
-      "date_posted": 1796421051,
-      "flags": []
-    },
-    {
-      "company": "Natera",
-      "title": "Sr Product Manager",
-      "location": "US Remote",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6225774004",
-      "date_posted": 1796420344,
-      "flags": []
-    },
-    {
-      "company": "Samsara",
-      "title": "Director, Finance",
-      "location": "Remote",
-      "url": "https://www.samsara.com/company/careers/roles/8175608?gh_jid=8175608",
-      "date_posted": 1796417879,
-      "flags": []
-    },
-    {
-      "company": "Snowflake",
-      "title": "Staff Technical Program Manager, AI/ML",
-      "location": "US-CA-Menlo Park",
-      "url": "https://jobs.ashbyhq.com/snowflake/820669bf-939c-406a-850b-805825b0b6a5/application",
-      "date_posted": 1796417090,
-      "flags": []
-    },
-    {
-      "company": "Brex",
-      "title": "Finance Manager, Commissions",
-      "location": "San Francisco, California",
-      "url": "https://www.brex.com/careers/8973057002?gh_jid=8973057002",
-      "date_posted": 1796416895,
-      "flags": []
-    },
-    {
-      "company": "Toast",
-      "title": "Software Engineer, Toast Delivery Services",
-      "location": "Remote",
-      "url": "https://careers.toasttab.com/jobs?gh_jid=8167216",
-      "date_posted": 1796415433,
       "flags": []
     }
   ]
