@@ -3,9 +3,57 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2026-12-31T11:20:38.259Z",
+  "generated_at": "2026-12-31T23:19:35.225Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Anaplan",
+      "title": "Data & Analytics Senior Engineer",
+      "location": "Minneapolis",
+      "url": "https://job-boards.greenhouse.io/anaplan/jobs/9000129002",
+      "date_posted": 1798752971,
+      "flags": []
+    },
+    {
+      "company": "Dropbox",
+      "title": "Infrastructure Software Engineer, Fleet Automation",
+      "location": "Remote - US: Select locations",
+      "url": "https://jobs.dropbox.com/listing/8522670?gh_jid=8522670",
+      "date_posted": 1798750295,
+      "flags": []
+    },
+    {
+      "company": "Cognition",
+      "title": "Demand Gen - General",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/cognition/a58fb086-7f85-475f-849e-821bf82358db/application",
+      "date_posted": 1798748601,
+      "flags": []
+    },
+    {
+      "company": "Anthropic",
+      "title": "SOX Lead, Technical Accounting",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514304008",
+      "date_posted": 1798747716,
+      "flags": []
+    },
+    {
+      "company": "Databricks",
+      "title": "Revenue Operations Manager",
+      "location": "Bellevue, Washington; Mountain View, California; San Francisco, California; Seattle, Washington",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980038002",
+      "date_posted": 1798743140,
+      "flags": []
+    },
+    {
+      "company": "Zscaler",
+      "title": "Sr. Staff Software Development Engineer - API & Cloud Platform",
+      "location": "Santa Clara, California",
+      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324362007",
+      "date_posted": 1798739681,
+      "flags": []
+    },
     {
       "company": "Nuro",
       "title": "2027 Summer Intern, Embedded Software Engineer",
@@ -103,6 +151,14 @@
       "flags": []
     },
     {
+      "company": "Assembled",
+      "title": "Head of Security",
+      "location": "San Francisco, CA",
+      "url": "https://jobs.ashbyhq.com/assembledhq/ecea1409-efbe-4dbf-b5ea-ca623ca5bd2d",
+      "date_posted": 1798577359,
+      "flags": []
+    },
+    {
       "company": "Verkada",
       "title": "Analytics Engineer",
       "location": "San Mateo, CA",
@@ -156,6 +212,14 @@
       "location": "New York, New York",
       "url": "https://careers.datadoghq.com/detail/8501893/?gh_jid=8501893",
       "date_posted": 1798554068,
+      "flags": []
+    },
+    {
+      "company": "Poshmark",
+      "title": "Senior Software Engineer, Full Stack",
+      "location": "US California (Redwood City) - Office",
+      "url": "https://jobs.ashbyhq.com/poshmark/a29e886d-335c-4945-95a5-8351a0d7d2dd",
+      "date_posted": 1798541214,
       "flags": []
     },
     {
@@ -3142,70 +3206,6 @@
       "location": "Hybrid",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8387744?gh_jid=8387744",
       "date_posted": 1796566320,
-      "flags": []
-    },
-    {
-      "company": "Nexus-it",
-      "title": "Security Operations Center (SOC) Analyst",
-      "location": "Salt Lake City, UT",
-      "url": "https://ats.rippling.com/nexus-it/jobs/ee8c64e8-ef99-4a29-8a0c-14eac6286483",
-      "date_posted": 1796522492,
-      "flags": []
-    },
-    {
-      "company": "Okta",
-      "title": "Sr. Director, Product Marketing - Auth0",
-      "location": "Bellevue, WA, United States; New York, New York, United States; San Francisco, CA",
-      "url": "https://www.okta.com/company/careers/opportunity/8430605?gh_jid=8430605",
-      "date_posted": 1796428961,
-      "flags": []
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Senior Growth Marketing Manager",
-      "location": "Hybrid",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8384204?gh_jid=8384204",
-      "date_posted": 1796428373,
-      "flags": []
-    },
-    {
-      "company": "Roblox",
-      "title": "Executive Business Partner, Data, Science and Analytics",
-      "location": "San Mateo, CA",
-      "url": "https://careers.roblox.com/jobs/8447875?gh_jid=8447875",
-      "date_posted": 1796428200,
-      "flags": []
-    },
-    {
-      "company": "Flexport",
-      "title": "Software Engineer II, Warehouse Management Systems",
-      "location": "Bellevue, Washington",
-      "url": "https://job-boards.greenhouse.io/flexport/jobs/8448613",
-      "date_posted": 1796427081,
-      "flags": []
-    },
-    {
-      "company": "Doximity",
-      "title": "Internal Auditor",
-      "location": "San Francisco, CA or Remote (U.S.)",
-      "url": "https://job-boards.greenhouse.io/doximity/jobs/8439586",
-      "date_posted": 1796425735,
-      "flags": []
-    },
-    {
-      "company": "Twilio",
-      "title": "Staff Software Engineer, Backend",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8447760",
-      "date_posted": 1796422251,
-      "flags": []
-    },
-    {
-      "company": "Dropbox",
-      "title": "Senior Field Event Marketing Manager",
-      "location": "Remote - US: Select locations",
-      "url": "https://jobs.dropbox.com/listing/8411745?gh_jid=8411745",
-      "date_posted": 1796421832,
       "flags": []
     }
   ]
