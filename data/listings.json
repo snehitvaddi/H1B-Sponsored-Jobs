@@ -3,9 +3,33 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2027-01-01T11:20:36.702Z",
+  "generated_at": "2027-01-01T23:19:22.958Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Rippling",
+      "title": "Senior Analytics Engineer, GTM",
+      "location": "San Francisco, CA",
+      "url": "https://ats.rippling.com/rippling/jobs/6986a280-7e8f-4864-b516-6cf8a786abb3",
+      "date_posted": 1798840973,
+      "flags": []
+    },
+    {
+      "company": "Vitol",
+      "title": "GenAI Engineer",
+      "location": "United States",
+      "url": "https://jobs.smartrecruiters.com/Vitol/744000148798260-genai-engineer",
+      "date_posted": 1798840972,
+      "flags": []
+    },
+    {
+      "company": "Clickhouse",
+      "title": "Staff Product Manager, Connectors",
+      "location": "United States",
+      "url": "https://jobs.ashbyhq.com/clickhouse/a4efab7c-64d1-43d8-a194-02c5d89d2b56/application",
+      "date_posted": 1798834649,
+      "flags": []
+    },
     {
       "company": "Mirantis",
       "title": "Senior Software Engineer (Golang/Kubernetes)",
@@ -68,6 +92,14 @@
       "location": "Santa Clara, California",
       "url": "https://job-boards.greenhouse.io/zscaler/jobs/5324362007",
       "date_posted": 1798739681,
+      "flags": []
+    },
+    {
+      "company": "Welbehealth",
+      "title": "Home Services Operations Manager",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/welbehealth/jobs/9001155002",
+      "date_posted": 1798725600,
       "flags": []
     },
     {
@@ -1207,6 +1239,14 @@
       "flags": []
     },
     {
+      "company": "AbbVie",
+      "title": "Lead BI and Analytics Engineer",
+      "location": "Mettawa, IL",
+      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990017525166",
+      "date_posted": 1797550303,
+      "flags": []
+    },
+    {
       "company": "Reddit",
       "title": "Senior Product Manager, Ads Ranking",
       "location": "Remote",
@@ -1548,6 +1588,14 @@
       "location": "Remote",
       "url": "https://careers.toasttab.com/jobs?gh_jid=8457548",
       "date_posted": 1797454693,
+      "flags": []
+    },
+    {
+      "company": "Anrok",
+      "title": "Data Engineer",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/anrok/5228fe46-62f7-4950-aac4-c72a54c849ee",
+      "date_posted": 1797450142,
       "flags": []
     },
     {
@@ -3158,54 +3206,6 @@
       "location": "San Francisco, CA, US; Seattle, WA, US; Remote",
       "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430338",
       "date_posted": 1796676120,
-      "flags": []
-    },
-    {
-      "company": "Lyft",
-      "title": "AV Support Associate, Customer Care Operations",
-      "location": "Nashville, TN",
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8971621002?gh_jid=8971621002",
-      "date_posted": 1796675858,
-      "flags": []
-    },
-    {
-      "company": "Datadog",
-      "title": "Program Manager - Technical Solutions Enablement",
-      "location": "New York, New York",
-      "url": "https://careers.datadoghq.com/detail/8448593/?gh_jid=8448593",
-      "date_posted": 1796674911,
-      "flags": []
-    },
-    {
-      "company": "Databricks",
-      "title": "Senior Forward Deployed Engineer (Retail)",
-      "location": "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Connecticut; Dallas, Texas; Denver, Colorado; Detroit, Michigan; Florida, United States; Indiana; Kansas City, Missouri; Los Angeles, California; Minnesota; Nevada; New Jersey; New Mexico; New York City, New York; Ohio; Phoenix, Arizona; San Francisco, California; Wisconsin",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002",
-      "date_posted": 1796672713,
-      "flags": []
-    },
-    {
-      "company": "Snowflake",
-      "title": "Staff Software Engineer, Continuous Integration",
-      "location": "US-WA-Bellevue",
-      "url": "https://jobs.ashbyhq.com/snowflake/9303d19f-cf79-4ec3-a071-23130e0f76d4/application",
-      "date_posted": 1796671803,
-      "flags": []
-    },
-    {
-      "company": "Affirm",
-      "title": "Staff Product Designer, Loyalty Buyer Protection",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8215882003",
-      "date_posted": 1796670620,
-      "flags": []
-    },
-    {
-      "company": "Pinterest",
-      "title": "Engineering Manager II, Observability",
-      "location": "San Francisco, CA, US; Remote",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8399949",
-      "date_posted": 1796670444,
       "flags": []
     }
   ]
