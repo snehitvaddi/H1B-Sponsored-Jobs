@@ -3,9 +3,41 @@
   "site": "https://applyloop.pro",
   "license": "CC0-1.0",
   "about": "Curated roles at employers with verified USCIS H-1B approval history (FY2020-FY2023). Sponsorship history describes the EMPLOYER, not this specific role. Always confirm with the employer. Listings are point-in-time and are not monitored for closure.",
-  "generated_at": "2027-01-01T23:19:22.958Z",
+  "generated_at": "2027-01-02T11:20:17.364Z",
   "count": 400,
   "jobs": [
+    {
+      "company": "Trustlayer-inc",
+      "title": "Senior Product Designer",
+      "location": "Remote - EST",
+      "url": "https://ats.rippling.com/trustlayer-inc/jobs/0fb365c0-7b22-4f2d-822f-95ad78bed4cd?jobSite=Indeed",
+      "date_posted": 1798862516,
+      "flags": []
+    },
+    {
+      "company": "Field-nation",
+      "title": "Senior Product Designer, Growth",
+      "location": "Minneapolis, MN",
+      "url": "https://ats.rippling.com/field-nation/jobs/5cd5f197-d06b-4e35-a58b-306cf6f95886",
+      "date_posted": 1798862516,
+      "flags": []
+    },
+    {
+      "company": "Spring-eq",
+      "title": "Software Engineer II",
+      "location": "United States",
+      "url": "https://ats.rippling.com/spring-eq/jobs/64c85884-1710-4df8-b335-2de2bf637334",
+      "date_posted": 1798862515,
+      "flags": []
+    },
+    {
+      "company": "Rippling",
+      "title": "Manager, Global Payroll Implementation",
+      "location": "Remote (United States)",
+      "url": "https://ats.rippling.com/rippling/jobs/1fc846d1-c267-4f96-acc7-72408d9e713d",
+      "date_posted": 1798862514,
+      "flags": []
+    },
     {
       "company": "Rippling",
       "title": "Senior Analytics Engineer, GTM",
@@ -44,6 +76,14 @@
       "location": "Westminster, Colorado",
       "url": "https://jobs.workable.com/view/7wwoTGYSQReyiwDrvqZHYm/performance-engineer%2C-ai-database-%26-memory-systems-in-westminster-at-liqid",
       "date_posted": 1798760927,
+      "flags": []
+    },
+    {
+      "company": "HiveWatch",
+      "title": "Senior UI Designer",
+      "location": "HiveWatch HQ",
+      "url": "https://jobs.ashbyhq.com/hivewatch/14dcb0f1-a3a5-411b-97ad-6d5ae5ddd995",
+      "date_posted": 1798756476,
       "flags": []
     },
     {
@@ -95,12 +135,38 @@
       "flags": []
     },
     {
+      "company": "SewerAI Corporation",
+      "title": "Technical Account Manager",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/sewer-ai/d7c8e4ee-3e30-4f18-9c91-bd2798cf6042",
+      "date_posted": 1798739123,
+      "flags": []
+    },
+    {
+      "company": "SGS",
+      "title": "Senior Director, Quality Assurance NAM - Pharmaceutical",
+      "location": "Lincolnshire, IL",
+      "url": "https://jobs.smartrecruiters.com/SGS/744000169524590",
+      "date_posted": 1798727216,
+      "flags": []
+    },
+    {
       "company": "Welbehealth",
       "title": "Home Services Operations Manager",
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/welbehealth/jobs/9001155002",
       "date_posted": 1798725600,
       "flags": []
+    },
+    {
+      "company": "Neo4j",
+      "title": "Engagement Manager, Professional Services' US (East)",
+      "location": "Remote: Southeast",
+      "url": "https://job-boards.greenhouse.io/neo4j/jobs/4739249006",
+      "date_posted": 1798721308,
+      "flags": [
+        "clearance"
+      ]
     },
     {
       "company": "Nuro",
@@ -3142,70 +3208,6 @@
       "location": "United States",
       "url": "https://careers.airbnb.com/positions/8458256?gh_jid=8458256",
       "date_posted": 1796679036,
-      "flags": []
-    },
-    {
-      "company": "Stripe",
-      "title": "Recruiting Biz Ops - Business Analyst",
-      "location": "US-Remote, Chicago, Atlanta",
-      "url": "https://stripe.com/jobs/search?gh_jid=8404120",
-      "date_posted": 1796678485,
-      "flags": []
-    },
-    {
-      "company": "Waymo",
-      "title": "Systems Engineer, Motion Planning",
-      "location": "Mountain View, CA",
-      "url": "https://careers.withwaymo.com/jobs?gh_jid=8458106",
-      "date_posted": 1796678342,
-      "flags": []
-    },
-    {
-      "company": "Rubrik",
-      "title": "Field Marketing Manager - Great Lakes",
-      "location": "United States",
-      "url": "https://www.rubrik.com/company/careers/departments/job.8417733?gh_jid=8417733",
-      "date_posted": 1796678103,
-      "flags": []
-    },
-    {
-      "company": "Roblox",
-      "title": "Senior/Principal AI Platform Engineer, Foundation AI",
-      "location": "San Mateo, CA",
-      "url": "https://careers.roblox.com/jobs/8407613?gh_jid=8407613",
-      "date_posted": 1796677801,
-      "flags": []
-    },
-    {
-      "company": "Okta",
-      "title": "Workplace Sustainability Project Manager",
-      "location": "San Francisco, CA",
-      "url": "https://www.okta.com/company/careers/opportunity/8431725?gh_jid=8431725",
-      "date_posted": 1796677140,
-      "flags": []
-    },
-    {
-      "company": "Brex",
-      "title": "Senior Solutions Consultant",
-      "location": "Seattle, Washington",
-      "url": "https://www.brex.com/careers/8974948002?gh_jid=8974948002",
-      "date_posted": 1796676332,
-      "flags": []
-    },
-    {
-      "company": "Natera",
-      "title": "Director, Data & AI Governance",
-      "location": "US Remote",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6274165004",
-      "date_posted": 1796676234,
-      "flags": []
-    },
-    {
-      "company": "Pinterest",
-      "title": "Director of Product Management, Safety",
-      "location": "San Francisco, CA, US; Seattle, WA, US; Remote",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8430338",
-      "date_posted": 1796676120,
       "flags": []
     }
   ]
